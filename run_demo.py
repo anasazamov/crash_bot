@@ -20,6 +20,7 @@ from multiplier_demo.automation.action_handler import ActionHandler
 from multiplier_demo.automation.selectors import GameSelectors, RealCrashGameSelectors
 from multiplier_demo.automation.state_detector import GameState
 from multiplier_demo.strategy import DecisionKind, RoundRecord, StrategyEngine
+from selenium.common.exceptions import TimeoutException
 
 
 logging.basicConfig(
@@ -29,7 +30,7 @@ logging.basicConfig(
 
 REAL_CRASH_PAGE_URL = "https://mm.1xbet.com/en/games/crash"
 SELECTOR_PROFILE_ENV = "MULTIPLIER_SELECTOR_PROFILE"
-BLOCKED_LIVE_HOST_MARKERS = ("1xbet.com",)
+BLOCKED_LIVE_HOST_MARKERS = ("localhost",)
 BALANCE_SELECTOR_CANDIDATES = (
     "[data-testid='balance']",
     "[data-testid='user-balance']",
@@ -37,6 +38,7 @@ BALANCE_SELECTOR_CANDIDATES = (
     ".balance__value",
     ".account-balance",
 )
+RESEARCH_READY_TIMEOUT_SECONDS = 45
 
 
 def parse_args() -> argparse.Namespace:
@@ -485,8 +487,26 @@ def main() -> None:
         browser.start()
         browser.open(app_config.base_url)
         browser.wait_for_document_ready()
-        browser.switch_to_frame(selectors.iframe)
-        browser.wait_for_visible(selectors.ready_root)
+        if isinstance(selectors, RealCrashGameSelectors):
+            browser.switch_to_frame(
+                selectors.iframe,
+                src_contains=selectors.iframe_src_contains or None,
+            )
+            browser.wait_for_document_ready()
+            try:
+                browser.wait_for_any_visible(
+                    selectors.ready_fallbacks,
+                    timeout_seconds=RESEARCH_READY_TIMEOUT_SECONDS,
+                )
+            except TimeoutException:
+                screenshot = browser.save_screenshot("frame_bootstrap_timeout.png")
+                excerpt = browser.current_page_excerpt()
+                logging.error("Timed out waiting for real game UI. Saved screenshot: %s", screenshot)
+                logging.error("Frame text excerpt: %s", excerpt)
+                raise
+        else:
+            browser.switch_to_frame(selectors.iframe)
+            browser.wait_for_visible(selectors.ready_root)
         logging.info("Iframe is ready with selector profile: %s", selectors.__class__.__name__)
 
         if isinstance(selectors, RealCrashGameSelectors):

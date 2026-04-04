@@ -81,6 +81,27 @@ class BrowserSession:
             EC.visibility_of_element_located((By.CSS_SELECTOR, css_selector))
         )
 
+    def wait_for_any_visible(
+        self,
+        css_selectors: list[str] | tuple[str, ...],
+        *,
+        timeout_seconds: int | None = None,
+    ) -> WebElement:
+        driver = self._require_driver()
+        timeout = timeout_seconds or self.config.explicit_wait_seconds
+
+        def first_visible(current: Chrome) -> WebElement | bool:
+            for css_selector in css_selectors:
+                for element in current.find_elements(By.CSS_SELECTOR, css_selector):
+                    try:
+                        if element.is_displayed():
+                            return element
+                    except WebDriverException:
+                        continue
+            return False
+
+        return WebDriverWait(driver, timeout).until(first_visible)
+
     def wait_for_clickable(self, css_selector: str) -> WebElement:
         driver = self._require_driver()
         return WebDriverWait(driver, self.config.explicit_wait_seconds).until(
@@ -99,11 +120,28 @@ class BrowserSession:
         except WebDriverException:
             return False
 
-    def switch_to_frame(self, css_selector: str) -> WebElement:
+    def switch_to_frame(self, css_selector: str, *, src_contains: str | None = None) -> WebElement:
         driver = self._require_driver()
-        frame = WebDriverWait(driver, self.config.explicit_wait_seconds).until(
-            EC.presence_of_element_located((By.CSS_SELECTOR, css_selector))
-        )
+        parent_url = driver.current_url
+
+        def locate_ready_frame(current: Chrome) -> WebElement | bool:
+            for frame in current.find_elements(By.CSS_SELECTOR, css_selector):
+                try:
+                    src = (frame.get_attribute("src") or "").strip()
+                except WebDriverException:
+                    continue
+
+                if src_contains and src_contains not in src:
+                    continue
+
+                # Avoid switching too early into the transient self-referential frame.
+                if src and src == parent_url:
+                    continue
+
+                return frame
+            return False
+
+        frame = WebDriverWait(driver, self.config.explicit_wait_seconds).until(locate_ready_frame)
         driver.switch_to.frame(frame)
         return frame
 
@@ -148,6 +186,14 @@ class BrowserSession:
         path = self.config.screenshot_dir / name
         driver.save_screenshot(str(path))
         return path
+
+    def current_page_excerpt(self, limit: int = 1200) -> str:
+        driver = self._require_driver()
+        try:
+            body_text = driver.find_element(By.TAG_NAME, "body").text
+        except WebDriverException:
+            return ""
+        return body_text[:limit]
 
     def get_current_state(self, selectors: RealCrashGameSelectors) -> RoundState:
         detector = RoundPhaseDetector(self, selectors)

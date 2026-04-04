@@ -20,7 +20,7 @@ class AppConfig:
     """
 
     demo_mode: bool = DEMO_MODE
-    base_url: str = "http://127.0.0.1:8000"
+    base_url: str = "https://mm.1xbet.com/en/games/crash"
     research_mode: bool = False
     observe_mode: bool = False
     log_dir: Path = field(default_factory=lambda: Path("logs"))

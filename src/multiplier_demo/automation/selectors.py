@@ -43,6 +43,7 @@ class GameSelectors:
     crashed_badge: str = "[data-testid='round-state'][data-state='crashed']"
     live_chart: str = "[data-testid='multiplier-chart']"
     round_id: str = "[data-testid='round-id']"
+    iframe_src_contains: str = ""
 
     # Some controls are easier to identify by text than by CSS class in replay
     # harnesses, so we keep optional XPath hooks here as well.
@@ -94,6 +95,15 @@ class RealCrashGameSelectors(GameSelectors):
     crashed_badge: str = ".crash-game__counter"
     live_chart: str = ".crash-game__svg"
     round_id: str = ".crash-history-table__row"
+    iframe_src_contains: str = "/games-frame/games/"
+    ready_fallbacks: tuple[str, ...] = (
+        ".crash-wrapper",
+        ".crash__game.crash-game",
+        ".crash-bet",
+        ".crash-history",
+        ".crash-game__timeline",
+        ".crash-game__counter",
+    )
 
     # The report confirms that the primary action control can be rendered twice
     # because there are two bet blocks. The parser should scope input/button reads
