@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+artifacts/
+observe_round_*.png
+crash_round_*.png
+full_page.png
+game_frame.png
+crash_bot_monitoring.py
