@@ -65,6 +65,20 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Capture mode: one manual bet + one manual cash-out to discover hub methods.",
     )
+    mode_group.add_argument(
+        "--simulate",
+        type=int,
+        default=None,
+        metavar="N",
+        help="Offline mode: run N sessions of bold vs timid play and print P(profit) and mean rounds.",
+    )
+    mode_group.add_argument(
+        "--audit",
+        type=str,
+        default=None,
+        metavar="PATH",
+        help="Offline mode: audit a JSON list of round records (keys: f, optional fs,kx,bu,bx).",
+    )
     parser.add_argument(
         "--rounds",
         type=int,
@@ -438,6 +452,48 @@ def run_research_loop(
     }
 
 
+def _run_offline_modes(args: argparse.Namespace) -> None:
+    """Handle the offline CLI modes that need no browser: --audit and --simulate."""
+
+    if args.audit is not None:
+        import json
+
+        from multiplier_demo.strategy.edge_audit import audit
+
+        with open(args.audit, "r", encoding="utf-8") as handle:
+            records = json.load(handle)
+        if not isinstance(records, list):
+            raise SystemExit(f"audit file must contain a JSON list of round records: {args.audit}")
+
+        normalized: list[dict[str, Any]] = []
+        for record in records:
+            if not isinstance(record, dict) or "f" not in record:
+                raise SystemExit("every audit record must be an object with an 'f' key")
+            entry = dict(record)
+            # The audit's kx quirk looks for 'kx_pre_crash'; accept the
+            # shorter 'kx' key from captured files as well.
+            if "kx" in entry and "kx_pre_crash" not in entry:
+                entry["kx_pre_crash"] = entry["kx"]
+            normalized.append(entry)
+
+        result = audit(normalized)
+        print(f"audit rounds={len(normalized)} | edge_audit.audit() -> {result!r}")
+        return
+
+    from multiplier_demo.simulation import simulate
+
+    n_sessions = max(1, args.simulate)
+    logging.info("Offline simulation | sessions=%s", n_sessions)
+    results = {}
+    for mode in ("bold", "timid"):
+        results[mode] = simulate(n_sessions, mode)
+        stats = results[mode]
+        print(
+            f"{mode:>5} | P(profit)={stats['p_profit']:.4f} | "
+            f"mean_rounds={stats['mean_rounds']:.2f} | mean_profit={stats['mean_profit']:.2f}",
+        )
+
+
 def main() -> None:
     """
     Minimal local-simulator demo entrypoint.
@@ -459,6 +515,10 @@ def main() -> None:
         os.environ[SELECTOR_PROFILE_ENV] = args.profile
     if args.research or args.observe or args.ws or args.ws_capture:
         os.environ[SELECTOR_PROFILE_ENV] = "research"
+
+    if args.audit is not None or args.simulate is not None:
+        _run_offline_modes(args)
+        return
 
     app_config = AppConfig()
     if args.research:
