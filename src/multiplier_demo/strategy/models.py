@@ -27,39 +27,15 @@ class DecisionKind(str, Enum):
 
 
 @dataclass(slots=True)
-class RiskThresholds:
-    """Thresholds that map risk score into an action."""
-
-    normal_max: int = 35
-    small_max: int = 60
-
-
-@dataclass(slots=True)
-class RiskWeights:
-    """Weights used by the heuristic risk score model."""
-
-    low_multiplier_window: int = 12
-    volatility_window: int = 10
-    low_multiplier_penalty: int = 45
-    volatility_penalty: int = 20
-    loss_streak_penalty: int = 18
-    drawdown_penalty: int = 25
-    deep_crash_penalty: int = 12
-    recovery_bonus: int = 10
-
-
-@dataclass(slots=True)
 class StrategyConfig:
-    """Configurable strategy settings for a simulator or paper-trading run."""
+    """Configurable strategy settings for a simulator or paper-trading run.
 
-    target_multiplier: Decimal = field(default_factory=lambda: multiplier("1.70"))
-    normal_bet: Decimal = field(default_factory=lambda: money("1.00"))
-    small_bet: Decimal = field(default_factory=lambda: money("0.50"))
-    session_take_profit: Decimal = field(default_factory=lambda: money("10.00"))
-    session_stop_loss: Decimal = field(default_factory=lambda: money("5.00"))
-    max_consecutive_losses: int = 4
-    thresholds: RiskThresholds = field(default_factory=RiskThresholds)
-    weights: RiskWeights = field(default_factory=RiskWeights)
+    Bold-play session: stake is derived from the bankroll/goal gap, so the
+    only tunables are the cash-out target and the starting bankroll.
+    """
+
+    target_multiplier: Decimal = field(default_factory=lambda: multiplier("2.00"))
+    starting_bankroll: Decimal = field(default_factory=lambda: money("87.00"))
 
 
 @dataclass(slots=True)

@@ -1,9 +1,23 @@
+"""Bold-play strategy engine for the multiplier (crash) game.
+
+Committed design (senior quant agent):
+
+- B0 = starting bankroll; goal = GOAL_FACTOR * B0.
+- stake = min((goal - bankroll) / (TARGET_MULT - 1), bankroll).
+- Session loop: while bankroll < goal and bankroll > 0 and rounds < ROUND_CAP:
+  place stake; the round is a WIN if crash >= TARGET_MULT (player cashes out
+  at TARGET_MULT), else the stake is lost. Bankroll is updated via settle().
+
+settle(bet, cashout_mult, crash) returns the gross payout:
+``bet * cashout_mult`` when ``cashout_mult <= crash`` (cash-out landed before
+the crash), otherwise ``-bet`` (the stake is lost).
+"""
+
 from __future__ import annotations
 
-from dataclasses import dataclass
 from decimal import Decimal
-from statistics import pstdev
 
+from ..config import CURRENCY, GOAL_FACTOR, ROUND_CAP, TARGET_MULT
 from .models import (
     BetDecision,
     DecisionKind,
@@ -14,34 +28,11 @@ from .models import (
     money,
 )
 
-
-@dataclass(slots=True)
-class RiskBreakdown:
-    low_multiplier_component: int
-    volatility_component: int
-    loss_streak_component: int
-    drawdown_component: int
-    deep_crash_component: int
-    recovery_bonus_component: int
-
-    @property
-    def total(self) -> int:
-        return max(
-            0,
-            min(
-                100,
-                self.low_multiplier_component
-                + self.volatility_component
-                + self.loss_streak_component
-                + self.drawdown_component
-                + self.deep_crash_component
-                - self.recovery_bonus_component,
-            ),
-        )
+_TARGET_MINUS_ONE = Decimal(str(TARGET_MULT)) - Decimal("1.00")
 
 
 class StrategyEngine:
-    """Heuristic decision engine for a local multiplier-game simulator."""
+    """Bold-play session engine with a crash-game settlement rule."""
 
     def __init__(
         self,
@@ -49,20 +40,121 @@ class StrategyEngine:
         session: SessionMetrics | None = None,
     ) -> None:
         self.config = config or StrategyConfig()
-        self.session = session or SessionMetrics()
+        if session is None:
+            start = money(self.config.starting_bankroll)
+            session = SessionMetrics(starting_bankroll=start, current_bankroll=start)
+        self.session = session
+        self.goal = money(Decimal(str(GOAL_FACTOR)) * self.session.starting_bankroll)
+        self.rounds_played = 0
+
+    # ------------------------------------------------------------------
+    # Core committed algorithm
+    # ------------------------------------------------------------------
+
+    @staticmethod
+    def settle(bet: Decimal, cashout_mult: Decimal, crash: Decimal) -> Decimal:
+        """Gross payout for a bet: cash-out payout if cashed out in time, else -bet."""
+
+        bet = Decimal(str(bet))
+        cashout_mult = Decimal(str(cashout_mult))
+        crash = Decimal(str(crash))
+        if cashout_mult <= crash:
+            return bet * cashout_mult
+        return -bet
+
+    def next_stake(self, bankroll: Decimal | None = None) -> Decimal:
+        """Bold-play stake: min((goal - bankroll) / (TARGET_MULT - 1), bankroll)."""
+
+        current = (
+            money(bankroll) if bankroll is not None else self.session.current_bankroll
+        )
+        if current <= Decimal("0"):
+            return money("0")
+        needed = (self.goal - current) / _TARGET_MINUS_ONE
+        return money(min(needed, current))
+
+    def should_stop_session(self) -> bool:
+        """True when the session is over: goal reached, ruin, or round cap."""
+
+        bankroll = self.session.current_bankroll
+        if bankroll >= self.goal:
+            return True
+        if bankroll <= Decimal("0"):
+            return True
+        if self.rounds_played >= ROUND_CAP:
+            return True
+        return False
+
+    def session_state(self) -> dict:
+        """Snapshot of the bold-play session state."""
+
+        return {
+            "starting_bankroll": self.session.starting_bankroll,
+            "bankroll": self.session.current_bankroll,
+            "goal": self.goal,
+            "rounds_played": self.rounds_played,
+            "round_cap": ROUND_CAP,
+            "wins": self.session.wins,
+            "losses": self.session.losses,
+            "should_stop": self.should_stop_session(),
+        }
+
+    def play_round(
+        self,
+        crash: Decimal,
+        cashout_mult: Decimal | None = None,
+    ) -> SettledBet | None:
+        """Run one session round: place the bold stake and settle against `crash`.
+
+        Returns None when the session has already stopped.
+        """
+
+        if self.should_stop_session():
+            return None
+        stake = self.next_stake()
+        target = (
+            Decimal(str(cashout_mult))
+            if cashout_mult is not None
+            else Decimal(str(TARGET_MULT))
+        )
+        settled = self.settle_bet(
+            round_id=self.session.bets_placed + 1,
+            stake=stake,
+            crashed_at=Decimal(str(crash)),
+            cashout_mult=target,
+        )
+        self.rounds_played += 1
+        return settled
+
+    # ------------------------------------------------------------------
+    # Compatibility API used by run_demo.py / history feed
+    # ------------------------------------------------------------------
 
     def register_round(self, record: RoundRecord) -> None:
         self.session.history.append(record)
         self.session.rounds_observed += 1
 
-    def settle_bet(self, round_id: int, stake: Decimal, crashed_at: Decimal) -> SettledBet:
-        won = crashed_at >= self.config.target_multiplier
-        gross_profit = stake * (self.config.target_multiplier - Decimal("1.00"))
-        profit = gross_profit if won else -stake
-        normalized_profit = money(profit)
+    def settle_bet(
+        self,
+        round_id: int,
+        stake: Decimal,
+        crashed_at: Decimal,
+        cashout_mult: Decimal | None = None,
+    ) -> SettledBet:
+        target = (
+            Decimal(str(cashout_mult))
+            if cashout_mult is not None
+            else self.config.target_multiplier
+        )
+        stake = money(stake)
+        payout = self.settle(stake, target, Decimal(str(crashed_at)))
+        won = target <= Decimal(str(crashed_at))
+        # settle() returns the gross payout on a win (stake already committed),
+        # and the net -stake on a loss.
+        profit = money(payout - stake) if won else money(payout)
 
-        self.session.current_bankroll = money(self.session.current_bankroll + normalized_profit)
-        self.session.realized_pnl = money(self.session.realized_pnl + normalized_profit)
+        self.session.current_bankroll = money(self.session.current_bankroll + profit)
+        self.session.realized_pnl = money(self.session.realized_pnl + profit)
         self.session.bets_placed += 1
 
         if won:
@@ -74,152 +166,31 @@ class StrategyEngine:
 
         settled = SettledBet(
             round_id=round_id,
-            stake=money(stake),
-            target_multiplier=self.config.target_multiplier,
-            crashed_at=crashed_at,
+            stake=stake,
+            target_multiplier=target,
+            crashed_at=Decimal(str(crashed_at)),
             won=won,
-            profit=normalized_profit,
+            profit=profit,
         )
         self.session.settled_bets.append(settled)
         return settled
 
     def next_decision(self) -> BetDecision:
-        stop_reason = self._session_stop_reason()
-        if stop_reason:
+        if self.should_stop_session():
             return BetDecision(
                 kind=DecisionKind.STOP,
                 stake=money("0"),
                 target_multiplier=self.config.target_multiplier,
-                risk_score=100,
-                reasons=[stop_reason],
+                risk_score=0,
+                reasons=["Session stopped: goal reached, ruin, or round cap."],
                 should_stop_session=True,
             )
 
-        breakdown = self._calculate_risk()
-        risk_score = breakdown.total
-        reasons = self._build_reasons(breakdown)
-
-        if risk_score <= self.config.thresholds.normal_max:
-            return BetDecision(
-                kind=DecisionKind.NORMAL,
-                stake=self.config.normal_bet,
-                target_multiplier=self.config.target_multiplier,
-                risk_score=risk_score,
-                reasons=reasons,
-            )
-
-        if risk_score <= self.config.thresholds.small_max:
-            return BetDecision(
-                kind=DecisionKind.SMALL,
-                stake=self.config.small_bet,
-                target_multiplier=self.config.target_multiplier,
-                risk_score=risk_score,
-                reasons=reasons,
-            )
-
+        stake = self.next_stake()
         return BetDecision(
-            kind=DecisionKind.SKIP,
-            stake=money("0"),
+            kind=DecisionKind.NORMAL,
+            stake=stake,
             target_multiplier=self.config.target_multiplier,
-            risk_score=risk_score,
-            reasons=reasons,
+            risk_score=0,
+            reasons=["Bold-play stake from bankroll/goal gap."],
         )
-
-    def _session_stop_reason(self) -> str | None:
-        if self.session.realized_pnl >= self.config.session_take_profit:
-            return "Session take-profit reached."
-        if abs(min(self.session.realized_pnl, Decimal("0.00"))) >= self.config.session_stop_loss:
-            return "Session stop-loss reached."
-        if self.session.consecutive_losses >= self.config.max_consecutive_losses:
-            return "Maximum consecutive losses reached."
-        return None
-
-    def _calculate_risk(self) -> RiskBreakdown:
-        weights = self.config.weights
-        target = self.config.target_multiplier
-
-        recent_window = list(self.session.recent_history(weights.low_multiplier_window))
-        recent_values = [round_.crashed_at for round_ in recent_window]
-
-        if recent_values:
-            low_count = sum(1 for value in recent_values if value < target)
-            low_ratio = low_count / len(recent_values)
-            low_multiplier_component = round(low_ratio * weights.low_multiplier_penalty)
-        else:
-            low_multiplier_component = 0
-
-        volatility_window = [
-            float(round_.crashed_at)
-            for round_ in self.session.recent_history(weights.volatility_window)
-        ]
-        volatility_component = 0
-        if len(volatility_window) >= 3:
-            normalized_std = min(pstdev(volatility_window) / 2.0, 1.0)
-            volatility_component = round(normalized_std * weights.volatility_penalty)
-
-        loss_streak_component = min(
-            self.session.consecutive_losses * weights.loss_streak_penalty,
-            weights.loss_streak_penalty * 3,
-        )
-
-        drawdown_component = 0
-        if self.config.session_stop_loss > 0:
-            drawdown_ratio = min(
-                float(self.session.drawdown / self.config.session_stop_loss),
-                1.0,
-            )
-            drawdown_component = round(drawdown_ratio * weights.drawdown_penalty)
-
-        deep_crashes = [
-            round_ for round_ in self.session.recent_history(3) if round_.crashed_at < Decimal("1.15")
-        ]
-        deep_crash_component = len(deep_crashes) * weights.deep_crash_penalty
-
-        recovery_rounds = [
-            round_ for round_ in self.session.recent_history(5) if round_.crashed_at >= Decimal("2.50")
-        ]
-        recovery_bonus_component = min(
-            len(recovery_rounds) * weights.recovery_bonus,
-            weights.recovery_bonus,
-        )
-
-        return RiskBreakdown(
-            low_multiplier_component=low_multiplier_component,
-            volatility_component=volatility_component,
-            loss_streak_component=loss_streak_component,
-            drawdown_component=drawdown_component,
-            deep_crash_component=deep_crash_component,
-            recovery_bonus_component=recovery_bonus_component,
-        )
-
-    def _build_reasons(self, breakdown: RiskBreakdown) -> list[str]:
-        reasons: list[str] = []
-
-        if breakdown.low_multiplier_component:
-            reasons.append(
-                f"Recent crashes under target increased risk by {breakdown.low_multiplier_component}."
-            )
-        if breakdown.volatility_component:
-            reasons.append(
-                f"Recent multiplier volatility added {breakdown.volatility_component} risk points."
-            )
-        if breakdown.loss_streak_component:
-            reasons.append(
-                f"Loss streak added {breakdown.loss_streak_component} risk points."
-            )
-        if breakdown.drawdown_component:
-            reasons.append(
-                f"Session drawdown added {breakdown.drawdown_component} risk points."
-            )
-        if breakdown.deep_crash_component:
-            reasons.append(
-                f"Very low recent crashes added {breakdown.deep_crash_component} risk points."
-            )
-        if breakdown.recovery_bonus_component:
-            reasons.append(
-                f"Recent recovery rounds reduced risk by {breakdown.recovery_bonus_component}."
-            )
-        if not reasons:
-            reasons.append("Risk model is calm; no penalty signals were detected.")
-
-        return reasons

@@ -5,9 +5,22 @@ from decimal import Decimal
 from pathlib import Path
 
 from .automation.selectors import GameSelectors
-from .strategy.models import StrategyConfig
 
 DEMO_MODE = True
+
+# --- Committed algorithm constants (senior quant design, do not redesign) ---
+# Defined before the strategy import below: strategy.edge_audit/engine import
+# these constants, and importing .strategy triggers this module's import chain.
+RTP = 0.97
+TARGET_MULT = 2.0
+GOAL_FACTOR = 1.5
+ROUND_CAP = 10
+CURRENCY = 87
+KS_PVAL_FAIL = 0.05
+CORR_THRESH = 0.03
+EXPLOIT_R2 = 0.02
+
+from .strategy.models import StrategyConfig  # noqa: E402
 
 
 @dataclass(slots=True)
@@ -26,5 +39,5 @@ class AppConfig:
     log_dir: Path = field(default_factory=lambda: Path("logs"))
     selectors: GameSelectors = field(default_factory=GameSelectors)
     research_selectors: GameSelectors | None = None
-    target_cashout: Decimal = field(default_factory=lambda: Decimal("1.7"))
+    target_cashout: Decimal = field(default_factory=lambda: Decimal("2.0"))
     strategy: StrategyConfig = field(default_factory=StrategyConfig)

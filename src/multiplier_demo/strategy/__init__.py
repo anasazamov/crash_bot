@@ -1,5 +1,6 @@
 """Strategy package with zero Selenium dependencies."""
 
+from .edge_audit import audit, crash_from_seed, ks_test_rtp, spearman
 from .engine import StrategyEngine
 from .models import (
     BetDecision,
@@ -16,4 +17,8 @@ __all__ = [
     "SessionMetrics",
     "StrategyConfig",
     "StrategyEngine",
+    "audit",
+    "crash_from_seed",
+    "ks_test_rtp",
+    "spearman",
 ]
