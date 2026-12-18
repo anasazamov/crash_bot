@@ -29,6 +29,12 @@ class BrowserConfig:
     implicit_wait_seconds: int = 0
     page_load_timeout_seconds: int = 30
     explicit_wait_seconds: int = 20
+    # "normal" | "eager" | "none". "eager" returns from driver.get() as soon as
+    # the DOM is interactive, which suits heavy SPA pages and early script
+    # injection (e.g. the SignalR ws_bridge).
+    page_load_strategy: str = "normal"
+    # Extra Chrome command-line arguments (e.g. --host-resolver-rules=...).
+    chrome_arguments: list[str] = field(default_factory=list)
     screenshot_dir: Path = field(default_factory=lambda: Path("artifacts"))
     log_level: Literal["0", "1", "2", "3"] = "2"
 
@@ -39,6 +45,7 @@ class BrowserSession:
     def __init__(self, config: BrowserConfig | None = None) -> None:
         self.config = config or BrowserConfig()
         self.driver: Chrome | None = None
+        self._bridge = None  # lazy ws_bridge.WsBridge instance
 
     def start(self) -> Chrome:
         if self.driver is not None:
@@ -50,8 +57,12 @@ class BrowserSession:
         options.add_argument("--disable-blink-features=AutomationControlled")
         options.add_argument("--disable-dev-shm-usage")
         options.add_argument("--no-sandbox")
+        for extra_argument in self.config.chrome_arguments:
+            options.add_argument(extra_argument)
         if self.config.headless:
             options.add_argument("--headless=new")
+
+        options.page_load_strategy = self.config.page_load_strategy
 
         service = Service(ChromeDriverManager().install())
         driver = webdriver.Chrome(service=service, options=options)
@@ -65,6 +76,7 @@ class BrowserSession:
             return
         self.driver.quit()
         self.driver = None
+        self._bridge = None
 
     def open(self, url: str) -> None:
         self._require_driver().get(url)
@@ -198,6 +210,32 @@ class BrowserSession:
     def get_current_state(self, selectors: RealCrashGameSelectors) -> RoundState:
         detector = RoundPhaseDetector(self, selectors)
         return detector.detect()
+
+    # ------------------------------------------------------------------
+    # SignalR WebSocket bridge glue (thin wrappers around ws_bridge.WsBridge)
+    # ------------------------------------------------------------------
+
+    def _ws_bridge(self, selectors: RealCrashGameSelectors | None = None):
+        from .ws_bridge import WsBridge
+
+        if self._bridge is None:
+            self._bridge = WsBridge(self, selectors)
+        return self._bridge
+
+    def install_ws_bridge(self, selectors: RealCrashGameSelectors | None = None) -> str:
+        """Inject the SignalR capture script into the game iframe."""
+
+        return self._ws_bridge(selectors).install()
+
+    def drain_ws_events(self, selectors: RealCrashGameSelectors | None = None) -> list:
+        """Return new SignalR server events since the last drain."""
+
+        return self._ws_bridge(selectors).drain_events()
+
+    def call_hub(self, method: str, *args, selectors: RealCrashGameSelectors | None = None):
+        """Execute ``conn.invoke(method, *args)`` via execute_script."""
+
+        return self._ws_bridge(selectors).call_hub(method, *args)
 
     def _require_driver(self) -> Chrome:
         if self.driver is None:

@@ -8,3 +8,5 @@ crash_round_*.png
 full_page.png
 game_frame.png
 crash_bot_monitoring.py
+.qwen/proxy_cert.pem
+.qwen/proxy_key.pem

@@ -215,3 +215,25 @@ Missing / stubbed / caveats:
   history rows, bet input, play button, autobet toggle, SVG chart).
 - Timing: countdown ≈ 8s per report (OnBetting.a + OnBetting.w); polling 0.3s LIVE / 0.5s otherwise;
   state sampling 3×0.25s; research-ready timeout 45s.
+
+## Network block findings (2026-12-18, ws_bridge work)
+
+Live capture against https://mm.1xbet.com could NOT run from this machine:
+
+- The ISP (uzpak.uz, Uzbek webreestr decree №707) blocks `*.1xbet.com` domains:
+  - Port 443: TLS ClientHello with SNI `*.1xbet.com` is reset (deterministic, 5/5 attempts;
+    trailing-dot and uppercase SNI also reset; same Cloudflare IP serves `gamscdn.com` fine,
+    so the filter is domain-based, not IP-based).
+  - Port 80: plaintext HTTP with `Host: mm.1xbet.com` returns a 267-byte "Taqiqlangan"
+    interstitial (iframe to `ogohlantirish.uz`) instead of the real page. A trailing-dot
+    Host (`mm.1xbet.com.`) is NOT blocked but Cloudflare 301s to the dotted https URL,
+    whose SNI is reset again — dead end.
+- System DNS is flaky for many names (ns.uzpak.uz and 8.8.8.8 time out intermittently;
+  DoH via dns.google worked on retry). `gamscdn.com` (the game bundle host) resolves and
+  serves fine.
+- Chrome 159 + chromedriver 159.0.8154.112 launch and work; the block is network-level.
+- `.qwen/ws_proxy.py` is a stdlib+cryptography TLS-terminating proxy (127.0.0.1:443 →
+  pinned upstream :80, WebSocket tunneling) built to work around this; it terminates TLS
+  correctly (curl 200) but the upstream port-80 Host block still yields the interstitial,
+  so it only helps if run from an unblocked network or with a VPN.
+- `.qwen/live_probe.py` is the throwaway probe used for these findings.

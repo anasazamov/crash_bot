@@ -55,6 +55,16 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Passively monitor the real Crash page with no clicks or input.",
     )
+    mode_group.add_argument(
+        "--ws",
+        action="store_true",
+        help="Run the SignalR event-driven bold-play loop on the live Crash page.",
+    )
+    mode_group.add_argument(
+        "--ws-capture",
+        action="store_true",
+        help="Capture mode: one manual bet + one manual cash-out to discover hub methods.",
+    )
     parser.add_argument(
         "--rounds",
         type=int,
@@ -447,7 +457,7 @@ def main() -> None:
     args = parse_args()
     if args.profile:
         os.environ[SELECTOR_PROFILE_ENV] = args.profile
-    if args.research or args.observe:
+    if args.research or args.observe or args.ws or args.ws_capture:
         os.environ[SELECTOR_PROFILE_ENV] = "research"
 
     app_config = AppConfig()
@@ -455,6 +465,9 @@ def main() -> None:
         app_config.research_mode = True
     if args.observe:
         app_config.observe_mode = True
+        app_config.base_url = REAL_CRASH_PAGE_URL
+    if args.ws or args.ws_capture:
+        app_config.demo_mode = False
         app_config.base_url = REAL_CRASH_PAGE_URL
 
     strategy = StrategyEngine()
@@ -508,6 +521,26 @@ def main() -> None:
             browser.switch_to_frame(selectors.iframe)
             browser.wait_for_visible(selectors.ready_root)
         logging.info("Iframe is ready with selector profile: %s", selectors.__class__.__name__)
+
+        if args.ws_capture:
+            from multiplier_demo.automation.ws_runner import capture_methods
+
+            capture_result = capture_methods(browser, timeout_seconds=180.0)
+            logging.info("Capture mode finished | %s", capture_result)
+            return
+
+        if args.ws and isinstance(selectors, RealCrashGameSelectors):
+            from multiplier_demo.automation.ws_runner import WsRunner
+
+            runner = WsRunner(
+                browser,
+                strategy,
+                selectors=selectors,
+                target_cashout=app_config.target_cashout,
+            )
+            ws_stats = runner.run()
+            logging.info("SignalR ws loop finished | stats=%s", ws_stats)
+            return
 
         if isinstance(selectors, RealCrashGameSelectors):
             if not app_config.demo_mode:

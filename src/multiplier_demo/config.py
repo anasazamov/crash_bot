@@ -20,6 +20,13 @@ KS_PVAL_FAIL = 0.05
 CORR_THRESH = 0.03
 EXPLOIT_R2 = 0.02
 
+# --- SignalR hub method names (placeholder defaults) ---
+# Capture mode (automation.ws_runner.capture_methods) overwrites these with the
+# names discovered from window.__crashInvokes. The placeholders below are
+# guesses only; DOM clicks remain the fallback until capture has run.
+BET_METHOD = "PlaceBet"
+CASHOUT_METHOD = "CashOut"
+
 from .strategy.models import StrategyConfig  # noqa: E402
 
 

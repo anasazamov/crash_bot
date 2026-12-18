@@ -33,18 +33,34 @@ class ActionHandler:
         *,
         research_mode: bool = False,
         observe_only: bool = False,
+        ws_bridge=None,
+        bet_method: str | None = None,
+        cashout_method: str | None = None,
     ) -> None:
         self.browser = browser
         self.selectors = selectors
         self.research_mode = research_mode
         self.observe_only = observe_only
+        # Optional SignalR hub-first action path (ws_bridge.WsBridge). When a
+        # bridge and captured method names are available, hub invokes are the
+        # primary action path and DOM clicks remain the fallback.
+        self.ws_bridge = ws_bridge
+        self.bet_method = bet_method
+        self.cashout_method = cashout_method
 
     def place_bet(self, amount: Decimal) -> bool:
-        """Fill the manual-panel bet input and press the play button."""
+        """Hub-first: invoke the captured bet method; DOM click is the fallback."""
 
         if not self._can_execute_actions():
             LOGGER.info("Would place bet %s", amount)
             return False
+
+        if self.ws_bridge is not None and self.bet_method:
+            result = self.ws_bridge.call_hub(self.bet_method, amount)
+            if result is not None and result.get("ok"):
+                LOGGER.info("Placed bet %s via hub method %s", amount, self.bet_method)
+                return True
+            LOGGER.warning("Hub bet %s failed; falling back to DOM.", self.bet_method)
 
         panel = self._resolve_manual_panel()
         if panel is None:
@@ -73,11 +89,18 @@ class ActionHandler:
         return True
 
     def cashout(self) -> bool:
-        """Click the dynamic cashout button when it becomes visible."""
+        """Hub-first: invoke the captured cash-out method; DOM click is the fallback."""
 
         if not self._can_execute_actions():
             LOGGER.info("Would cashout")
             return False
+
+        if self.ws_bridge is not None and self.cashout_method:
+            result = self.ws_bridge.call_hub(self.cashout_method)
+            if result is not None and result.get("ok"):
+                LOGGER.info("Triggered cashout via hub method %s", self.cashout_method)
+                return True
+            LOGGER.warning("Hub cashout %s failed; falling back to DOM.", self.cashout_method)
 
         for button in self.browser.find_elements_by_xpath(self.selectors.cashout_button_xpath):
             if self._is_clickable(button):
