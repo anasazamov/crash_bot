@@ -1,0 +1,2 @@
+1xbet.com AAAA resolve FAILED: gaierror(11001, 'getaddrinfo failed')
+mm.1xbet.com AAAA resolve FAILED: gaierror(11001, 'getaddrinfo failed')

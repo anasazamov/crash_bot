@@ -1,0 +1,14 @@
+IPv6 / proxy probe — 2026-12-19
+================================
+1xbet.com AAAA: FAILED (gaierror 11001, getaddrinfo failed)
+mm.1xbet.com AAAA: FAILED (gaierror 11001, getaddrinfo failed)
+Control: one.one.one.one AAAA also FAILED -> machine has no usable IPv6 (DNS/stack).
+curl -6 https://1xbet.com: code=000 (fail, ~9.3s) -> no IPv6 path.
+Classification: NO IPv6 PATH (not RESET — AAAA resolution itself fails).
+
+Proxy:
+- HKCU Internet Settings ProxyEnable = 0x0 (disabled); ProxyServer value absent.
+- No proxy configuration in src/ session code (grep: only unrelated docstring).
+- Local proxies 127.0.0.1:7890 / :10809 (http) and :1080 (socks5): all code=000 (refused).
+
+Conclusion: neither IPv6 nor any proxy path exists -> Task 3 (selenium reconfigure + capture) not applicable.
