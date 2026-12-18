@@ -68,7 +68,15 @@ def capture_methods(
     """
 
     own_browser = browser is None
-    browser = browser or BrowserSession(BrowserConfig(headless=False))
+    # 'eager' avoids renderer timeouts on the heavy SPA page during capture.
+    browser = browser or BrowserSession(
+        BrowserConfig(
+            headless=False,
+            page_load_strategy="eager",
+            page_load_timeout_seconds=120,
+            script_timeout_seconds=120,
+        )
+    )
     selectors = RealCrashGameSelectors()
     try:
         if own_browser:

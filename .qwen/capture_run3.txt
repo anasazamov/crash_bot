@@ -1,0 +1,59 @@
+2026-12-19 00:25:03,431 | INFO | Research session configured | target_cashout=2.0 | strategy_target=2.00
+2026-12-19 00:25:12,831 | WARNING | System DNS failed for 1xbet.com; pinning via DoH result 104.18.41.64.
+2026-12-19 00:25:12,831 | INFO | Using research selector profile based on the observed Crash DOM.
+2026-12-19 00:25:12,831 | INFO | ====== WebDriver manager ======
+2026-12-19 00:25:13,599 | INFO | Get LATEST chromedriver version for google-chrome
+2026-12-19 00:25:14,327 | INFO | Get LATEST chromedriver version for google-chrome
+2026-12-19 00:25:15,183 | INFO | WebDriver version 159.0.8154.112 selected
+2026-12-19 00:25:15,187 | INFO | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/win64/chromedriver-win64.zip
+2026-12-19 00:25:15,196 | INFO | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/win64/chromedriver-win64.zip
+2026-12-19 00:25:15,636 | INFO | Driver downloading response is 200
+2026-12-19 00:25:17,292 | INFO | Driver has been saved in cache [C:\Users\UltraPC\.wdm\drivers\chromedriver\win64\159.0.8154.112]
+Traceback (most recent call last):
+  File "D:\Crash Bot\crash_bot\run_demo.py", line 718, in <module>
+    main()
+    ~~~~^^
+  File "D:\Crash Bot\crash_bot\run_demo.py", line 616, in main
+    browser.open(app_config.base_url)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Crash Bot\crash_bot\src\multiplier_demo\automation\session.py", line 84, in open
+    self._require_driver().get(url)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\webdriver.py", line 589, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: unknown error: net::ERR_CONNECTION_RESET
+  (Session info: chrome=159.0.8154.59)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6de35e485+47e5]
+	chromedriver!(No symbol) [0x7ff6de25de40]
+	chromedriver!(No symbol) [0x7ff6de0f156d]
+	chromedriver!GetHandleVerifier [0x7ff6de913bac+5b9f0c]
+	chromedriver!(No symbol) [0x7ff6de0e7f1a]
+	chromedriver!GetHandleVerifier [0x7ff6de64be3a+2f219a]
+	chromedriver!GetHandleVerifier [0x7ff6de64b222+2f1582]
+	chromedriver!GetHandleVerifier [0x7ff6de64b2ea+2f164a]
+	chromedriver!(No symbol) [0x7ff6de0e55e8]
+	chromedriver!(No symbol) [0x7ff6de0e64f2]
+	chromedriver!(No symbol) [0x7ff6de0f2582]
+	chromedriver!(No symbol) [0x7ff6de126864]
+	chromedriver!(No symbol) [0x7ff6de11cdda]
+	chromedriver!(No symbol) [0x7ff6de125941]
+	chromedriver!(No symbol) [0x7ff6de10a7eb]
+	chromedriver!(No symbol) [0x7ff6de10bb33]
+	chromedriver!GetHandleVerifier [0x7ff6de826a3f+4ccd9f]
+	chromedriver!GetHandleVerifier [0x7ff6de8472f7+4ed657]
+	chromedriver!GetHandleVerifier [0x7ff6de83b288+4e15e8]
+	chromedriver!GetHandleVerifier [0x7ff6de483a2e+129d8e]
+	chromedriver!(No symbol) [0x7ff6de26e1a3]
+	chromedriver!(No symbol) [0x7ff6de268bd4]
+	chromedriver!(No symbol) [0x7ff6de268d5e]
+	chromedriver!(No symbol) [0x7ff6de250eec]
+	KERNEL32!BaseThreadInitThunk [0x7fff25efdda7+17]
+	ntdll!RtlUserThreadStart [0x7fff28239c6c+2c]
+

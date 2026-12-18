@@ -1,0 +1,53 @@
+2026-12-18 22:40:13,314 | INFO | Research session configured | target_cashout=2.0 | strategy_target=2.00
+2026-12-18 22:40:22,860 | WARNING | System DNS failed for 1xbet.com; pinning via DoH result 172.64.146.192.
+2026-12-18 22:40:22,861 | INFO | Using research selector profile based on the observed Crash DOM.
+2026-12-18 22:40:22,861 | INFO | ====== WebDriver manager ======
+2026-12-18 22:40:23,266 | INFO | Driver [C:\Users\UltraPC\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+Traceback (most recent call last):
+  File "D:\Crash Bot\crash_bot\run_demo.py", line 715, in <module>
+    main()
+    ~~~~^^
+  File "D:\Crash Bot\crash_bot\run_demo.py", line 613, in main
+    browser.open(app_config.base_url)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Crash Bot\crash_bot\src\multiplier_demo\automation\session.py", line 84, in open
+    self._require_driver().get(url)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\webdriver.py", line 589, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: unknown error: net::ERR_CONNECTION_RESET
+  (Session info: chrome=159.0.8154.59)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff683cae485+47e5]
+	chromedriver!(No symbol) [0x7ff683bade40]
+	chromedriver!(No symbol) [0x7ff683a4156d]
+	chromedriver!GetHandleVerifier [0x7ff684263bac+5b9f0c]
+	chromedriver!(No symbol) [0x7ff683a37f1a]
+	chromedriver!GetHandleVerifier [0x7ff683f9be3a+2f219a]
+	chromedriver!GetHandleVerifier [0x7ff683f9b222+2f1582]
+	chromedriver!GetHandleVerifier [0x7ff683f9b2ea+2f164a]
+	chromedriver!(No symbol) [0x7ff683a355e8]
+	chromedriver!(No symbol) [0x7ff683a364f2]
+	chromedriver!(No symbol) [0x7ff683a42582]
+	chromedriver!(No symbol) [0x7ff683a76864]
+	chromedriver!(No symbol) [0x7ff683a6cdda]
+	chromedriver!(No symbol) [0x7ff683a75941]
+	chromedriver!(No symbol) [0x7ff683a5a7eb]
+	chromedriver!(No symbol) [0x7ff683a5bb33]
+	chromedriver!GetHandleVerifier [0x7ff684176a3f+4ccd9f]
+	chromedriver!GetHandleVerifier [0x7ff6841972f7+4ed657]
+	chromedriver!GetHandleVerifier [0x7ff68418b288+4e15e8]
+	chromedriver!GetHandleVerifier [0x7ff683dd3a2e+129d8e]
+	chromedriver!(No symbol) [0x7ff683bbe1a3]
+	chromedriver!(No symbol) [0x7ff683bb8bd4]
+	chromedriver!(No symbol) [0x7ff683bb8d5e]
+	chromedriver!(No symbol) [0x7ff683ba0eec]
+	KERNEL32!BaseThreadInitThunk [0x7fff25efdda7+17]
+	ntdll!RtlUserThreadStart [0x7fff28239c6c+2c]
+

@@ -494,6 +494,39 @@ def _run_offline_modes(args: argparse.Namespace) -> None:
         )
 
 
+def doh_resolver_argument(host: str) -> str | None:
+    """
+    Return a ``--host-resolver-rules`` argument pinning ``host`` when system DNS fails.
+
+    The ISP resolver intermittently NXDOMAINs ``*.1xbet.com`` while Cloudflare
+    DoH (1.1.1.1) still answers. Pinning keeps live modes working through those
+    outages. Returns None when system resolution works or DoH also fails.
+    """
+
+    import json
+    import socket
+    import urllib.request
+
+    try:
+        socket.gethostbyname(host)
+        return None
+    except OSError:
+        pass
+    url = f"https://1.1.1.1/dns-query?name={host}&type=A"
+    request = urllib.request.Request(url, headers={"accept": "application/dns-json"})
+    try:
+        with urllib.request.urlopen(request, timeout=10) as response:
+            payload = json.load(response)
+    except Exception:  # noqa: BLE001
+        return None
+    addresses = [a["data"] for a in payload.get("Answer", []) if a.get("type") == 1]
+    if not addresses:
+        return None
+    ip = addresses[0]
+    logging.warning("System DNS failed for %s; pinning via DoH result %s.", host, ip)
+    return f"--host-resolver-rules=MAP *.{host} {ip}, MAP {host} {ip}"
+
+
 def main() -> None:
     """
     Minimal local-simulator demo entrypoint.
@@ -542,7 +575,29 @@ def main() -> None:
             strategy.config.target_multiplier,
         )
 
-    browser = BrowserSession(BrowserConfig(headless=False))
+    if args.ws_capture:
+        # Capture mode drives a heavy SPA: 'normal' page-load strategy times out
+        # ("Timed out receiving message from renderer") before DOMContentLoaded.
+        # 'eager' returns as soon as the DOM is interactive, matching the probe
+        # in .qwen/ech_probe.py; generous timeouts keep bridge injection safe.
+        # QUIC to mm.1xbet.com never completes its handshake on this ISP (and the
+        # ISP also RSTs the TCP ClientHello by SNI), so force TCP to keep capture
+        # deterministic instead of burning time on a dead QUIC path.
+        capture_arguments: list[str] = ["--disable-quic"]
+        resolver_argument = doh_resolver_argument("1xbet.com")
+        if resolver_argument:
+            capture_arguments.append(resolver_argument)
+        browser = BrowserSession(
+            BrowserConfig(
+                headless=False,
+                page_load_strategy="eager",
+                page_load_timeout_seconds=120,
+                script_timeout_seconds=120,
+                chrome_arguments=capture_arguments,
+            )
+        )
+    else:
+        browser = BrowserSession(BrowserConfig(headless=False))
     selectors = resolve_selectors(app_config)
 
     try:

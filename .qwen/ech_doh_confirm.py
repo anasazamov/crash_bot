@@ -30,6 +30,8 @@ def main() -> None:
     opts.add_argument("--disable-blink-features=AutomationControlled")
     opts.add_argument("--disable-dev-shm-usage")
     opts.add_argument("--no-sandbox")
+    opts.add_argument("--disable-quic")
+    opts.add_argument("--enable-features=EncryptedClientHello")
     opts.add_argument("--window-size=1440,1100")
     opts.page_load_strategy = "eager"
     service = Service(ChromeDriverManager().install())

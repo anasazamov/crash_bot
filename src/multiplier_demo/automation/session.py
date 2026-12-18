@@ -28,6 +28,7 @@ class BrowserConfig:
     window_height: int = 1100
     implicit_wait_seconds: int = 0
     page_load_timeout_seconds: int = 30
+    script_timeout_seconds: int = 30
     explicit_wait_seconds: int = 20
     # "normal" | "eager" | "none". "eager" returns from driver.get() as soon as
     # the DOM is interactive, which suits heavy SPA pages and early script
@@ -68,6 +69,7 @@ class BrowserSession:
         driver = webdriver.Chrome(service=service, options=options)
         driver.implicitly_wait(self.config.implicit_wait_seconds)
         driver.set_page_load_timeout(self.config.page_load_timeout_seconds)
+        driver.set_script_timeout(self.config.script_timeout_seconds)
         self.driver = driver
         return driver
 
