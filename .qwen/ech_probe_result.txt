@@ -1,0 +1,10 @@
+ech_flag=False
+title='1xbet.com'
+body_length=188583
+first_300='<html dir="ltr" lang="ru"><head>\n  <meta charset="utf-8">\n  <meta name="color-scheme" content="light dark">\n  <meta name="theme-color" content="#fff">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0,\n                                 maximum-scale=1.0, user-scalable=no">\n  <tit'
+open_error=WebDriverException: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=159.0.8154.59)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68f0ee485+47e5]
+	chromedriver!(No symbol) [0x7ff68efede40]
+	

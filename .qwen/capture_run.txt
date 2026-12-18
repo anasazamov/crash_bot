@@ -1,0 +1,51 @@
+2026-12-18 22:32:42,349 | INFO | Research session configured | target_cashout=2.0 | strategy_target=2.00
+2026-12-18 22:32:42,349 | INFO | Using research selector profile based on the observed Crash DOM.
+2026-12-18 22:32:42,349 | INFO | ====== WebDriver manager ======
+2026-12-18 22:32:42,738 | INFO | Driver [C:\Users\UltraPC\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+Traceback (most recent call last):
+  File "D:\Crash Bot\crash_bot\run_demo.py", line 663, in <module>
+    main()
+    ~~~~^^
+  File "D:\Crash Bot\crash_bot\run_demo.py", line 561, in main
+    browser.open(app_config.base_url)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Crash Bot\crash_bot\src\multiplier_demo\automation\session.py", line 82, in open
+    self._require_driver().get(url)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\webdriver.py", line 589, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: timeout: Timed out receiving message from renderer: -0.015
+  (Session info: chrome=159.0.8154.59)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68f0ee485+47e5]
+	chromedriver!(No symbol) [0x7ff68efede40]
+	chromedriver!(No symbol) [0x7ff68ee8156d]
+	chromedriver!GetHandleVerifier [0x7ff68f3db9c7+2f1d27]
+	chromedriver!GetHandleVerifier [0x7ff68f3db2ea+2f164a]
+	chromedriver!(No symbol) [0x7ff68ee755e8]
+	chromedriver!(No symbol) [0x7ff68ee7660f]
+	chromedriver!GetHandleVerifier [0x7ff68f6a1c9a+5b7ffa]
+	chromedriver!(No symbol) [0x7ff68ee872fd]
+	chromedriver!(No symbol) [0x7ff68ee87daa]
+	chromedriver!(No symbol) [0x7ff68ee76b8c]
+	chromedriver!(No symbol) [0x7ff68ee86fa3]
+	chromedriver!(No symbol) [0x7ff68eeb5827]
+	chromedriver!(No symbol) [0x7ff68ee9a7eb]
+	chromedriver!(No symbol) [0x7ff68ee9bb33]
+	chromedriver!GetHandleVerifier [0x7ff68f5b6a3f+4ccd9f]
+	chromedriver!GetHandleVerifier [0x7ff68f5d72f7+4ed657]
+	chromedriver!GetHandleVerifier [0x7ff68f5cb288+4e15e8]
+	chromedriver!GetHandleVerifier [0x7ff68f213a2e+129d8e]
+	chromedriver!(No symbol) [0x7ff68effe1a3]
+	chromedriver!(No symbol) [0x7ff68eff8bd4]
+	chromedriver!(No symbol) [0x7ff68eff8d5e]
+	chromedriver!(No symbol) [0x7ff68efe0eec]
+	KERNEL32!BaseThreadInitThunk [0x7fff25efdda7+17]
+	ntdll!RtlUserThreadStart [0x7fff28239c6c+2c]
+
