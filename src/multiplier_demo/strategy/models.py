@@ -88,6 +88,11 @@ class SessionMetrics:
     wins: int = 0
     losses: int = 0
     consecutive_losses: int = 0
+    # Round-3 monitoring counters (committed design):
+    # n = observed rounds, n0 = rounds with f == 1.00, n2 = rounds with f >= 2.
+    n: int = 0
+    n0: int = 0
+    n2: int = 0
     history: list[RoundRecord] = field(default_factory=list)
     settled_bets: list[SettledBet] = field(default_factory=list)
 

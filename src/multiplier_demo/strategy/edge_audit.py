@@ -217,6 +217,67 @@ def ks_test_rtp(values: Sequence[float]) -> tuple[float, float]:
     return d, _kolmogorov_p(lam)
 
 
+def cashout_feature(
+    cashout_diffs: Sequence[tuple],
+    bu: float,
+    m: float,
+) -> float:
+    """c(m) = sum of cashout diff amounts with mult <= m, divided by bu.
+
+    ``cashout_diffs`` is a list of ``(mult, amount)`` pairs — the *incremental*
+    cash-out diffs streamed live by ``OnCashouts``/``OnProfits`` during the
+    round. Returns 0.0 when ``bu <= 0`` or no diffs qualify.
+    """
+
+    total = 0.0
+    for mult, amount in cashout_diffs:
+        if float(mult) <= float(m):
+            total += float(amount)
+    bu_value = float(bu)
+    if bu_value <= 0.0:
+        return 0.0
+    return total / bu_value
+
+
+def test_cashout_predictive(
+    rounds: Sequence[dict],
+    m: float = 1.5,
+) -> tuple[float, float, int]:
+    """Spearman rho/p of c(m) vs f over rounds with ``f >= m``.
+
+    Returns ``(rho, p, n_used)`` where ``n_used`` counts only rounds that
+    carry both ``cashout_diffs`` (list of ``(mult, amount)`` pairs) and ``bu``.
+
+    NOTE: this needs live-stream *incremental* cashout diffs (the
+    ``OnCashouts``/``OnProfits`` deltas accumulated during the round). The
+    final ``bx`` alone is survivorship, NOT predictive: cash-outs can only
+    settle below the final crash ``f``, so a final-bx correlation with ``f``
+    is mechanical.
+    """
+
+    features: list[float] = []
+    f_values: list[float] = []
+    for r in rounds:
+        f = float(r["f"])
+        if f < m:
+            continue
+        diffs = r.get("cashout_diffs")
+        bu = r.get("bu")
+        if diffs is None or bu is None:
+            continue
+        features.append(cashout_feature(diffs, float(bu), m))
+        f_values.append(f)
+    if len(features) < 3:
+        return 0.0, 1.0, len(features)
+    rho, p = spearman(features, f_values)
+    return rho, p, len(features)
+
+
+# This is a library function named "test_*" by design; keep pytest from
+# collecting it as a test case (its `rounds` parameter is not a fixture).
+test_cashout_predictive.__test__ = False  # type: ignore[attr-defined]
+
+
 def crash_from_seed(server_seed: str, client_seed: str, nonce: str) -> float:
     """Provably-fair crash formula: HMAC-SHA256(server_seed, 'client_seed:nonce').
 
@@ -432,10 +493,12 @@ def audit(
 
 __all__ = [
     "audit",
+    "cashout_feature",
     "crash_from_seed",
     "ks_test_rtp",
     "r_squared",
     "spearman",
+    "test_cashout_predictive",
     "check_bet_size_dependence",
     "check_fs_leak",
     "check_instant_crash_excess",

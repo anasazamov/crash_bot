@@ -94,6 +94,21 @@ def test_build_round_record_empty_events() -> None:
     assert record.kx is None
     assert record.bu is None
     assert record.bx is None
+    assert record.cashout_diffs == []
+
+
+def test_build_round_record_carries_incremental_cashout_diffs() -> None:
+    raw = [
+        {"event": "OnCashouts", "payload": {"l": 9, "q": [{"m": 1.3, "a": 4.0}]}},
+        {"event": "OnProfits", "payload": {"l": 9, "q": [{"mult": 1.8, "amount": 6.5}]}},
+        {"event": "OnCrash", "payload": {"l": 9, "f": 2.5}},
+    ]
+    record = build_round_record(parse_events(raw))
+    assert record.f == Decimal("2.5")
+    assert record.cashout_diffs == [
+        (Decimal("1.3"), Decimal("4.0")),
+        (Decimal("1.8"), Decimal("6.5")),
+    ]
 
 
 # ----------------------------------------------------------------------

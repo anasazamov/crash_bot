@@ -19,6 +19,11 @@ CURRENCY = 87
 KS_PVAL_FAIL = 0.05
 CORR_THRESH = 0.03
 EXPLOIT_R2 = 0.02
+# --- Round-3 monitoring / HALT rule (committed design) ---
+# Halt the session once n >= HALT_N rounds are observed and the share of
+# rounds reaching 2x (p2 = n2/n) stays below HALT_P2.
+HALT_N = 5000
+HALT_P2 = 0.465
 
 # --- SignalR hub method names (placeholder defaults) ---
 # Capture mode (automation.ws_runner.capture_methods) overwrites these with the

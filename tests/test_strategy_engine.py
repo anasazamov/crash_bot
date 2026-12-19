@@ -1,6 +1,6 @@
 from decimal import Decimal
 
-from multiplier_demo.config import GOAL_FACTOR, ROUND_CAP, TARGET_MULT
+from multiplier_demo.config import GOAL_FACTOR, HALT_N, HALT_P2, ROUND_CAP, TARGET_MULT
 from multiplier_demo.strategy import DecisionKind, RoundRecord, StrategyConfig, StrategyEngine
 
 
@@ -163,3 +163,64 @@ def test_goal_matches_configured_factor() -> None:
     engine = make_engine("87.00")
     assert engine.goal == Decimal(str(GOAL_FACTOR * 87.0)).quantize(Decimal("0.01"))
     assert Decimal(str(TARGET_MULT)) == Decimal("2.0")
+
+
+# ----------------------------------------------------------------------
+# Round-3 monitoring: r_mle / p2 / HALT rule
+# ----------------------------------------------------------------------
+
+
+def test_r_mle_and_p2_zero_without_rounds() -> None:
+    engine = make_engine("100.00")
+    assert engine.r_mle() == 0.0
+    assert engine.p2() == 0.0
+    assert engine.halted is False
+
+
+def test_r_mle_and_p2_math() -> None:
+    engine = make_engine("100.00")
+    for i, crash in enumerate(["1.00", "1.50", "2.00", "3.00"], start=1):
+        engine.register_round(RoundRecord(round_id=i, crashed_at=Decimal(crash)))
+    # n=4, n0=1 (f==1.00), n2=2 (f>=2)
+    assert engine.session.n == 4
+    assert engine.session.n0 == 1
+    assert engine.session.n2 == 2
+    assert abs(engine.r_mle() - 1.01 * (1.0 - 1 / 4)) < 1e-12
+    assert abs(engine.p2() - 0.5) < 1e-12
+
+
+def test_halt_rule_halts_when_p2_below_threshold() -> None:
+    engine = make_engine("100.00")
+    # Synthetic state: HALT_N - 1 rounds observed, 2300 reached 2x.
+    engine.session.n = HALT_N - 1
+    engine.session.n2 = 2300
+    engine.session.n0 = 2000
+    assert engine.halted is False
+    # One more sub-2x round pushes n to HALT_N with p2 = 2300/5000 = 0.46 < 0.465.
+    engine.register_round(RoundRecord(round_id=HALT_N, crashed_at=Decimal("1.50")))
+    assert engine.session.n == HALT_N
+    assert engine.p2() < HALT_P2
+    assert engine.halted is True
+    assert engine.should_stop_session() is True
+    assert engine.play_round(crash=Decimal("2.00")) is None
+
+
+def test_halt_rule_does_not_halt_when_p2_at_or_above_threshold() -> None:
+    engine = make_engine("100.00")
+    engine.session.n = HALT_N - 1
+    engine.session.n2 = 2330
+    engine.session.n0 = 1900
+    engine.register_round(RoundRecord(round_id=HALT_N, crashed_at=Decimal("1.50")))
+    # p2 = 2330/5000 = 0.466 >= 0.465 -> no halt.
+    assert engine.session.n == HALT_N
+    assert engine.halted is False
+    assert engine.should_stop_session() is False
+
+
+def test_halt_rule_not_applied_below_halt_n() -> None:
+    engine = make_engine("100.00")
+    engine.session.n = HALT_N - 2
+    engine.session.n2 = 0
+    engine.register_round(RoundRecord(round_id=HALT_N - 1, crashed_at=Decimal("1.00")))
+    # n = HALT_N - 1 < HALT_N even though p2 = 0.
+    assert engine.halted is False

@@ -54,3 +54,19 @@ EV remains -3%: bold play wins more sessions, but losing sessions lose everythin
   capture/backtest must run on an unblocked network or VPN.
 - `settle()` pays the actual cash-out: `bet * cashout` if `cashout <= crash`,
   else `-bet`.
+
+## Round 3 findings
+- `bx` <-> `f` Spearman rho = +0.852 is **mechanical survivorship**: cash-outs
+  can only settle below the final crash `f`, so a final-`bx` correlation with
+  `f` carries no predictive information.
+- `bu` is flat vs `f` (rho = -0.011): the bet-size field carries no signal.
+- KS test rejects the RTP-implied shape: p = 3.85e-16 (shape deviation, not
+  just tail).
+- RTP MLE = 1.01 * (1 - n0/n) = 0.9745 vs tail estimate 2 * P(f >= 2) = 0.9642.
+- Keep `TARGET_MULT = 2.0`: empirical P(reach 1.5 * B0) = 0.6425.
+- HALT rule: stop the session once n >= 5000 observed rounds and
+  p2 = n2/n < 0.465 (engine `halted` flag; `config.HALT_N` / `config.HALT_P2`).
+- `c(m)` cashout feature (`edge_audit.cashout_feature`,
+  `edge_audit.test_cashout_predictive`) is pending live data: adopt only if
+  p < 0.001 on >= 20k rounds. It needs live-stream incremental cashout diffs
+  (`OnCashouts`/`OnProfits`), which `ws_bridge` now carries on round records.

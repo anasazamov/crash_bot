@@ -3,9 +3,11 @@ import random
 from multiplier_demo.config import RTP
 from multiplier_demo.strategy.edge_audit import (
     audit,
+    cashout_feature,
     crash_from_seed,
     ks_test_rtp,
     spearman,
+    test_cashout_predictive,
     check_bet_size_dependence,
     check_instant_crash_excess,
     check_kx_leak,
@@ -129,3 +131,42 @@ def test_crash_from_seed_bounds() -> None:
     value = crash_from_seed("seed", "client", "0")
     assert value >= 1.00
     assert value < 1000.0
+
+
+# ----------------------------------------------------------------------
+# Round-3: c(m) cashout feature and its predictive test
+# ----------------------------------------------------------------------
+
+
+def test_cashout_feature_computation() -> None:
+    diffs = [(1.2, 10.0), (2.5, 5.0)]
+    # Only the 1.2 cash-out is <= 1.5: 10.0 / 5.0 = 2.0
+    assert cashout_feature(diffs, 5.0, 1.5) == 2.0
+    # Both qualify: (10.0 + 5.0) / 5.0 = 3.0
+    assert cashout_feature(diffs, 5.0, 3.0) == 3.0
+    # bu <= 0 guard and empty diffs.
+    assert cashout_feature(diffs, 0.0, 1.5) == 0.0
+    assert cashout_feature([], 5.0, 1.5) == 0.0
+
+
+def test_cashout_predictive_synthetic() -> None:
+    # c(1.5) increases monotonically with f -> rho close to +1.
+    rounds = []
+    for i, f in enumerate([1.5, 2.0, 2.5, 3.0]):
+        rounds.append(
+            {
+                "f": f,
+                "bu": 10.0,
+                "cashout_diffs": [(1.2, 10.0 * (i + 1))],
+            }
+        )
+    rho, p, n_used = test_cashout_predictive(rounds)
+    assert n_used == 4
+    assert rho > 0.99
+    assert p < 0.05
+
+    # Rounds below m=1.5 and rounds without diffs/bu are excluded.
+    rounds.append({"f": 1.2, "bu": 10.0, "cashout_diffs": [(1.1, 5.0)]})
+    rounds.append({"f": 4.0})
+    rho, p, n_used = test_cashout_predictive(rounds)
+    assert n_used == 4

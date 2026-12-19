@@ -257,6 +257,50 @@ class RoundRecordWS:
     kx: Any = None
     bu: Any = None
     bx: Any = None
+    # Incremental (mult, amount) cash-out diffs streamed live via
+    # OnCashouts/OnProfits during the round, in arrival order. Feeds
+    # edge_audit.cashout_feature; the final bx alone is survivorship.
+    cashout_diffs: list[tuple[Decimal, Decimal]] = field(default_factory=list)
+
+
+# Candidate keys for the incremental cash-out row payload (`q`), which is not
+# fully documented upstream (q[].u / q[].v / q[].k / q[].win). First present
+# key wins; rows missing either side are skipped.
+_CASHOUT_MULT_KEYS: tuple[str, ...] = ("m", "mult", "multiplier", "k")
+_CASHOUT_AMOUNT_KEYS: tuple[str, ...] = ("a", "amount", "win", "w", "v")
+
+
+def _extract_cashout_diffs(fields: dict[str, Any]) -> list[tuple[Decimal, Decimal]]:
+    """Pull (mult, amount) pairs out of an OnCashouts/OnProfits payload.
+
+    Tolerant by design: reads the incremental row list ``q`` and maps each row
+    through the candidate key lists above. Unparseable rows are skipped.
+    """
+
+    rows = fields.get("q")
+    if not isinstance(rows, Iterable) or isinstance(rows, (str, bytes)):
+        return []
+    diffs: list[tuple[Decimal, Decimal]] = []
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        mult = None
+        amount = None
+        for key in _CASHOUT_MULT_KEYS:
+            if row.get(key) is not None:
+                mult = row[key]
+                break
+        for key in _CASHOUT_AMOUNT_KEYS:
+            if row.get(key) is not None:
+                amount = row[key]
+                break
+        if mult is None or amount is None:
+            continue
+        try:
+            diffs.append((Decimal(str(mult)), Decimal(str(amount))))
+        except (InvalidOperation, ValueError, TypeError):
+            continue
+    return diffs
 
 
 def _to_dict(payload: Any) -> dict[str, Any]:
@@ -307,11 +351,15 @@ def build_round_record(events: Iterable[NormalizedEvent]) -> RoundRecordWS:
 
     ``f`` comes from the latest ``OnCrash`` payload; ``fs``, ``kx``, ``v.bu``
     and ``v.bx`` come from the latest ``OnRegistration`` snapshot.
+    ``cashout_diffs`` accumulates the incremental ``(mult, amount)`` pairs
+    streamed by ``OnCashouts``/``OnProfits`` in arrival order.
     """
 
     record = RoundRecordWS()
     for event in events:
-        if event.event == "OnCrash":
+        if event.event in ("OnCashouts", "OnProfits"):
+            record.cashout_diffs.extend(_extract_cashout_diffs(event.fields))
+        elif event.event == "OnCrash":
             crash_value = event.fields.get("f")
             if crash_value is not None:
                 try:

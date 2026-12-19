@@ -1,0 +1,30 @@
+Spearman bu vs f: rho=-0.010848, p=9.763e-02
+Spearman bx vs f: rho=0.851973, p=0.000e+00
+
+bu quintile cut points: [5613296.52, 13132268.34, 32039720.88, 71726939.76]
+bu quintile | n | mean f | median f
+  Q1: n=4663, mean_f=4.1716, median_f=1.9300
+  Q2: n=4663, mean_f=4.1008, median_f=1.9400
+  Q3: n=4664, mean_f=4.2325, median_f=1.9500
+  Q4: n=4663, mean_f=4.0808, median_f=1.8900
+  Q5: n=4664, mean_f=4.1396, median_f=1.9100
+
+bx quintile cut points: [150309.06, 2164758.66, 10283027.7, 43434723.12]
+bx quintile | n | mean f | median f
+  Q1: n=4663, mean_f=1.1386, median_f=1.0900
+  Q2: n=4663, mean_f=1.5722, median_f=1.4400
+  Q3: n=4664, mean_f=2.7844, median_f=2.0450
+  Q4: n=4663, mean_f=5.9389, median_f=3.2900
+  Q5: n=4664, mean_f=9.2904, median_f=5.6450
+
+Subset f>=2: n=11240
+Subset Spearman bu vs f: rho=-0.013363, p=1.566e-01
+Subset Spearman bx vs f: rho=0.463485, p=0.000e+00
+bu (f>=2) quintile mean f: 7.1647, 7.0129, 7.2313, 7.1239, 7.1439
+bx (f>=2) quintile mean f: 3.3381, 6.1216, 7.2054, 7.7154, 11.2961
+
+ts sorted (sampled check): True
+First half bu vs f: rho=-0.006891, p=4.569e-01 (n=11658)
+Second half bu vs f: rho=-0.017244, p=6.262e-02 (n=11659)
+First half bx vs f: rho=0.845286, p=0.000e+00
+Second half bx vs f: rho=0.861075, p=0.000e+00
