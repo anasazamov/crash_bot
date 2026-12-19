@@ -8,6 +8,9 @@ from .automation.selectors import GameSelectors
 
 DEMO_MODE = True
 
+# --- Cloudflare Worker relay proxy (empty = direct connection) ---
+PROXY_URL = ""
+
 # --- Committed algorithm constants (senior quant design, do not redesign) ---
 # Defined before the strategy import below: strategy.edge_audit/engine import
 # these constants, and importing .strategy triggers this module's import chain.

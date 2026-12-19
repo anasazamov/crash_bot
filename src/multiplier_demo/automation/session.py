@@ -58,6 +58,10 @@ class BrowserSession:
         options.add_argument("--disable-blink-features=AutomationControlled")
         options.add_argument("--disable-dev-shm-usage")
         options.add_argument("--no-sandbox")
+        from ..config import PROXY_URL
+
+        if PROXY_URL:
+            options.add_argument(f"--proxy-server={PROXY_URL}")
         for extra_argument in self.config.chrome_arguments:
             options.add_argument(extra_argument)
         if self.config.headless:

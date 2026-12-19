@@ -10,3 +10,4 @@ game_frame.png
 crash_bot_monitoring.py
 .qwen/proxy_cert.pem
 .qwen/proxy_key.pem
+relay/node_modules/

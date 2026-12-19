@@ -1,0 +1,7 @@
+prefix_url=https://crash-relay.crashbot-relay.workers.dev/r/https%3A%2F%2F1xbet.com?rewrite=1
+url=https://crash-relay.crashbot-relay.workers.dev/r/https%3A%2F%2F1xbet.com?rewrite=1
+title=
+len=1704
+markers=['1xbet']
+interstitial=True
+verdict=INTERSTITIAL

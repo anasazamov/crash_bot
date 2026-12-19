@@ -1,0 +1,19 @@
+At line:1 char:344
++ ... ethod -Uri 'https://api.cloudflare.com/client/v4/accounts/a97b83c8638 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Unexpected token 'https://api.cloudflare.com/client/v4/accounts/a97b83c8638576d26a2f530bbd3ca7b4/workers/subdomain' -Headers $h -Method Put -Body '' in expression or statement.
+At line:1 char:485
++ ... in' -Headers $h -Method Put -Body '{"subdomain":"crash-relay"}'; $r | ...
++                                                    ~~~~~~~~~~~~~~
+Unexpected token ':"crash-relay"' in expression or statement.
+At line:1 char:500
++ ... '{"subdomain":"crash-relay"}'; $r | ConvertTo-Json -Depth 4 -Compress
++                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+The string is missing the terminator: '.
+At line:1 char:148
++ ... match 'oauth_token\s*=\s*"(["]+)"') { $t=$Matches[1] } else { $t=(Get ...
++                                                                 ~
+Missing closing '}' in statement block or type definition.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 

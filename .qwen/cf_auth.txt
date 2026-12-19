@@ -1,0 +1,12 @@
+Cloudflare auth check — 2026-12-19
+- wrangler 4.176.0 installed in D:\Crash Bot\crash_bot\relay (npm i -D wrangler)
+- `npx wrangler whoami` -> "You are not authenticated. Please run `wrangler login`."
+- Env CLOUDFLARE_API_TOKEN: not set
+- Env CLOUDFLARE_ACCOUNT_ID: not set
+- %USERPROFILE%\.wrangler and %USERPROFILE%\.config\.wrangler: do not exist
+
+Needed (either one):
+1. Interactive: run `npx wrangler login` in D:\Crash Bot\crash_bot\relay (opens browser OAuth), then re-run deploy steps.
+2. Non-interactive: set CLOUDFLARE_API_TOKEN (token with Workers Scripts:Edit permission) and CLOUDFLARE_ACCOUNT_ID env vars, or put them in relay/.dev.vars / wrangler secrets.
+
+Note: `wrangler deploy --temporary` exists for a throwaway preview account but gives a non-persistent URL; not suitable for a stable relay.
