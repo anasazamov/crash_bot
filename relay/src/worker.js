@@ -74,23 +74,30 @@ async function handleWebSocket(request, targetUrl) {
   if (u.protocol === "http:") u.protocol = "ws:";
   if (u.protocol === "https:") u.protocol = "wss:";
 
-  // forward cookies from the client request to the target
-  const fwd = new Headers();
+  // forward cookies/origin from the client request to the target
+  const h = {};
   const cookie = request.headers.get("cookie");
-  if (cookie) fwd.set("cookie", cookie);
+  if (cookie) h.cookie = cookie;
   const origin = request.headers.get("origin");
-  if (origin) fwd.set("origin", origin);
+  if (origin) h.origin = origin;
   const proto = request.headers.get("sec-websocket-protocol");
-  const opts = proto ? { headers: fwd, protocol: proto } : { headers: fwd };
-
-  let target;
-  try {
-    target = new WebSocket(u.toString(), opts);
-  } catch (e) {
-    server.close(1011, "target ws connect failed");
+  const urlStr = u.toString();
+  if (!h.origin) h.origin = u.origin; // URL normalizes wss->https for Origin
+  const variants = [
+    () => new WebSocket(urlStr, proto ? { headers: h, protocol: proto } : { headers: h }),
+    () => new WebSocket(urlStr),
+  ];
+  let target = null;
+  const errs = [];
+  for (const v of variants) {
+    try { target = v(); break; } catch (e) { errs.push((e && e.message ? e.message : String(e)).slice(0, 35)); }
+  }
+  if (!target) {
+    server.close(1011, ("allfail:" + errs.join(" | ")).slice(0, 120));
     return new Response(null, { status: 101, webSocket: client });
   }
-  target.accept();
+  // NOTE: no target.accept() — outbound sockets from new WebSocket() auto-connect;
+  // accept() is only for WebSocketPair server sockets and throws 1101 otherwise.
 
   target.addEventListener("message", (ev) => {
     try { server.send(ev.data); } catch (_) {}
@@ -157,7 +164,13 @@ export default {
     // WebSocket upgrade
     const upgrade = (request.headers.get("upgrade") || "").toLowerCase();
     if (upgrade === "websocket") {
-      return handleWebSocket(request, targetUrl);
+      try {
+        return await handleWebSocket(request, targetUrl);
+      } catch (e) {
+        const msg = (e && e.message) ? e.message : String(e);
+        const stack = String((e && e.stack) || "").split("\n").slice(0, 4).join(" ~ ");
+        return new Response("ERR1101: " + msg.slice(0, 150) + " || " + stack.slice(0, 300), { status: 500 });
+      }
     }
 
     // Forward request

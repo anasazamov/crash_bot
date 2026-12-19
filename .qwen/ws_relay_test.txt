@@ -1,0 +1,9 @@
+CONNECTED t=0.4s
+sent handshake
+RECV_ERR ConnectionClosedError: received 1011 (internal error) target ws connect failed; then sent 1011 (internal error) target ws connect failed
+
+EVENTS:
+{}
+
+SAMPLES:
+

@@ -1,0 +1,33 @@
+ROUND l=57076293 f=23.77 bu=True bx=3 ts=2026-12-19 12:26:39.794000+00:00
+PROBE sent PlaceBet [{"amount": 100, "currency": 87, "l": 57076293}] id=1
+PROBE sent PlaceBet [{"activity": 30, "currency": 87, "amount": 100, "l": 57076293}] id=2
+PROBE sent placeBet [{"amount": 100, "currency": 87, "l": 57076293}] id=3
+PROBE sent Bet [{"amount": 100, "currency": 87, "l": 57076293}] id=4
+PROBE sent CashOut [{"l": 57076293}] id=5
+PROBE sent cashOut [{"l": 57076293}] id=6
+PROBE sent TakeProfit [{"amount": 100, "currency": 87, "l": 57076293}] id=7
+ROUND l=57076327 f=3.01 bu=2193502.65 bx=0.0 ts=2026-12-19 12:26:58.392000+00:00
+ROUND l=57076343 f=14.11 bu=362213.03 bx=0.0 ts=2026-12-19 12:27:29.527000+00:00
+ROUND l=57076421 f=1.96 bu=971935.56 bx=0.0 ts=2026-12-19 12:27:45.637000+00:00
+ROUND l=57076459 f=2.06 bu=325622.47 bx=0.0 ts=2026-12-19 12:28:02.023000+00:00
+ROUND l=57076523 f=2.51 bu=583501.56 bx=0.0 ts=2026-12-19 12:28:19.587000+00:00
+ROUND l=57076555 f=6.82 bu=226292.22 bx=0.0 ts=2026-12-19 12:28:43.853000+00:00
+ROUND l=57076592 f=1.14 bu=1024527.09 bx=0.0 ts=2026-12-19 12:28:56.525000+00:00
+PROBE PlaceBet#1: result=null error="Failed to invoke 'PlaceBet' due to an error on the server. HubException: Method does not exist."
+PROBE PlaceBet#2: result=null error="Failed to invoke 'PlaceBet' due to an error on the server. HubException: Method does not exist."
+PROBE placeBet#3: result=null error="Failed to invoke 'placeBet' due to an error on the server. HubException: Method does not exist."
+PROBE Bet#4: result=null error=null
+PROBE CashOut#5: result=null error=null
+PROBE cashOut#6: result=null error=null
+PROBE TakeProfit#7: result=null error="Failed to invoke 'TakeProfit' due to an error on the server. HubException: Method does not exist."
+
+EVENTS: {"HANDSHAKE": 1, "OnRegistration": 1, "type3": 8, "OnCashouts": 57, "OnProfits": 82, "OnCrash": 8, "OnBet": 1, "OnCashout": 2, "OnTops": 2, "OnStage": 8, "OnBets": 62, "OnBetting": 8, "OnStart": 7}
+
+RAW ECHOES:
+OnBet: {"ok": false, "l": 0, "i": 0, "t": 0, "ec": 157176, "et": "Wrong request parameters", "ts": 1797683200080}
+OnCashout: {"ok": false, "l": 0, "i": 0, "ec": 157176, "et": "Wrong request parameters", "ts": 1797683200081}
+OnCashout: {"ok": false, "l": 0, "i": 0, "ec": 157308, "et": "Customer temporarily blocked for sending too many messages", "ts": 1797683200101}
+OnTops: {"q": [{"tps": [{"tp": 0, "stps": [2]}, {"tp": 1, "stps": [2]}], "u": "*******65", "bet": 9467.79, "win": 224670.87, "k": 23.73, "t": 1797683169}, {"tps": [{"tp": 0, "stps": [2]}, {"tp": 1, "stps": [2]}], "u": "*******03", "bet": 1820.29, "win": 42613, "k": 23.41, "t": 1797683171}, {"tps": [{"tp": 0, "stps": [2]}, {"tp": 1, "stps": [2]}], "u": "*******83", "bet": 1915.56, "win": 41127.23, "k": 21.
+OnTops: {"q": [{"tps": [{"tp": 1, "stps": [2]}], "u": "*******81", "bet": 4546.38, "win": 9320.08, "k": 2.05, "t": 1797683265}]}
+
+ALL ROUNDS SEEN: 9

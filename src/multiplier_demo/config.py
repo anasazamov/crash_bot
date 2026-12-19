@@ -32,8 +32,11 @@ HALT_P2 = 0.465
 # Capture mode (automation.ws_runner.capture_methods) overwrites these with the
 # names discovered from window.__crashInvokes. The placeholders below are
 # guesses only; DOM clicks remain the fallback until capture has run.
-BET_METHOD = "PlaceBet"
-CASHOUT_METHOD = "CashOut"
+BET_METHOD = "Bet"          # live-probed 2026-12-19 via WS relay: PlaceBet -> HubException "Method does not exist"; Bet -> ok
+CASHOUT_METHOD = "CashOut"  # live-probed: CashOut ok (cashOut also accepted, case-insensitive hub?)
+# Prefix-mode WS relay: append urlencoded wss:// target, e.g. RELAY_WS_URL + quote("wss://mm.1xbet.com/games-frame/sockets/crash?...")
+# See scripts/ws_collector.py for a working headless client (no browser needed).
+RELAY_WS_URL = "wss://crash-relay.crashbot-relay.workers.dev/r/"
 
 from .strategy.models import StrategyConfig  # noqa: E402
 

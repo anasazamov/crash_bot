@@ -1,0 +1,3 @@
+2026-12-19 17:29:41,812 | INFO | Offline simulation | sessions=2000
+ bold | P(profit)=0.6415 | mean_rounds=2.01 | mean_profit=-3.07
+timid | P(profit)=0.2710 | mean_rounds=300.00 | mean_profit=-3.55
