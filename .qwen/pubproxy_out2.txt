@@ -1,0 +1,12 @@
+LIST SIZE 114
+54.39.158.138:3129 FAIL URLError: <urlopen error timed out>
+187.172.50.220:999 FAIL URLError: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующ
+145.220.227.23:3129 FAIL URLError: <urlopen error timed out>
+8.213.151.128:3129 FAIL URLError: <urlopen error timed out>
+47.89.159.212:8081 FAIL URLError: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующ
+113.53.29.176:8080 FAIL URLError: <urlopen error timed out>
+1.10.248.249:8080 FAIL URLError: <urlopen error timed out>
+170.81.211.79:8080 FAIL URLError: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующ
+80.246.16.3:3129 FAIL URLError: <urlopen error [WinError 10061] Подключение не установлено, т.к. конечный компью
+103.172.255.26:84 FAIL URLError: <urlopen error timed out>
+WORKING_PROXY: none

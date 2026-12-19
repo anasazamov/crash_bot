@@ -1,0 +1,8 @@
+8.211.194.85:443 1xbet FAIL URLError: <urlopen error [WinError 10054] Удаленный хост принудительно
+172.104.80.244:8080 1xbet FAIL URLError: <urlopen error [WinError 10061] Подключение не установлено, 
+172.104.80.244:8080 example FAIL URLError: <urlopen error [WinError 10061] Подключение не установлено, 
+8.211.194.85:443 example FAIL URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur
+206.135.47.109:999 1xbet FAIL URLError: <urlopen error [WinError 10054] Удаленный хост принудительно
+206.135.47.109:999 example FAIL URLError: <urlopen error Remote end closed connection without response
+189.127.167.136:8080 1xbet FAIL URLError: <urlopen error timed out>
+189.127.167.136:8080 example FAIL URLError: <urlopen error timed out>
