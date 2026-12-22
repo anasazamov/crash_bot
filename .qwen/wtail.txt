@@ -15,3 +15,42 @@
 
 Successfully created tail, expires at 2026-12-19T18:11:24Z
 Connected to crash-relay, waiting for logs...
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Exception Thrown @ 19.12.2026, 17:13:36
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTypeError: Websockets obtained from the 'new WebSocket()' constructor cannot call accept[0m
+
+      at handleWebSocket (file:///bundle/worker.js:94:10)
+      at Object.fetch (file:///bundle/worker.js:167:14)
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mError: The Workers runtime canceled this request because it detected that your Worker's code had hung and would never generate a response. Refer to: https://developers.cloudflare.com/workers/observability/errors/[0m
+
+
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Exception Thrown @ 19.12.2026, 17:13:36
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTypeError: Websockets obtained from the 'new WebSocket()' constructor cannot call accept[0m
+
+      at handleWebSocket (file:///bundle/worker.js:94:10)
+      at Object.fetch (file:///bundle/worker.js:167:14)
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mError: The Workers runtime canceled this request because it detected that your Worker's code had hung and would never generate a response. Refer to: https://developers.cloudflare.com/workers/observability/errors/[0m
+
+
+GET https://crash-relay.crashbot-relay.workers.dev/ - Ok @ 19.12.2026, 17:15:12
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55 - Ok @ 19.12.2026, 17:15:16
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mError: The Workers runtime canceled this request because it detected that your Worker's code had hung and would never generate a response. Refer to: https://developers.cloudflare.com/workers/observability/errors/[0m
+
+
+GET https://crash-relay.crashbot-relay.workers.dev/ - Ok @ 19.12.2026, 17:16:12
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Ok @ 19.12.2026, 17:16:32
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Unknown @ 19.12.2026, 17:16:44
+GET https://crash-relay.crashbot-relay.workers.dev/ - Ok @ 19.12.2026, 17:18:01
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Unknown @ 19.12.2026, 17:18:32
+  (warn) waitUntil() tasks did not complete within the allowed time after invocation end and have been cancelled. See: https://developers.cloudflare.com/workers/runtime-apis/context/#waituntil
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Unknown @ 19.12.2026, 17:18:20
+  (warn) waitUntil() tasks did not complete within the allowed time after invocation end and have been cancelled. See: https://developers.cloudflare.com/workers/runtime-apis/context/#waituntil
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Ok @ 19.12.2026, 17:21:39
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Ok @ 19.12.2026, 17:26:14
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Ok @ 19.12.2026, 17:36:52
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Ok @ 19.12.2026, 17:40:04
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Ok @ 19.12.2026, 17:40:21
+GET https://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%3D1%26gr%3D830%26whence%3D55%26fcountry%3D192%26appGuid%3Dgames-web-host-b2c-web-v3%26lng%3Den%26v%3D1.5 - Ok @ 19.12.2026, 17:40:39

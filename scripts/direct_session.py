@@ -1,0 +1,197 @@
+"""Live bold-play session over the direct SignalR WS client (no browser).
+
+Flow: connect -> Account -> on each OnStart place the bold stake with
+auto-cashout x=TARGET_MULT -> settle on OnCrash (using the cashout multiple
+from OnCashouts when it matches our bet, else TARGET_MULT) -> record rounds to
+artifacts\\direct_rounds_<UTCts>.json -> stop after --rounds N or the engine
+HALT rule.
+"""
+
+from __future__ import annotations
+
+import argparse
+import asyncio
+import json
+import sys
+from datetime import datetime, timezone
+from decimal import Decimal
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+SRC_DIR = PROJECT_ROOT / "src"
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+from multiplier_demo.automation.direct_client import (  # noqa: E402
+    HOST_FALLBACK_CHAIN,
+    DirectCrashClient,
+    account_id_from_token,
+)
+from multiplier_demo.config import TARGET_MULT  # noqa: E402
+from multiplier_demo.strategy.engine import StrategyEngine  # noqa: E402
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Direct WS bold-play session.")
+    parser.add_argument("--rounds", type=int, default=20, help="Stop after N rounds.")
+    parser.add_argument("--host", default=None, help="Force a specific WS host.")
+    parser.add_argument("--timeout", type=int, default=1200, help="Overall seconds.")
+    return parser.parse_args()
+
+
+def find_cashout_mult(cashouts_message: dict, stage: int, stake: Decimal) -> Decimal | None:
+    """Extract our bet's cashout multiple from an OnCashouts push, if present.
+
+    The OnCashouts argument shape is not pinned down in the HAR; this tries the
+    plausible shapes (list of dicts, dict keyed by stage) and matches on stage
+    and stake. Returns None when no match is found.
+    """
+
+    args = cashouts_message.get("arguments") or []
+    candidates: list = []
+    for arg in args:
+        if isinstance(arg, list):
+            candidates.extend(item for item in arg if isinstance(item, dict))
+        elif isinstance(arg, dict):
+            candidates.append(arg)
+    for item in candidates:
+        if int(item.get("stage", item.get("l", -1))) != stage:
+            continue
+        bet = item.get("bet")
+        if bet is not None and Decimal(str(bet)) != stake:
+            continue
+        x = item.get("x", item.get("cashout"))
+        if x is not None:
+            return Decimal(str(x))
+        return Decimal(str(TARGET_MULT))
+    return None
+
+
+async def run_session(args: argparse.Namespace) -> int:
+    engine = StrategyEngine()
+    client = DirectCrashClient()
+    rounds: list[dict] = []
+    current: dict | None = None  # pending bet for the live round
+    started_at = datetime.now(timezone.utc)
+
+    def on_start(message: dict) -> None:
+        nonlocal current
+        arg = (message.get("arguments") or [{}])[0]
+        stage = int(arg.get("l", -1))
+        if current is not None or stage < 0:
+            return
+        if engine.should_stop_session() or engine.rounds_played >= args.rounds:
+            return
+        stake = engine.next_stake()
+        if stake <= Decimal("0"):
+            return
+        current = {"l": stage, "stake": stake, "cashout_mult": Decimal(str(TARGET_MULT))}
+        asyncio.ensure_future(client.bet(stage, float(stake), TARGET_MULT))
+
+    def on_cashouts(message: dict) -> None:
+        if current is None:
+            return
+        arg = (message.get("arguments") or [{}])[0]
+        stage = int(arg.get("l", arg.get("stage", current["l"]))) if isinstance(arg, dict) else current["l"]
+        mult = find_cashout_mult(message, current["l"], current["stake"])
+        if mult is not None:
+            current["cashout_mult"] = mult
+
+    def on_crash(message: dict) -> None:
+        nonlocal current
+        arg = (message.get("arguments") or [{}])[0]
+        stage = int(arg.get("l", -1))
+        crash = Decimal(str(arg.get("f")))
+        if current is None or stage != current["l"]:
+            return
+        stake = current["stake"]
+        cashout_mult = current["cashout_mult"]
+        settled = engine.settle_bet(
+            round_id=engine.rounds_played + 1,
+            stake=stake,
+            crashed_at=crash,
+            cashout_mult=cashout_mult,
+        )
+        engine.rounds_played += 1
+        won = settled.won
+        rounds.append(
+            {
+                "l": stage,
+                "crash": float(crash),
+                "stake": float(stake),
+                "cashout_mult": float(cashout_mult),
+                "won": won,
+                "bankroll": float(engine.session.current_bankroll),
+            }
+        )
+        print(
+            f"round {engine.rounds_played}: f={crash} stake={stake} "
+            f"x={cashout_mult} {'WIN' if won else 'LOSS'} bankroll={engine.session.current_bankroll}",
+            flush=True,
+        )
+        current = None
+
+    client.register("OnStart", on_start)
+    client.register("OnCashouts", on_cashouts)
+    client.register("OnCrash", on_crash)
+
+    async def driver() -> None:
+        await client.connect(args.host)
+
+    client.load_tokens()
+    account_id = account_id_from_token(client.refresh_token or "")
+    if account_id is None:
+        print("WARNING: could not derive account id from token; skipping Account call.")
+    else:
+        # Account must be sent right after handshake; wrap connect to do it.
+        import websockets
+
+        async def connect_with_account(host: str | None = None) -> None:
+            client.load_tokens()
+            hosts = [host] if host else list(HOST_FALLBACK_CHAIN)
+            for candidate in hosts:
+                try:
+                    client.ensure_token(candidate)
+                    async with websockets.connect(
+                        client.ws_url(candidate), max_size=2**22
+                    ) as ws:
+                        client.ws = ws
+                        client.connected_host = candidate
+                        await client._handshake()
+                        await client.account(account_id)
+                        await client._recv_loop()
+                    return
+                except Exception:  # noqa: BLE001
+                    client.ws = None
+            raise RuntimeError("All hosts failed")
+
+        client.connect = connect_with_account  # type: ignore[method-assign]
+
+    try:
+        await asyncio.wait_for(driver(), timeout=args.timeout)
+    except (asyncio.TimeoutError, KeyboardInterrupt):
+        print("Session interrupted/timeout; writing partial rounds.")
+    except RuntimeError as exc:
+        print(f"Connection error: {exc}")
+
+    ts = started_at.strftime("%Y%m%d_%H%M%S")
+    out_path = PROJECT_ROOT / "artifacts" / f"direct_rounds_{ts}.json"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(rounds, indent=2), encoding="utf-8")
+
+    session = engine.session
+    delta = session.current_bankroll - session.starting_bankroll
+    print("--- summary ---")
+    print(f"rounds_played={engine.rounds_played} n={session.n} n0={session.n0} n2={session.n2}")
+    print(f"p2={engine.p2():.4f} bankroll_delta={delta} final_bankroll={session.current_bankroll}")
+    print(f"halted={engine.halted} rounds_file={out_path}")
+    return 0
+
+
+def main() -> None:
+    args = parse_args()
+    raise SystemExit(asyncio.run(run_session(args)))
+
+
+if __name__ == "__main__":
+    main()

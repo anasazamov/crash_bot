@@ -1,0 +1,4 @@
+List of devices attached
+f494440e0512	device
+
+11

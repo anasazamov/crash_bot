@@ -1,0 +1,57 @@
+Microsoft PnP Utility
+
+Instance ID:                SWC\VID8086_DTT_1.0\00
+Device Description:         Intel(R) Dynamic Tuning Technology Device Component
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Problem
+Problem Code:               28 (0x1C) [CM_PROB_FAILED_INSTALL]
+Problem Status:             0xC0000490
+
+Instance ID:                ACPI\RTK5452\1
+Device Description:         Unknown
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Problem
+Problem Code:               28 (0x1C) [CM_PROB_FAILED_INSTALL]
+Problem Status:             0xC0000490
+
+Instance ID:                SWC\VID8086_PPM_Provisioning_C0662_1.0\00
+Device Description:         Intel(R) PPM Provisioning Package
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Problem
+Problem Code:               28 (0x1C) [CM_PROB_FAILED_INSTALL]
+Problem Status:             0xC0000490
+
+Instance ID:                ROOT\WPD\0000
+Device Description:         Microsoft Visual Studio Location Simulator Sensor
+Class Name:                 Sensor
+Class GUID:                 {5175d334-c371-4806-b3ba-71fd53c9258d}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Problem
+Problem Code:               31 (0x1F) [CM_PROB_FAILED_ADD]
+Problem Status:             0xC0000001
+Driver Name:                oem28.inf
+
+Instance ID:                SWC\VID8086_DTTCFG_1.0\00
+Device Description:         Intel(R) Dynamic Tuning Technology Updater Component
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Problem
+Problem Code:               28 (0x1C) [CM_PROB_FAILED_INSTALL]
+Problem Status:             0xC0000490
+
+Instance ID:                USB\VID_0000&PID_0002\5&230b5917&0&4
+Device Description:         Неизвестное USB-устройство (сбой запроса дескриптора устройства)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Стандартный USB хост-контроллер)
+Status:                     Problem
+Problem Code:               43 (0x2B) [CM_PROB_FAILED_POST_START]
+Driver Name:                usb.inf
+

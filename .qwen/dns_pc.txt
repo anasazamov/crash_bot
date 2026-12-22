@@ -1,0 +1,11 @@
+*** ns.uzpak.uz can't find 1xbet.com: Server failed
+Server:  ns.uzpak.uz
+Address:  195.158.0.1
+
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+/system/bin/sh: nslookup: inaccessible or not found

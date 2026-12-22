@@ -1,0 +1,2 @@
+ping: unknown host 1xbet.com
+connect: Network is unreachable

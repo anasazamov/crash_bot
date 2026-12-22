@@ -1,0 +1,2 @@
+/system/bin/sh: wget: inaccessible or not found
+/system/bin/sh: wget: inaccessible or not found

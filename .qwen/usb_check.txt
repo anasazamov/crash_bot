@@ -1,0 +1,8 @@
+
+FriendlyName              Status InstanceId                                                  
+------------              ------ ----------                                                  
+Samsung SSD 9100 PRO 2TB  OK     SCSI\DISK&VEN_NVME&PROD_SAMSUNG_SSD_9100\5&1E1E2F27&0&000000
+spacedesk Android Control OK     ROOT\SPACEDESK_ANDROID_CONTROL\0000                         
+
+
+

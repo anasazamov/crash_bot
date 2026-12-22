@@ -1,0 +1,64 @@
+12-22 15:22:11.361  1576  1610 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{ba1e351 u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{8d6a7b6 4199 (unknown name)/2000/u-1 remote:3e56ddb}: process gone or crashing
+12-22 15:22:11.381   880  1117 W netd    : dnssd_clientstub DNSServiceProcessResult called with NULL DNSServiceRef
+12-22 15:22:11.382  1576  1594 D MiuiMultiWindowAdapter: MiuiMultiWindowAdapter::getFreeformBlackList::sSmallWindowBlackList = [com.miui.securitycenter, com.miui.weather2, com.miui.miservice, com.android.calendar, com.xiaomi.calendar, com.android.contacts, com.miui.mishare.connectivity, com.android.settings, com.android.printspooler, com.miui.backup, com.miui.huanji, com.miui.calculator, com.android.deskclock, com.android.thememanager, com.mfashiongallery.emag, com.miui.virtualsim, com.miui.smarttravel, com.mi.health, com.android.camera, com.lbe.security.miui, com.miui.cleanmaster, com.miui.newhome, com.miui.voiceassist, com.android.phone, com.miui.yellowpage, com.android.updater, com.miui.tsmclient, com.miui.securitycore, com.xiaomi.account, com.xiaomi.shop, com.mipay.wallet, com.xiaomi.youpin, com.xiaomi.hm.health, com.miui.bugreport, com.xiaomi.mibrain.speech, com.xiaomi.mimoji, com.xiaomi.scanner, com.duokan.phone.remotecontroller, com.miui.hybrid, com.android.incallui, com.miui.video, com.miui.videoplayer, com.miui.fm, com.miui.packageinstaller, com.mi.android.globallauncher, com.mi.android.globallauncher-poco, com.google.android.dialer, com.google.android.apps.magazines, com.miui.compass, com.miui.greenguard, com.kiteguard, com.google.android.apps.prodcasts, com.google.ar.lens, com.xiangkan.android, com.android.bankabc, com.sohu.inputmethod.sogou, com.tencent.mtt, com.shyz.toutiao, com.netease.mc.mi, com.outfit7.talkingtomgoldrun.mi, com.doudz.mi, com.wepie.snake.new.mi, cn.jj, com.standddz002.mi, com.miHoYo.bh3.mi, com.qqgame.hlddz, com.happyelements.AndroidAnimal, com.minitech.miniworld.TMobile.mi, com.mfp.jelly.xiaomi, com.lilithgames.afk.mi, com.tencent.peng, com.teenpatti.hd.gold, blockpuzzle.jewelgames.jewelslegend, com.playgendary.tanks, com.chillingo.robberybobfree.android.row, com.episodeinteractive.android.catalog, com.playrix.township, com.ansangha.drdriving, com.google.android.youtube, com.gbits.atm.mi, com.tencent.tetris, com.sukhavati.gotoplaying.bubble.BubbleShooter.mint, com.block.puzzle.game.hippo.mi, com.youzu.bs.mi, com.miHoYo.Yuanshen, com.baidu.BaiduMap, com.google.android.googlequicksearchbox, com.appsomniacs.da2, com.android.stk, com.feiyu.carrot3.mi, com.popcap.pvz2cthdxm, com.google.android.googlequicksearchbox, com.mxtech.videoplayer.ad, com.miui.securitycenter]
+12-22 15:22:11.384   880  1117 W netd    : dnssd_clientstub DNSServiceProcessResult called with NULL DNSServiceRef
+12-22 15:22:11.433  1275  1275 I Situation: batch: handle:26, flag:0,samplingPeriodNs:66667000 maxBatchReportLatencyNs:0
+12-22 15:22:11.447   990  2982 I BufferQueueConsumer: [](id:3de00000109,api:0,p:-1,c:990) connect(): controlledByApp=false
+12-22 15:22:11.454  4199  4199 I Monkey  : ## Network stats: elapsed time=55ms (0ms mobile, 0ms wifi, 55ms not connected)
+12-22 15:22:11.456   990  2982 I BufferQueueProducer: [Splash Screen org.xbet.client1#0](id:3de00000109,api:2,p:1576,c:990) connect(): api=2 producerControlledByApp=false
+12-22 15:22:11.510   990  2499 I BufferQueueProducer: [com.miui.securitycenter/com.miui.appmanager.AMAppInfomationActivity#0](id:3de000000fd,api:1,p:32758,c:990) disconnect(): api=1
+12-22 15:22:11.676   880  1117 W netd    : dnssd_clientstub DNSServiceProcessResult called with NULL DNSServiceRef
+12-22 15:22:11.821   919   986 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:1517
+12-22 15:22:11.907  4222  4222 I AGConnectProvider: AGConnectInitializeProvider#onCreate
+12-22 15:22:11.907  4222  4222 I AGConnectInstance: AGConnectInstance#initialize
+12-22 15:22:11.907  4222  4222 W AGConnectServicesConfig: config is null, create new config
+12-22 15:22:11.909  4222  4222 D AGC_Instance: AGConnectInstanceImpl init
+12-22 15:22:11.909  4222  4222 D AGC_Instance: AGConnectInstanceImpl init end
+12-22 15:22:12.106  4222  4309 W chromium: [WARNING:net/dns/dns_config_service_android.cc:69] Failed to read DnsConfig.
+12-22 15:22:12.188  4222  4356 I CameraManagerGlobal: Connecting to camera service
+12-22 15:22:12.448   990  2499 I BufferQueueConsumer: [](id:3de0000010a,api:0,p:-1,c:990) connect(): controlledByApp=false
+12-22 15:22:12.477   990  2499 I BufferQueueProducer: [org.xbet.client1/org.xplatform.client1.LauncherAliasColor#0](id:3de0000010a,api:1,p:4222,c:990) connect(): api=1 producerControlledByApp=false
+12-22 15:22:12.502  1275  1275 I Accelerometer: batch: handle:0, flag:0,samplingPeriodNs:80000000 maxBatchReportLatencyNs:0
+12-22 15:22:12.504   990  1017 I BufferQueueProducer: [Splash Screen org.xbet.client1#0](id:3de00000109,api:2,p:1576,c:990) disconnect(): api=2
+12-22 15:22:12.682   990   990 I BufferQueueConsumer: [Splash Screen org.xbet.client1#0](id:3de00000109,api:0,p:-1,c:990) disconnect()
+12-22 15:22:12.704   990  2499 I BufferQueueProducer: [org.xbet.client1/org.xplatform.client1.LauncherAliasColor#0](id:3de0000010a,api:1,p:4222,c:990) disconnect(): api=1
+12-22 15:22:12.705   990  2499 I BufferQueueProducer: [org.xbet.client1/org.xplatform.client1.LauncherAliasColor#0](id:3de0000010a,api:1,p:4222,c:990) connect(): api=1 producerControlledByApp=false
+12-22 15:22:12.721  1275  1275 I VGyroscope: batch: handle:3, flag:0,samplingPeriodNs:80000000 maxBatchReportLatencyNs:0
+12-22 15:22:12.721  1275  1275 I Accelerometer: batch: handle:0, flag:0,samplingPeriodNs:80000000 maxBatchReportLatencyNs:0
+12-22 15:22:12.722  1275  1275 I Magnetic: batch: handle:1, flag:0, samplingPeriodNs:80000000,maxBatchReportLatencyNs:0
+12-22 15:22:12.807  4222  4222 I BufferQueueConsumer: [](id:107e00000000,api:0,p:0,c:4222) connect(): controlledByApp=true
+12-22 15:22:12.867  1275  1275 I Magnetic: batch: handle:1, flag:0, samplingPeriodNs:200000000,maxBatchReportLatencyNs:0
+12-22 15:22:12.898  4222  4421 I BufferQueueConsumer: [](id:107e00000001,api:0,p:0,c:4222) connect(): controlledByApp=true
+12-22 15:22:12.940  4222  4424 D SurfaceUtils: connecting to surface 0xb400006ec4553010, reason connectToSurface
+12-22 15:22:12.940  4222  4424 I BufferQueueProducer: [SurfaceTexture-1-4222-1](id:107e00000001,api:3,p:4222,c:4222) connect(): api=3 producerControlledByApp=true
+12-22 15:22:12.940  4222  4424 D SurfaceUtils: disconnecting from surface 0xb400006ec4553010, reason connectToSurface(reconnect)
+12-22 15:22:12.940  4222  4424 I BufferQueueProducer: [SurfaceTexture-1-4222-1](id:107e00000001,api:3,p:4222,c:4222) disconnect(): api=3
+12-22 15:22:12.940  4222  4424 D SurfaceUtils: connecting to surface 0xb400006ec4553010, reason connectToSurface(reconnect)
+12-22 15:22:12.940  4222  4424 I BufferQueueProducer: [SurfaceTexture-1-4222-1](id:107e00000001,api:3,p:4222,c:4222) connect(): api=3 producerControlledByApp=true
+12-22 15:22:12.942   990   990 I BufferQueueConsumer: [com.miui.securitycenter/com.miui.appmanager.AMAppInfomationActivity#0](id:3de000000fd,api:0,p:-1,c:990) disconnect()
+12-22 15:22:12.981  4222  4424 D SurfaceUtils: connecting to surface 0xb400006ec4573010, reason connectToSurface
+12-22 15:22:12.981  4222  4424 I BufferQueueProducer: [SurfaceTexture-0-4222-0](id:107e00000000,api:3,p:4222,c:4222) connect(): api=3 producerControlledByApp=true
+12-22 15:22:12.981  4222  4424 D SurfaceUtils: disconnecting from surface 0xb400006ec4573010, reason connectToSurface(reconnect)
+12-22 15:22:12.981  4222  4424 I BufferQueueProducer: [SurfaceTexture-0-4222-0](id:107e00000000,api:3,p:4222,c:4222) disconnect(): api=3
+12-22 15:22:12.981  4222  4424 D SurfaceUtils: connecting to surface 0xb400006ec4573010, reason connectToSurface(reconnect)
+12-22 15:22:12.981  4222  4424 I BufferQueueProducer: [SurfaceTexture-0-4222-0](id:107e00000000,api:3,p:4222,c:4222) connect(): api=3 producerControlledByApp=true
+12-22 15:22:13.052  4222  4424 D SurfaceUtils: disconnecting from surface 0xb400006ec4553010, reason disconnectFromSurface
+12-22 15:22:13.052  4222  4424 I BufferQueueProducer: [SurfaceTexture-1-4222-1](id:107e00000001,api:3,p:4222,c:4222) disconnect(): api=3
+12-22 15:22:13.379   919   986 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:1518
+12-22 15:22:15.052  4222  4222 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED_FOR_CONNECTION, resolution=null, message=null, clientMethodKey=null}
+12-22 15:22:16.075  1275  1275 I Accelerometer: batch: handle:0, flag:0,samplingPeriodNs:80000000 maxBatchReportLatencyNs:0
+12-22 15:22:16.148  1275  1275 I VGyroscope: batch: handle:3, flag:0,samplingPeriodNs:80000000 maxBatchReportLatencyNs:0
+12-22 15:22:16.148  1275  1275 I Accelerometer: batch: handle:0, flag:0,samplingPeriodNs:80000000 maxBatchReportLatencyNs:0
+12-22 15:22:16.149  1275  1275 I Magnetic: batch: handle:1, flag:0, samplingPeriodNs:80000000,maxBatchReportLatencyNs:0
+12-22 15:22:16.233  1275  1275 I Magnetic: batch: handle:1, flag:0, samplingPeriodNs:200000000,maxBatchReportLatencyNs:0
+12-22 15:22:16.446   990   990 W SurfaceFlingerInspector: slow HwComposer, duration=5s, total=159, timeOut=3, Max=32ms, timeOutAvg=26ms.
+12-22 15:22:18.889   919   986 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:1519
+12-22 15:22:31.618  1576  4423 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@2af228e
+12-22 15:22:47.913   919   986 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:1520
+12-22 15:23:01.649  1576  4426 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@98dde45
+12-22 15:23:11.384   880  1117 W netd    : dnssd_clientstub DNSServiceProcessResult called with NULL DNSServiceRef
+12-22 15:23:11.388   880  1117 W netd    : dnssd_clientstub DNSServiceProcessResult called with NULL DNSServiceRef
+12-22 15:23:11.684   880  1117 W netd    : dnssd_clientstub DNSServiceProcessResult called with NULL DNSServiceRef
+12-22 15:23:12.602  4222  4371 W System.err: java.net.UnknownHostException: original: original: Unable to resolve host "s2zg0bhwgyuuin.com": No address associated with hostname android.system.GaiException: android_getaddrinfo failed: EAI_NODATA (No address associated with hostname)additional: https://s2zg0bhwgyuuin.com/log/Android nulladditional: https://s2zg0bhwgyuuin.com/log/Android
+12-22 15:23:12.603  4222  4371 W System.err: 	at okhttp3.internal.connection.RealCall.d(SourceFile:130)
+12-22 15:23:12.603  4222  4371 W System.err: 	at okhttp3.internal.connection.RealCall$AsyncCall.run(SourceFile:42)

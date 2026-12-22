@@ -66,6 +66,11 @@ def parse_args() -> argparse.Namespace:
         help="Capture mode: one manual bet + one manual cash-out to discover hub methods.",
     )
     mode_group.add_argument(
+        "--relay",
+        action="store_true",
+        help="Headless mode: play a bold-play session over the CF Worker WS relay (no browser).",
+    )
+    mode_group.add_argument(
         "--simulate",
         type=int,
         default=None,
@@ -551,6 +556,25 @@ def main() -> None:
 
     if args.audit is not None or args.simulate is not None:
         _run_offline_modes(args)
+        return
+
+    if args.relay:
+        from multiplier_demo.automation.relay_runner import RelayRunner
+
+        runner = RelayRunner(
+            strategy=StrategyEngine(),
+            output_path=PROJECT_ROOT / ".qwen" / "relay_session.json",
+            max_wall_clock_seconds=280.0,
+        )
+        stats = runner.run()
+        print(
+            f"RELAY SESSION | rounds_played={stats['rounds_played']} | bankroll={stats['bankroll']} "
+            f"| pnl={stats['realized_pnl']} | wins={stats['wins']} | losses={stats['losses']} "
+            f"| bet_ok={stats['bet_ok']} bet_fail={stats['bet_fail']} "
+            f"| cashout_ok={stats['cashout_ok']} cashout_fail={stats['cashout_fail']} "
+            f"| stop={stats['stop_reason']}",
+            flush=True,
+        )
         return
 
     app_config = AppConfig()

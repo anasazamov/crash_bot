@@ -1,0 +1,40 @@
+12-22 15:22:11.670  4222  4222 W HMSSDK_PushPreferences: get new sharedPreferences failed,start to get from context. 
+12-22 15:22:11.907  4222  4222 I AGConnectProvider: AGConnectInitializeProvider#onCreate
+12-22 15:22:11.907  4222  4222 I AGConnectInstance: AGConnectInstance#initialize
+12-22 15:22:11.907  4222  4222 W AGConnectServicesConfig: config is null, create new config
+12-22 15:22:11.909  4222  4222 D AGC_Instance: AGConnectInstanceImpl init
+12-22 15:22:11.909  4222  4222 D AGC_Instance: AGConnectInstanceImpl init end
+12-22 15:22:12.013  4222  4296 I chromium: [1222/152212.013361:INFO:android_webview/browser/variations/variations_seed_loader.cc:63] Failed to open file for reading.: No such file or directory (2)
+12-22 15:22:12.106  4222  4309 W chromium: [WARNING:net/dns/dns_config_service_android.cc:69] Failed to read DnsConfig.
+12-22 15:22:12.188  4222  4356 I CameraManagerGlobal: Connecting to camera service
+12-22 15:22:12.192  1177  1177 W ServiceManager: Permission failure: android.permission.CAMERA_OPEN_CLOSE_LISTENER from uid=10260 pid=4222
+12-22 15:22:12.477   990  2499 I BufferQueueProducer: [org.xbet.client1/org.xplatform.client1.LauncherAliasColor#0](id:3de0000010a,api:1,p:4222,c:990) connect(): api=1 producerControlledByApp=false
+12-22 15:22:12.486  4222  4358 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-22 15:22:12.704   990  2499 I BufferQueueProducer: [org.xbet.client1/org.xplatform.client1.LauncherAliasColor#0](id:3de0000010a,api:1,p:4222,c:990) disconnect(): api=1
+12-22 15:22:12.705   990  2499 I BufferQueueProducer: [org.xbet.client1/org.xplatform.client1.LauncherAliasColor#0](id:3de0000010a,api:1,p:4222,c:990) connect(): api=1 producerControlledByApp=false
+12-22 15:22:12.807  4222  4222 I BufferQueueConsumer: [](id:107e00000000,api:0,p:0,c:4222) connect(): controlledByApp=true
+12-22 15:22:12.898  4222  4421 I BufferQueueConsumer: [](id:107e00000001,api:0,p:0,c:4222) connect(): controlledByApp=true
+12-22 15:22:12.940  4222  4424 D SurfaceUtils: connecting to surface 0xb400006ec4553010, reason connectToSurface
+12-22 15:22:12.940  4222  4424 I BufferQueueProducer: [SurfaceTexture-1-4222-1](id:107e00000001,api:3,p:4222,c:4222) connect(): api=3 producerControlledByApp=true
+12-22 15:22:12.940  4222  4424 D SurfaceUtils: disconnecting from surface 0xb400006ec4553010, reason connectToSurface(reconnect)
+12-22 15:22:12.940  4222  4424 I BufferQueueProducer: [SurfaceTexture-1-4222-1](id:107e00000001,api:3,p:4222,c:4222) disconnect(): api=3
+12-22 15:22:12.940  4222  4424 D SurfaceUtils: connecting to surface 0xb400006ec4553010, reason connectToSurface(reconnect)
+12-22 15:22:12.940  4222  4424 I BufferQueueProducer: [SurfaceTexture-1-4222-1](id:107e00000001,api:3,p:4222,c:4222) connect(): api=3 producerControlledByApp=true
+12-22 15:22:12.947  4222  4428 E MtkACodecExt: setConfig(OMX_CONFIG_ROTATIONTYPE) returned error 0xfffffc0e
+12-22 15:22:12.947  4222  4428 E ACodec  : [OMX.MTK.VIDEO.DECODER.AVC] failed to setViLTEParameters 1
+12-22 15:22:12.981  4222  4424 D SurfaceUtils: connecting to surface 0xb400006ec4573010, reason connectToSurface
+12-22 15:22:12.981  4222  4424 I BufferQueueProducer: [SurfaceTexture-0-4222-0](id:107e00000000,api:3,p:4222,c:4222) connect(): api=3 producerControlledByApp=true
+12-22 15:22:12.981  4222  4424 D SurfaceUtils: disconnecting from surface 0xb400006ec4573010, reason connectToSurface(reconnect)
+12-22 15:22:12.981  4222  4424 I BufferQueueProducer: [SurfaceTexture-0-4222-0](id:107e00000000,api:3,p:4222,c:4222) disconnect(): api=3
+12-22 15:22:12.981  4222  4424 D SurfaceUtils: connecting to surface 0xb400006ec4573010, reason connectToSurface(reconnect)
+12-22 15:22:12.981  4222  4424 I BufferQueueProducer: [SurfaceTexture-0-4222-0](id:107e00000000,api:3,p:4222,c:4222) connect(): api=3 producerControlledByApp=true
+12-22 15:22:12.983  4222  4428 W ACodec  : Failed to set ANW_HWComposer to OMX, ignoring (-2147483648)
+12-22 15:22:13.052  4222  4424 D SurfaceUtils: disconnecting from surface 0xb400006ec4553010, reason disconnectFromSurface
+12-22 15:22:13.052  4222  4424 I BufferQueueProducer: [SurfaceTexture-1-4222-1](id:107e00000001,api:3,p:4222,c:4222) disconnect(): api=3
+12-22 15:22:15.042  4222  4371 E HMSSDK_HMSPackageManager: <initHmsPackageInfoForMultiService> Failed to find HMS apk
+12-22 15:22:15.047  4222  4371 E HMSSDK_HMSPackageManager: <initHmsPackageInfoForMultiService> Failed to find HMS apk
+12-22 15:22:15.052  4222  4222 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED_FOR_CONNECTION, resolution=null, message=null, clientMethodKey=null}
+12-22 15:22:15.052  4222  4371 E HMSSDK_HMSPackageManager: <initHmsPackageInfoForMultiService> Failed to find HMS apk
+12-22 15:23:12.602  4222  4371 W System.err: java.net.UnknownHostException: original: original: Unable to resolve host "s2zg0bhwgyuuin.com": No address associated with hostname android.system.GaiException: android_getaddrinfo failed: EAI_NODATA (No address associated with hostname)additional: https://s2zg0bhwgyuuin.com/log/Android nulladditional: https://s2zg0bhwgyuuin.com/log/Android
+12-22 15:23:12.603  4222  4371 W System.err: 	at okhttp3.internal.connection.RealCall.d(SourceFile:130)
+12-22 15:23:12.603  4222  4371 W System.err: 	at okhttp3.internal.connection.RealCall$AsyncCall.run(SourceFile:42)

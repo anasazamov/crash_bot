@@ -1,0 +1,16 @@
+=== (a) FULL WS URL ===
+wss://s2zg0bhwgyuuin.com/games-frame/sockets/crash?ref=1&gr=1357&whence=22&fcountry=192&appGuid=games-web-host-b2c-mob&lng=uz&v=1.5&access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiI1MC8xOTIwNTA4NjI3IiwicGlkIjoiMSIsImp0aSI6IjAvZmNhZjA1ZmUwZTYyZWY5MzlhYTFiMWE3YTg4ZTRiNzZhM2FjYWQwODc0NDQ3MjZhNjQyYjA0ZjI0NjBhNzBjNCIsImFwcCI6IjVjYWJjMjE3MTYxNDc0YmZfMiIsInNpZCI6IjAxYTI5ZDI5LTNlMjEtNzM5Mi1iOTQ1LTNlYzYzOTZjYmVlZSIsInhwaiI6IjAiLCJ4Z3IiOiIxMzU3Iiwic2NvcGUiOiJhbGwiLCJuYmYiOjE3OTc5MzYxODUsImV4cCI6MTc5NzkzNzM4NSwiaWF0IjoxNzk3OTM2MTg1fQ.brOXFQryngXxfDUq0cghPtocSfQ1ly6CnWsz6mwVQKd4RGGz4YvzzKuf2jJEJjq37RKLffHwpt-8EdWlB_8fQA
+=== JWT ===
+eyJhbGciOiJFUzI1NiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiI1MC8xOTIwNTA4NjI3IiwicGlkIjoiMSIsImp0aSI6IjAvZmNhZjA1ZmUwZTYyZWY5MzlhYTFiMWE3YTg4ZTRiNzZhM2FjYWQwODc0NDQ3MjZhNjQyYjA0ZjI0NjBhNzBjNCIsImFwcCI6IjVjYWJjMjE3MTYxNDc0YmZfMiIsInNpZCI6IjAxYTI5ZDI5LTNlMjEtNzM5Mi1iOTQ1LTNlYzYzOTZjYmVlZSIsInhwaiI6IjAiLCJ4Z3IiOiIxMzU3Iiwic2NvcGUiOiJhbGwiLCJuYmYiOjE3OTc5MzYxODUsImV4cCI6MTc5NzkzNzM4NSwiaWF0IjoxNzk3OTM2MTg1fQ.brOXFQryngXxfDUq0cghPtocSfQ1ly6CnWsz6mwVQKd4RGGz4YvzzKuf2jJEJjq37RKLffHwpt-8EdWlB_8fQA
+=== total ws frames: 315 ===
+=== (b) Account invocation ===
+[{"activity": 30, "account": 1920508627}]
+=== (b) Bet: NOT FOUND ===
+=== (b) CashOut: NOT FOUND ===
+=== (b) Subscribe: NOT FOUND ===
+=== (c) server push OnStart (type=1) ===
+{"type": 1, "target": "OnStart", "arguments": [{"l": 57593890, "ts": 1797936281900}]}
+=== (c) server push OnCrash (type=1) ===
+{"type": 1, "target": "OnCrash", "arguments": [{"l": 57593890, "f": 8.04, "ts": 1797936296994}]}
+=== (d) JWT origin ===
+FOUND in: POST https://s2zg0bhwgyuuin.com/UserAuth/RefreshToken status=200

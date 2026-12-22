@@ -1,0 +1,37 @@
+2026-12-19 17:40:03,000 | INFO | Relay runner connecting (headless, no browser): wss://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%
+2026-12-19 17:40:18,622 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-5' coro=<RelayRunner._connection_loop.<locals>.send() done, defined at D:\Crash Bot\crash_bot\src\multiplier_demo\automation\relay_runner.py:186> exception=ConnectionClosedOK(Close(code=1000, reason=''), Close(code=1000, reason=''), True)>
+Traceback (most recent call last):
+  File "D:\Crash Bot\crash_bot\src\multiplier_demo\automation\relay_runner.py", line 187, in send
+    await ws.send(json.dumps(obj) + "\x1e")
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\websockets\legacy\protocol.py", line 628, in send
+    await self.ensure_open()
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\websockets\legacy\protocol.py", line 938, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedOK: received 1000 (OK); then sent 1000 (OK)
+2026-12-19 17:40:18,634 | WARNING | Relay closed by server (code=1000 reason=''); reconnect 1/8
+2026-12-19 17:40:20,636 | INFO | Relay runner connecting (headless, no browser): wss://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%
+2026-12-19 17:40:36,217 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-9' coro=<RelayRunner._connection_loop.<locals>.send() done, defined at D:\Crash Bot\crash_bot\src\multiplier_demo\automation\relay_runner.py:186> exception=ConnectionClosedOK(Close(code=1000, reason=''), Close(code=1000, reason=''), True)>
+Traceback (most recent call last):
+  File "D:\Crash Bot\crash_bot\src\multiplier_demo\automation\relay_runner.py", line 187, in send
+    await ws.send(json.dumps(obj) + "\x1e")
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\websockets\legacy\protocol.py", line 628, in send
+    await self.ensure_open()
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\websockets\legacy\protocol.py", line 938, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedOK: received 1000 (OK); then sent 1000 (OK)
+2026-12-19 17:40:36,218 | WARNING | Relay closed by server (code=1000 reason=''); reconnect 2/8
+2026-12-19 17:40:38,233 | INFO | Relay runner connecting (headless, no browser): wss://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%
+2026-12-19 17:40:53,803 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-13' coro=<RelayRunner._connection_loop.<locals>.send() done, defined at D:\Crash Bot\crash_bot\src\multiplier_demo\automation\relay_runner.py:186> exception=ConnectionClosedOK(Close(code=1000, reason=''), Close(code=1000, reason=''), True)>
+Traceback (most recent call last):
+  File "D:\Crash Bot\crash_bot\src\multiplier_demo\automation\relay_runner.py", line 187, in send
+    await ws.send(json.dumps(obj) + "\x1e")
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\websockets\legacy\protocol.py", line 628, in send
+    await self.ensure_open()
+  File "C:\Users\UltraPC\AppData\Roaming\Python\Python315\site-packages\websockets\legacy\protocol.py", line 938, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedOK: received 1000 (OK); then sent 1000 (OK)
+2026-12-19 17:40:53,803 | WARNING | Relay closed by server (code=1000 reason=''); reconnect 3/8
+2026-12-19 17:40:55,819 | INFO | Relay runner connecting (headless, no browser): wss://crash-relay.crashbot-relay.workers.dev/r/wss%3A%2F%2Fmm.1xbet.com%2Fgames-frame%2Fsockets%2Fcrash%3Fref%

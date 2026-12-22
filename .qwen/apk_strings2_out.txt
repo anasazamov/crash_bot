@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\Crash Bot\crash_bot\.qwen\apk_strings2.py", line 3, in <module>
+    z = zipfile.ZipFile(r'D:\Crash Bot\crash_bot\.qwen\app.apk')
+  File "C:\Python315\Lib\zipfile\__init__.py", line 1505, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python315\Lib\zipfile\__init__.py", line 1572, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
