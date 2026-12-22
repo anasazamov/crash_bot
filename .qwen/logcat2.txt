@@ -1,0 +1,211 @@
+--------- beginning of main
+12-22 16:43:42.220  1275  1304 E Light   : AmbienteLight: 811.000000
+12-22 16:43:42.763  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:42.764  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:43.769  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:43.769  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:44.364   654   654 W PerfettoTrace: type=1400 audit(0.0:3008): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.miui.msa.global
+12-22 16:43:44.774  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:44.774  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:45.779  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:45.779  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:46.782  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:46.782  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:47.787  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:47.787  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:48.792  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:48.792  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:48.887  1275  1304 E Light   : AmbienteLight: 798.000000
+12-22 16:43:49.797  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:49.798  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:50.802  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:50.802  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:51.460  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:43:51.807  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:51.807  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:52.812  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:52.812  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:53.817  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:53.818  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:54.822  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:54.823  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:55.554  1275  1304 E Light   : AmbienteLight: 796.000000
+12-22 16:43:55.828  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:55.828  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:56.308  2915  2915 W ThreadPoolForeg: type=1400 audit(0.0:3009): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-22 16:43:56.833  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:56.833  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:57.838  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:57.838  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:58.710  2048  2048 D KeyguardUpdateMonitor: received broadcast android.intent.action.BATTERY_CHANGED
+12-22 16:43:58.711  2048  2048 D BatteryController: onReceive: Intent = Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000010 (has extras) } action = android.intent.action.BATTERY_CHANGED
+12-22 16:43:58.713  3874  3874 I PowerUtils: getSurfaceTemprature temp: 32
+12-22 16:43:58.715  5827  6103 D PowerCheckerService: onBatteryChanged, mBatteryLevel = 59, status = 2, level = 59, plug = 1, scale = 100
+12-22 16:43:58.716  3874  3874 I PowerSaveService: onReceive: android.intent.action.BATTERY_CHANGED
+12-22 16:43:58.716  3874  3874 I PowerNoticeUI: handleBatteryChanged oldPlugType 1 mPlugType 1 oldBatteryLevel 59 mBatteryLevel 59 temperature 319
+12-22 16:43:58.717  3874  3874 I ChargerBatteryIntelligenceReceiver: onBatteryChanged temperature：31,plugType:1
+12-22 16:43:58.718  3874  3874 I ChargerBatteryIntelligenceReceiver: dissmissTempFastChargeReminder not support
+12-22 16:43:58.843  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:58.843  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:59.847  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:59.848  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:00.255  1576  1604 D AES     : AEEIOCTL_GET/SET_SF_STATE IOCTL,cmd= 1074294797, lParam=0. 
+12-22 16:44:00.255  1576  1604 D AES     : AEEIOCTL_RT_MON_Kick IOCTL,cmd= 2147774474, lParam=300. 
+12-22 16:44:00.852  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:00.853  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:01.481  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:01.857  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:01.858  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:02.220  1275  1304 E Light   : AmbienteLight: 796.000000
+12-22 16:44:02.862  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:02.863  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:03.129   995  1010 D ccci_mdinit: (1):monitor_time_update_thread round:269 ########
+12-22 16:44:03.867  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:03.868  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:04.872  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:04.873  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:05.877  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:05.878  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+--------- beginning of system
+12-22 16:44:06.806  1576  3745 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@3fc453
+12-22 16:44:06.807  3118  5833 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.bindService:1766 w4.d.a:28 w4.b.run:23 android.os.Handler.handleCallback:938 android.os.Handler.dispatchMessage:99 
+12-22 16:44:06.883  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:06.883  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:07.888  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:07.888  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:08.363  3253  3266 I putmethod.lati: Background young concurrent copying GC freed 106928(10MB) AllocSpace objects, 6(312KB) LOS objects, 48% free, 11MB/21MB, paused 185us total 182.919ms
+12-22 16:44:08.887  1275  1304 E Light   : AmbienteLight: 795.000000
+12-22 16:44:08.893  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:08.893  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:09.898  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:09.898  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:10.903  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:10.903  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:11.502  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:11.908  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:11.908  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:12.913  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:12.913  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:13.917  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:13.918  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:14.396   654   654 W PerfettoTrace: type=1400 audit(0.0:3010): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.miui.msa.global
+12-22 16:44:14.922  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:14.923  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:15.043  1576  1597 D NetworkManagement: wlan0 <====> 1
+12-22 16:44:15.043  1576  1597 I MiuiNetworkPolicy: label wlan0, uid 10112, active true, tsNanos 8071710785326
+12-22 16:44:15.043  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=false,enabled=true,mNetworkPriorityMode=255
+12-22 16:44:15.554  1275  1304 E Light   : AmbienteLight: 795.000000
+12-22 16:44:15.928  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:15.928  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:16.933  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:16.933  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:17.938  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:17.938  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:18.943  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:18.943  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:19.948  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:19.949  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:20.953  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:20.954  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:21.520  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:21.958  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:21.958  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:22.220  1275  1304 E Light   : AmbienteLight: 790.000000
+12-22 16:44:22.605 10238 11077 I earchbox:searc: oneway function results will be dropped but finished with status UNKNOWN_TRANSACTION and parcel size 0
+12-22 16:44:22.606 10238 10255 I earchbox:searc: oneway function results will be dropped but finished with status UNKNOWN_TRANSACTION and parcel size 0
+12-22 16:44:22.667  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:44:22.684  3404  4220 I chatty  : uid=1000(system) Binder:3404_4 identical 2 lines
+12-22 16:44:22.686  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:44:22.963  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:22.963  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:23.967  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:23.968  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:24.972  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:24.973  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:25.978  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:25.978  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:26.308  2915  2915 W ThreadPoolForeg: type=1400 audit(0.0:3011): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-22 16:44:26.982  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:26.983  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:27.987  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:27.988  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:28.887  1275  1304 E Light   : AmbienteLight: 802.000000
+12-22 16:44:28.993  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:28.993  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:29.239  1576  1865 W ActivityManager: Unable to start service Intent { cmp=com.miui.powerkeeper/.perfshielder.PerfShielderStatisticsService } U=0: not found
+12-22 16:44:29.998  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:29.998  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:30.257  1576  1604 D AES     : AEEIOCTL_GET/SET_SF_STATE IOCTL,cmd= 1074294797, lParam=0. 
+12-22 16:44:30.258  1576  1604 D AES     : AEEIOCTL_RT_MON_Kick IOCTL,cmd= 2147774474, lParam=300. 
+12-22 16:44:31.003  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:31.003  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:31.540  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:32.008  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:32.008  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:33.013  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:33.014  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:33.159   995  1010 D ccci_mdinit: (1):monitor_time_update_thread round:270 ########
+12-22 16:44:34.018  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:34.019  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:34.688  1576  1597 D NetworkManagement: wlan0 <====> 1
+12-22 16:44:34.688  1576  1597 I MiuiNetworkPolicy: label wlan0, uid -1, active false, tsNanos 8091356246020
+12-22 16:44:34.689  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=true,enabled=false,mNetworkPriorityMode=255
+12-22 16:44:35.023  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:35.024  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:35.554  1275  1304 E Light   : AmbienteLight: 799.000000
+12-22 16:44:36.029  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:36.029  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:36.843  1576  3250 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@ca38a89
+12-22 16:44:36.844  3118  5833 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.bindService:1766 w4.d.a:28 w4.b.run:23 android.os.Handler.handleCallback:938 android.os.Handler.dispatchMessage:99 
+12-22 16:44:37.034  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:37.034  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:38.039  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:38.039  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:39.044  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:39.044  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:39.241  6594  6594 E adbd    : failed to connect to socket 'tcp:27042': Connection refused
+12-22 16:44:40.049  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:40.049  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:41.053  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:41.054  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:41.559  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:42.058  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:42.059  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:42.220  1275  1304 E Light   : AmbienteLight: 822.000000
+12-22 16:44:43.063  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:43.064  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:44.068  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:44.069  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:44.404   654   654 W PerfettoTrace: type=1400 audit(0.0:3012): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.miui.msa.global
+12-22 16:44:45.063  1576  1597 D NetworkManagement: wlan0 <====> 1
+12-22 16:44:45.064  1576  1597 I MiuiNetworkPolicy: label wlan0, uid 10255, active true, tsNanos 8101732245097
+12-22 16:44:45.064  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=false,enabled=true,mNetworkPriorityMode=255
+12-22 16:44:45.073  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:45.074  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:45.875  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.883  8098  8164 I chatty  : uid=10255(org.telegram.messenger) Thread-18 identical 3 lines
+12-22 16:44:45.885  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.885  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.886  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.888  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.891  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.891  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.892  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.897  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.948  8098  8150 I chatty  : uid=10255(org.telegram.messenger) storageQueue_0 identical 7 lines
+12-22 16:44:45.965  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:46.078  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:46.078  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:46.229   434   434 I lowmemorykiller: medium pressure event triggered
+12-22 16:44:46.330   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.330   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.430   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.431   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.531   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.532   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.632   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.633   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.733   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.734   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.834   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.835   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim

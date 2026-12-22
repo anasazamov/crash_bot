@@ -1,0 +1,5 @@
+Connection error: All hosts failed: HTTP Error 403: Forbidden
+--- summary ---
+rounds_played=0 n=0 n0=0 n2=0
+p2=0.0000 bankroll_delta=0.00 final_bankroll=87.00
+halted=False rounds_file=D:\Crash Bot\crash_bot\artifacts\direct_rounds_20261222_113705.json

@@ -149,6 +149,7 @@ async def run_session(args: argparse.Namespace) -> int:
         async def connect_with_account(host: str | None = None) -> None:
             client.load_tokens()
             hosts = [host] if host else list(HOST_FALLBACK_CHAIN)
+            last_error: Exception | None = None
             for candidate in hosts:
                 try:
                     client.ensure_token(candidate)
@@ -161,9 +162,10 @@ async def run_session(args: argparse.Namespace) -> int:
                         await client.account(account_id)
                         await client._recv_loop()
                     return
-                except Exception:  # noqa: BLE001
+                except Exception as exc:  # noqa: BLE001
+                    last_error = exc
                     client.ws = None
-            raise RuntimeError("All hosts failed")
+            raise RuntimeError(f"All hosts failed: {last_error}") from last_error
 
         client.connect = connect_with_account  # type: ignore[method-assign]
 

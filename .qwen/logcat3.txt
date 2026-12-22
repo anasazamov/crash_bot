@@ -1,0 +1,947 @@
+--------- beginning of main
+12-22 16:43:42.220  1275  1304 E Light   : AmbienteLight: 811.000000
+12-22 16:43:42.763  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:42.764  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:43.769  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:43.769  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:44.364   654   654 W PerfettoTrace: type=1400 audit(0.0:3008): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.miui.msa.global
+12-22 16:43:44.774  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:44.774  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:45.779  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:45.779  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:46.782  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:46.782  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:47.787  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:47.787  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:48.792  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:48.792  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:48.887  1275  1304 E Light   : AmbienteLight: 798.000000
+12-22 16:43:49.797  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:49.798  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:50.802  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:50.802  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:51.460  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:43:51.807  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:51.807  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:52.812  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:52.812  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:53.817  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:53.818  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:54.822  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:54.823  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:55.554  1275  1304 E Light   : AmbienteLight: 796.000000
+12-22 16:43:55.828  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:55.828  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:56.308  2915  2915 W ThreadPoolForeg: type=1400 audit(0.0:3009): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-22 16:43:56.833  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:56.833  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:57.838  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:57.838  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:58.710  2048  2048 D KeyguardUpdateMonitor: received broadcast android.intent.action.BATTERY_CHANGED
+12-22 16:43:58.711  2048  2048 D BatteryController: onReceive: Intent = Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000010 (has extras) } action = android.intent.action.BATTERY_CHANGED
+12-22 16:43:58.713  3874  3874 I PowerUtils: getSurfaceTemprature temp: 32
+12-22 16:43:58.715  5827  6103 D PowerCheckerService: onBatteryChanged, mBatteryLevel = 59, status = 2, level = 59, plug = 1, scale = 100
+12-22 16:43:58.716  3874  3874 I PowerSaveService: onReceive: android.intent.action.BATTERY_CHANGED
+12-22 16:43:58.716  3874  3874 I PowerNoticeUI: handleBatteryChanged oldPlugType 1 mPlugType 1 oldBatteryLevel 59 mBatteryLevel 59 temperature 319
+12-22 16:43:58.717  3874  3874 I ChargerBatteryIntelligenceReceiver: onBatteryChanged temperature：31,plugType:1
+12-22 16:43:58.718  3874  3874 I ChargerBatteryIntelligenceReceiver: dissmissTempFastChargeReminder not support
+12-22 16:43:58.843  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:58.843  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:43:59.847  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:43:59.848  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:00.255  1576  1604 D AES     : AEEIOCTL_GET/SET_SF_STATE IOCTL,cmd= 1074294797, lParam=0. 
+12-22 16:44:00.255  1576  1604 D AES     : AEEIOCTL_RT_MON_Kick IOCTL,cmd= 2147774474, lParam=300. 
+12-22 16:44:00.852  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:00.853  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:01.481  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:01.857  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:01.858  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:02.220  1275  1304 E Light   : AmbienteLight: 796.000000
+12-22 16:44:02.862  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:02.863  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:03.129   995  1010 D ccci_mdinit: (1):monitor_time_update_thread round:269 ########
+12-22 16:44:03.867  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:03.868  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:04.872  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:04.873  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:05.877  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:05.878  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+--------- beginning of system
+12-22 16:44:06.806  1576  3745 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@3fc453
+12-22 16:44:06.807  3118  5833 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.bindService:1766 w4.d.a:28 w4.b.run:23 android.os.Handler.handleCallback:938 android.os.Handler.dispatchMessage:99 
+12-22 16:44:06.883  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:06.883  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:07.888  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:07.888  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:08.363  3253  3266 I putmethod.lati: Background young concurrent copying GC freed 106928(10MB) AllocSpace objects, 6(312KB) LOS objects, 48% free, 11MB/21MB, paused 185us total 182.919ms
+12-22 16:44:08.887  1275  1304 E Light   : AmbienteLight: 795.000000
+12-22 16:44:08.893  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:08.893  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:09.898  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:09.898  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:10.903  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:10.903  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:11.502  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:11.908  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:11.908  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:12.913  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:12.913  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:13.917  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:13.918  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:14.396   654   654 W PerfettoTrace: type=1400 audit(0.0:3010): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.miui.msa.global
+12-22 16:44:14.922  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:14.923  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:15.043  1576  1597 D NetworkManagement: wlan0 <====> 1
+12-22 16:44:15.043  1576  1597 I MiuiNetworkPolicy: label wlan0, uid 10112, active true, tsNanos 8071710785326
+12-22 16:44:15.043  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=false,enabled=true,mNetworkPriorityMode=255
+12-22 16:44:15.554  1275  1304 E Light   : AmbienteLight: 795.000000
+12-22 16:44:15.928  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:15.928  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:16.933  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:16.933  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:17.938  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:17.938  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:18.943  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:18.943  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:19.948  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:19.949  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:20.953  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:20.954  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:21.520  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:21.958  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:21.958  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:22.220  1275  1304 E Light   : AmbienteLight: 790.000000
+12-22 16:44:22.605 10238 11077 I earchbox:searc: oneway function results will be dropped but finished with status UNKNOWN_TRANSACTION and parcel size 0
+12-22 16:44:22.606 10238 10255 I earchbox:searc: oneway function results will be dropped but finished with status UNKNOWN_TRANSACTION and parcel size 0
+12-22 16:44:22.667  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:44:22.684  3404  4220 I chatty  : uid=1000(system) Binder:3404_4 identical 2 lines
+12-22 16:44:22.686  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:44:22.963  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:22.963  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:23.967  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:23.968  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:24.972  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:24.973  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:25.978  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:25.978  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:26.308  2915  2915 W ThreadPoolForeg: type=1400 audit(0.0:3011): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-22 16:44:26.982  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:26.983  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:27.987  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:27.988  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:28.887  1275  1304 E Light   : AmbienteLight: 802.000000
+12-22 16:44:28.993  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:28.993  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:29.239  1576  1865 W ActivityManager: Unable to start service Intent { cmp=com.miui.powerkeeper/.perfshielder.PerfShielderStatisticsService } U=0: not found
+12-22 16:44:29.998  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:29.998  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:30.257  1576  1604 D AES     : AEEIOCTL_GET/SET_SF_STATE IOCTL,cmd= 1074294797, lParam=0. 
+12-22 16:44:30.258  1576  1604 D AES     : AEEIOCTL_RT_MON_Kick IOCTL,cmd= 2147774474, lParam=300. 
+12-22 16:44:31.003  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:31.003  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:31.540  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:32.008  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:32.008  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:33.013  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:33.014  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:33.159   995  1010 D ccci_mdinit: (1):monitor_time_update_thread round:270 ########
+12-22 16:44:34.018  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:34.019  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:34.688  1576  1597 D NetworkManagement: wlan0 <====> 1
+12-22 16:44:34.688  1576  1597 I MiuiNetworkPolicy: label wlan0, uid -1, active false, tsNanos 8091356246020
+12-22 16:44:34.689  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=true,enabled=false,mNetworkPriorityMode=255
+12-22 16:44:35.023  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:35.024  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:35.554  1275  1304 E Light   : AmbienteLight: 799.000000
+12-22 16:44:36.029  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:36.029  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:36.843  1576  3250 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@ca38a89
+12-22 16:44:36.844  3118  5833 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.bindService:1766 w4.d.a:28 w4.b.run:23 android.os.Handler.handleCallback:938 android.os.Handler.dispatchMessage:99 
+12-22 16:44:37.034  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:37.034  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:38.039  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:38.039  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:39.044  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:39.044  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:39.241  6594  6594 E adbd    : failed to connect to socket 'tcp:27042': Connection refused
+12-22 16:44:40.049  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:40.049  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:41.053  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:41.054  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:41.559  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:42.058  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:42.059  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:42.220  1275  1304 E Light   : AmbienteLight: 822.000000
+12-22 16:44:43.063  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:43.064  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:44.068  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:44.069  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:44.404   654   654 W PerfettoTrace: type=1400 audit(0.0:3012): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.miui.msa.global
+12-22 16:44:45.063  1576  1597 D NetworkManagement: wlan0 <====> 1
+12-22 16:44:45.064  1576  1597 I MiuiNetworkPolicy: label wlan0, uid 10255, active true, tsNanos 8101732245097
+12-22 16:44:45.064  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=false,enabled=true,mNetworkPriorityMode=255
+12-22 16:44:45.073  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:45.074  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:45.875  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.883  8098  8164 I chatty  : uid=10255(org.telegram.messenger) Thread-18 identical 3 lines
+12-22 16:44:45.885  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.885  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.886  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.888  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.891  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.891  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.892  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.897  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:45.948  8098  8150 I chatty  : uid=10255(org.telegram.messenger) storageQueue_0 identical 7 lines
+12-22 16:44:45.965  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:46.078  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:46.078  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:46.229   434   434 I lowmemorykiller: medium pressure event triggered
+12-22 16:44:46.330   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.330   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.430   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.431   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.531   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.532   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.632   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.633   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.733   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.734   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.834   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.835   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:46.935   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:46.935   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:47.036   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:47.036   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:47.082  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:47.082  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:47.137   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:47.137   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:47.238   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:44:47.238   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:44:48.086  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:48.087  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:48.116  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:48.118  8098  8164 I chatty  : uid=10255(org.telegram.messenger) Thread-18 identical 1 line
+12-22 16:44:48.118  8098  8164 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:48.127  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:48.151  8098  8150 D libjpeg-alpha-oal: SWIP_INIT return
+12-22 16:44:48.887  1275  1304 E Light   : AmbienteLight: 823.000000
+12-22 16:44:49.091  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:49.092  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:50.096  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:50.096  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:51.101  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:51.102  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:51.579  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:44:52.106  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:52.107  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:53.112  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:53.112  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:54.117  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:54.117  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:55.122  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:55.122  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:55.554  1275  1304 E Light   : AmbienteLight: 823.000000
+12-22 16:44:56.126  1576  3250 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:56.127  1576  3250 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:56.340  2915  2915 W ThreadPoolForeg: type=1400 audit(0.0:3013): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-22 16:44:56.571  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:44:57.131  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:57.131  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:57.229   919   986 I libPowerHal: perfUserScnCheckAll
+12-22 16:44:57.229   919   986 I libPowerHal: perfScnDumpAll cmd:0
+12-22 16:44:57.229   919   986 I libPowerHal: ========================
+12-22 16:44:57.229   919   986 I libPowerHal: ========================
+12-22 16:44:58.136  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:58.137  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:44:58.710  2048  2048 D KeyguardUpdateMonitor: received broadcast android.intent.action.BATTERY_CHANGED
+12-22 16:44:58.710  2048  2048 D BatteryController: onReceive: Intent = Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000010 (has extras) } action = android.intent.action.BATTERY_CHANGED
+12-22 16:44:58.712  3874  3874 I PowerUtils: getSurfaceTemprature temp: 32
+12-22 16:44:58.712  5827  6103 D PowerCheckerService: onBatteryChanged, mBatteryLevel = 59, status = 2, level = 59, plug = 1, scale = 100
+12-22 16:44:58.713  3874  3874 I PowerSaveService: onReceive: android.intent.action.BATTERY_CHANGED
+12-22 16:44:58.714  3874  3874 I PowerNoticeUI: handleBatteryChanged oldPlugType 1 mPlugType 1 oldBatteryLevel 59 mBatteryLevel 59 temperature 316
+12-22 16:44:58.715  3874  3874 I ChargerBatteryIntelligenceReceiver: onBatteryChanged temperature：31,plugType:1
+12-22 16:44:59.141  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:44:59.142  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:00.146  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:00.147  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:00.260  1576  1604 D AES     : AEEIOCTL_GET/SET_SF_STATE IOCTL,cmd= 1074294797, lParam=0. 
+12-22 16:45:00.260  1576  1604 D AES     : AEEIOCTL_RT_MON_Kick IOCTL,cmd= 2147774474, lParam=300. 
+12-22 16:45:01.152  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:01.152  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:01.599  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:45:02.157  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:02.158  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:02.220  1275  1304 E Light   : AmbienteLight: 822.000000
+12-22 16:45:03.162  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:03.163  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:03.189   995  1010 D ccci_mdinit: (1):monitor_time_update_thread round:271 ########
+12-22 16:45:04.167  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:04.167  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:05.172  1576  3745 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:05.173  1576  3745 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:05.698  1576  3731 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.xbet.client1/org.xplatform.client1.LauncherAliasColor} from uid 2000
+12-22 16:45:05.700  1576  3731 D MiuiMultiWindowAdapter: getFreeformBlackList: Origin Logic
+12-22 16:45:05.701  1576  3731 D MiuiMultiWindowAdapter: MiuiMultiWindowAdapter::getFreeformBlackList::sSmallWindowBlackList = [com.miui.securitycenter, com.miui.weather2, com.miui.miservice, com.android.calendar, com.xiaomi.calendar, com.android.contacts, com.miui.mishare.connectivity, com.android.settings, com.android.printspooler, com.miui.backup, com.miui.huanji, com.miui.calculator, com.android.deskclock, com.android.thememanager, com.mfashiongallery.emag, com.miui.virtualsim, com.miui.smarttravel, com.mi.health, com.android.camera, com.lbe.security.miui, com.miui.cleanmaster, com.miui.newhome, com.miui.voiceassist, com.android.phone, com.miui.yellowpage, com.android.updater, com.miui.tsmclient, com.miui.securitycore, com.xiaomi.account, com.xiaomi.shop, com.mipay.wallet, com.xiaomi.youpin, com.xiaomi.hm.health, com.miui.bugreport, com.xiaomi.mibrain.speech, com.xiaomi.mimoji, com.xiaomi.scanner, com.duokan.phone.remotecontroller, com.miui.hybrid, com.android.incallui, com.miui.video, com.miui.videoplayer, com.miui.fm, com.miui.packageinstaller, com.mi.android.globallauncher, com.mi.android.globallauncher-poco, com.google.android.dialer, com.google.android.apps.magazines, com.miui.compass, com.miui.greenguard, com.kiteguard, com.google.android.apps.prodcasts, com.google.ar.lens, com.xiangkan.android, com.android.bankabc, com.sohu.inputmethod.sogou, com.tencent.mtt, com.shyz.toutiao, com.netease.mc.mi, com.outfit7.talkingtomgoldrun.mi, com.doudz.mi, com.wepie.snake.new.mi, cn.jj, com.standddz002.mi, com.miHoYo.bh3.mi, com.qqgame.hlddz, com.happyelements.AndroidAnimal, com.minitech.miniworld.TMobile.mi, com.mfp.jelly.xiaomi, com.lilithgames.afk.mi, com.tencent.peng, com.teenpatti.hd.gold, blockpuzzle.jewelgames.jewelslegend, com.playgendary.tanks, com.chillingo.robberybobfree.android.row, com.episodeinteractive.android.catalog, com.playrix.township, com.ansangha.drdriving, com.google.android.youtube, com.gbits.atm.mi, com.tencent.tetris, com.sukhavati.gotoplaying.bubble.BubbleShooter.mint, com.block.puzzle.game.hippo.mi, com.youzu.bs.mi, com.miHoYo.Yuanshen, com.baidu.BaiduMap, com.google.android.googlequicksearchbox, com.appsomniacs.da2, com.android.stk, com.feiyu.carrot3.mi, com.popcap.pvz2cthdxm, com.google.android.googlequicksearchbox, com.mxtech.videoplayer.ad, com.miui.securitycenter]
+12-22 16:45:05.710  1576  3745 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:05.713   919   938 I mtkpower@impl: [setMode] type:5, enabled:1
+12-22 16:45:05.716  1576  3731 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-22 16:45:05.717   919   938 I mtkpower@impl: [setMode] type:5, enabled:0
+12-22 16:45:05.727  1576  3731 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:05.737   919   986 I libPowerHal: [perfLockAcq] idx:0 hdl:2303 hint:21 pid:919 duration:10000 => ret_hdl:2303
+12-22 16:45:05.737   919   986 I libPowerHal: [PE] scn:0 hdl:2303 hint:21 comm:mtkpower@1.0-se pid:919
+12-22 16:45:05.738   919   986 I libPowerHal: MTKPOWER_HINT_PROCESS_CREATE: cpu_ctrl set cpu freq: 1800000 -1 2000000 -1
+12-22 16:45:05.738   919   986 I libPowerHal: [PE] MTKPOWER_HINT_PROCESS_CREATE update cmd:1000000, param:0
+12-22 16:45:05.739   919   986 I libPowerHal: [PE] MTKPOWER_HINT_PROCESS_CREATE update cmd:2020000, param:15
+12-22 16:45:05.739   919   986 I libPowerHal: [PE] MTKPOWER_HINT_PROCESS_CREATE update cmd:1410000, param:1
+12-22 16:45:05.739   919   986 I libPowerHal: [PE] MTKPOWER_HINT_PROCESS_CREATE update cmd:1408300, param:100
+12-22 16:45:05.740   919   986 I libPowerHal: [PE] MTKPOWER_HINT_PROCESS_CREATE update cmd:1000000 param:0
+12-22 16:45:05.740   919   986 I libPowerHal: [perfLockRel] hdl:1820, idx:-1
+12-22 16:45:05.743  1576  3731 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:05.753   881   881 D Zygote  : Forked child process 11414
+12-22 16:45:05.755  1576  1611 I ActivityManager: Start proc 11414:org.xbet.client1/u0a260 for top-activity {org.xbet.client1/org.xplatform.client1.LauncherAliasColor} caller=com.android.shell
+12-22 16:45:05.764 11414 11414 E rg.xbet.client: Unknown bits set in runtime_flags: 0x800000
+12-22 16:45:05.767 11414 11414 E rg.xbet.client: Not starting debugger since process cannot load the jdwp agent.
+12-22 16:45:05.781  1576  1921 D ProcessManager: resetPackageState, cmd=10108:2
+12-22 16:45:05.781  1576  1921 E ProcessManager: reset foreground package state failed, path error!
+12-22 16:45:05.781  1576  1921 D ProcessManager: resetPackageState, cmd=10260:1
+12-22 16:45:05.781  1576  1921 E ProcessManager: reset foreground package state failed, path error!
+12-22 16:45:05.783  3874  5377 I ProcessMonitor: onForegroundInfoChanged: ForegroundInfo{mForegroundPackageName='org.xbet.client1', mForegroundUid=10260, mForegroundPid=11414, mLastForegroundPackageName='com.miui.home', mLastForegroundUid=10108, mLastForegroundPid=2359, mMultiWindowForegroundPackageName='null', mMultiWindowForegroundUid=-1, mFlags=1}
+12-22 16:45:05.783  3874  5377 I VideoBoxUtils: isSupportVideoBox: false
+12-22 16:45:05.783  3874  5377 I VideoToolBoxService: vtb is closed!!!
+12-22 16:45:05.783  5827  7955 D PerfEngineController: ForegroundInfo{mForegroundPackageName='org.xbet.client1', mForegroundUid=10260, mForegroundPid=11414, mLastForegroundPackageName='com.miui.home', mLastForegroundUid=10108, mLastForegroundPid=2359, mMultiWindowForegroundPackageName='null', mMultiWindowForegroundUid=-1, mFlags=1}
+12-22 16:45:05.785   919   986 I libPowerHal: [perfNotifyAppState] foreground:org.xbet.client1, pid:11414, uid:10260
+12-22 16:45:05.785   919   986 I UxUtility: notifyForegroundApp pack:org.xbet.client1, uid:10260
+12-22 16:45:05.785   919   986 I TouchUtility: notifyAppState error = NULL
+12-22 16:45:05.786   919   937 I mtkpower@impl: [notifyAppState] pc:1, com.miui.home => org.xbet.client1
+12-22 16:45:05.785  2359  2359 W Launcher: onDisplayChanged: newRotation=0, mCurrentRotation=0
+12-22 16:45:05.787  2048  2692 D ScreenDecorations: updateOrientation: false
+12-22 16:45:05.789  5827  6135 I ThermalInfoCollector: collectForgroundAppsInfo
+12-22 16:45:05.789  1576  1601 I Timeline: Timeline: App_transition_ready time:8122460
+12-22 16:45:05.790  9762  9780 D AutoInstallService: onForegroundInfoChanged: org.xbet.client1
+12-22 16:45:05.791  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 10260, uidState = 12
+12-22 16:45:05.791  4609  4630 D ProcessObserverV10: onForegroundActivitiesChanged:pid = 11414,activity-uid=10260,foregroundActivities=true
+12-22 16:45:05.793  4609  4630 D PkgUtil : getTopFromFocusedTask error: java.lang.NoSuchMethodException: android.app.IActivityTaskManager$Stub$Proxy.getFocusedRootTaskInfo []
+12-22 16:45:05.793  1576  4423 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:05.797  4609  4630 D ProcessObserverV10: onForegroundActivitiesChanged:pid = 2359,activity-uid=10108,foregroundActivities=false
+12-22 16:45:05.810  1576  4423 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:05.822  3874 12432 I SCTaskStackListener: onTaskStackChanged! inSplit = false
+12-22 16:45:05.831  5369  5369 D View    : [Warning] assignParent to null: this = DecorView@5342295[Settings$UsbDetailsActivity]
+12-22 16:45:05.834  1576  3731 I Timeline: Timeline: App_transition_ready time:8122504
+12-22 16:45:05.834  5369  5369 I InputTransport: Destroy ARC handle: 0xb400006f2bd950e0
+12-22 16:45:05.836  5369  5369 D View    : [Warning] assignParent to null: this = DecorView@fb41f0f[Settings$UsbDetailsActivity]
+12-22 16:45:05.838  1576  3731 I Timeline: Timeline: App_transition_ready time:8122509
+12-22 16:45:05.839  5369  5369 I InputTransport: Destroy ARC handle: 0xb400006f2bd955e0
+12-22 16:45:05.839  3874 12432 D TheatreModeUtils: Turn off the 3D LUT Global Switch
+12-22 16:45:05.839  3874 12432 I DisplayEffectUtils: setCinemaVisionGlobalSwitch: 0
+12-22 16:45:05.842  3874 12432 E TheatreModeUtils: supportTheatreModeFeature = false, pkg: 
+12-22 16:45:05.843  3874 12432 I DisplayEffectUtils: isSupportVDS: false
+12-22 16:45:05.843  1576  3731 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:05.845  1576  1601 I Timeline: Timeline: App_transition_ready time:8122516
+12-22 16:45:05.868 11414 11414 I ForceDarkHelper: mForceDarkOrigin true
+12-22 16:45:05.860  1576  3731 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:05.870 11414 11414 I MiuiForceDarkConfig: MiuiForceDarkConfig setConfig density:2.750000, mainRule:0, secondaryRule:0, tertiaryRule:0
+12-22 16:45:05.872 11414 11414 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-22 16:45:05.874 11414 11414 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-22 16:45:05.876  1576  3731 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:05.899 11414 11414 W HMSSDK_PushPreferences: get new sharedPreferences failed,start to get from context. 
+12-22 16:45:05.903 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:05.916 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:05.919 11414 11414 D FirebaseSessions: Dependency to CRASHLYTICS added.
+12-22 16:45:05.921 11414 11414 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-22 16:45:05.926 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:05.944 11414 11414 D FirebaseSessions: Initializing Firebase Sessions 3.0.8.
+12-22 16:45:05.944 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:05.959 11414 11414 I FirebaseCrashlytics: Initializing Firebase Crashlytics 20.1.1 for org.xbet.client1
+12-22 16:45:05.970 11414 11414 D FirebaseSessions: Subscriber CRASHLYTICS registered.
+12-22 16:45:05.970 11414 11454 W rg.xbet.client: ClassLoaderContext classpath size mismatch. expected=15, found=0 (DLC[];PCL[base.apk*3123529205:base.apk!classes2.dex*3991030061:base.apk!classes3.dex*4101485992:base.apk!classes4.dex*1427576286:base.apk!classes5.dex*4140465142:base.apk!classes6.dex*1579809104:base.apk!classes7.dex*1433249987:base.apk!classes8.dex*2344187651:base.apk!classes9.dex*317556454:base.apk!classes10.dex*3254806845:base.apk!classes11.dex*2908379400:base.apk!classes12.dex*2519591393:base.apk!classes13.dex*2000234894:base.apk!classes14.dex*1499526833:base.apk!classes15.dex*296146619]{PCL[/system/framework/org.apache.http.legacy.jar*2088757094]#PCL[/system/framework/com.android.location.provider.jar*1664931834]#PCL[/system/framework/com.android.media.remotedisplay.jar*1573936315]} | DLC[];PCL[])
+12-22 16:45:05.973 11414 11454 I DynamiteModule: Considering local module com.google.android.gms.measurement.dynamite:185 and remote module com.google.android.gms.measurement.dynamite:220
+12-22 16:45:05.973 11414 11454 I DynamiteModule: Selected remote version of com.google.android.gms.measurement.dynamite, version >= 220
+12-22 16:45:05.973 11414 11454 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-22 16:45:05.975 11414 11448 D FirebaseSessions: Notified CRASHLYTICS of new session 56918c2f3b59448285ea80763dc36377
+12-22 16:45:05.984 11414 11454 W System  : ClassLoader referenced unknown path: 
+12-22 16:45:05.995 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:06.001 11414 11414 I FirebaseInitProvider: FirebaseApp initialization successful
+12-22 16:45:06.005 11414 11414 I AGConnectProvider: AGConnectInitializeProvider#onCreate
+12-22 16:45:06.005 11414 11414 I AGConnectInstance: AGConnectInstance#initialize
+12-22 16:45:06.005 11414 11414 W AGC_Instance: agc sdk initialize
+12-22 16:45:06.005 11414 11414 W AGConnectServicesConfig: config is null, create new config
+12-22 16:45:06.005 11414 11414 I AGC_Registrar: getServices
+12-22 16:45:06.006 11414 11414 I AGC_Registrar: services:0
+12-22 16:45:06.006 11414 11414 D AGC_Instance: AGConnectInstanceImpl init
+12-22 16:45:06.006 11414 11414 D AGC_ServiceRepository: addService start
+12-22 16:45:06.006 11414 11414 D AGC_ServiceRepository: addService end
+12-22 16:45:06.006 11414 11414 D AGC_ServiceRepository: addService start
+12-22 16:45:06.006 11414 11414 D AGC_Instance: AGConnectInstanceImpl init end
+12-22 16:45:06.006 11414 11414 I AGC_Instance: initFinish callback start
+12-22 16:45:06.006 11414 11414 I AGC_Instance: AGC SDK initialize end
+12-22 16:45:06.009  2915  2915 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.cloudmessaging.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:06.011 11414 11414 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-22 16:45:06.018 11414 11454 W rg.xbet.client: ClassLoaderContext classpath size mismatch. expected=15, found=7 (DLC[];PCL[base.apk*3123529205:base.apk!classes2.dex*3991030061:base.apk!classes3.dex*4101485992:base.apk!classes4.dex*1427576286:base.apk!classes5.dex*4140465142:base.apk!classes6.dex*1579809104:base.apk!classes7.dex*1433249987:base.apk!classes8.dex*2344187651:base.apk!classes9.dex*317556454:base.apk!classes10.dex*3254806845:base.apk!classes11.dex*2908379400:base.apk!classes12.dex*2519591393:base.apk!classes13.dex*2000234894:base.apk!classes14.dex*1499526833:base.apk!classes15.dex*296146619]{PCL[/system/framework/org.apache.http.legacy.jar*2088757094]#PCL[/system/framework/com.android.location.provider.jar*1664931834]#PCL[/system/framework/com.android.media.remotedisplay.jar*1573936315]} | DLC[];PCL[/data/app/~~MF2XnlkV4SEyvHu_dMwYew==/org.xbet.client1-iCp6VM6Sc_8VWCwwddzcdw==/base.apk*1071683906:/data/app/~~MF2XnlkV4SEyvHu_dMwYew==/org.xbet.client1-iCp6VM6Sc_8VWCwwddzcdw==/base.apk!classes2.dex*2663458678:/data/app/~~MF2XnlkV4SEyvHu_dMwYew==/org.xbet.client1-iCp6VM6Sc_8VWCwwddzcdw==/base.apk!classes3.dex*2659795408:/data/app/~~MF2XnlkV4SEyvHu_dMwYew==/org.xbet.client1-iCp6VM6Sc_8VWCwwddzcdw==/base.apk!classes4.dex*1924323169:/data/app/~~MF2XnlkV4SEyvHu_dMwYew==/org.xbet.client1-iCp6VM6Sc_8VWCwwddzcdw==/base.apk!classes5.dex*4289993413:/data/app/~~MF2XnlkV4SEyvHu_dMwYew==/org.xbet.client1-iCp6VM6Sc_8VWCwwddzcdw==/base.apk!classes6.dex*1613503011:/data/app/~~MF2XnlkV4SEyvHu_dMwYew==/org.xbet.client1-iCp6VM6Sc_8VWCwwddzcdw==/base.apk!classes7.dex*4063231777])
+12-22 16:45:06.019 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:06.021 11414 11450 I FirebaseCrashlytics: Saved version control info
+12-22 16:45:06.021 11414 11414 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-22 16:45:06.023 11414 11414 I TetheringManager: registerTetheringEventCallback:org.xbet.client1
+12-22 16:45:06.023 11414 11459 D WM-ForceStopRunnable: The default process name was not specified.
+12-22 16:45:06.024 11414 11459 D WM-ForceStopRunnable: Performing cleanup operations.
+12-22 16:45:06.029 11414 11414 I ContentProviderMonitor: PerfMonitor installContentProviders : before publish content providers
+12-22 16:45:06.043 11414 11414 I WebViewFactory: Loading com.google.android.webview version 159.0.8154.107 (code 815410703)
+12-22 16:45:06.049 11414 11414 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-22 16:45:06.051 11414 11454 W rg.xbet.client: Found duplicate classes, falling back to extracting from APK : /data/app/~~QHn9o_shPkrvSiivfNOHCw==/com.google.android.gms-Yj4SoHrI3TNRy83TtqvZEg==/split_MeasurementDynamite_installtime.apk
+12-22 16:45:06.051 11414 11454 W rg.xbet.client: NOTE: This wastes RAM and hurts startup performance.
+12-22 16:45:06.051 11414 11454 W rg.xbet.client: Found duplicated class when checking oat files: 'Landroid/app/AppComponentFactory;' in /data/app/~~MF2XnlkV4SEyvHu_dMwYew==/org.xbet.client1-iCp6VM6Sc_8VWCwwddzcdw==/base.apk and /data/app/~~QHn9o_shPkrvSiivfNOHCw==/com.google.android.gms-Yj4SoHrI3TNRy83TtqvZEg==/split_MeasurementDynamite_installtime.apk
+12-22 16:45:06.061 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:06.067 11414 11414 W linker  : Warning: "/data/app/~~WEF8NY0Fb8LejUam2KRR6w==/com.google.android.webview-1ceojkJqUC1tHNGbWeR-HA==/base.apk!/lib/arm64-v8a/libwebviewchromium.so" unused DT entry: unknown processor-specific (type 0x70000001 arg 0x0) (ignoring)
+12-22 16:45:06.068 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:06.108 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:06.119 11414 11414 I cr_WVCFactoryProvider: version=159.0.8154.107 (815410703) minSdkVersion=29 multiprocess=true packageId=127 splits=<none>
+12-22 16:45:06.124 11414 11443 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:06.131 11414 11482 I chromium: [1222/164506.131550:INFO:android_webview/browser/variations/variations_seed_loader.cc:63] Failed to open file for reading.: No such file or directory (2)
+12-22 16:45:06.159 11414 11414 I cr_LibraryLoader: Successfully loaded native library
+12-22 16:45:06.161 11414 11414 I cr_CachingUmaRecorder: Flushed 33 samples from 13 histograms, 0 samples were dropped.
+12-22 16:45:06.163 11414 11414 I cr_ChildProcLH: ScopedServiceBindingBatch.tryActivate: false
+12-22 16:45:06.166 11414 11414 I cr_CombinedPProvider: #registerProvider() provider:WV.nj@a3d8f0e isPolicyCacheEnabled:false policyProvidersSize:0
+12-22 16:45:06.166 11414 11414 I cr_PolicyProvider: #setManagerAndSource() 0
+12-22 16:45:06.167 11414 11482 I cr_policy: registerReceiver succeeded after 1ms
+12-22 16:45:06.172 11414 11414 I cr_DisplayManager: Is Display Topology available: false
+12-22 16:45:06.176  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:06.176  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:06.184  2915  9018 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for org.xbet.client1
+12-22 16:45:06.192 11414 11414 I cr_CombinedPProvider: #linkNativeInternal() 1
+12-22 16:45:06.193 11414 11414 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-22 16:45:06.193 11414 11414 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-22 16:45:06.193 11414 11414 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-22 16:45:06.193 11414 11414 I cr_CombinedPProvider: #flushPolicies()
+12-22 16:45:06.199  2188  2188 D Zygote  : Forked child process 11488
+12-22 16:45:06.201  1576  1611 I ActivityManager: Start proc 11488:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i24 for  {org.xbet.client1/org.chromium.content.app.SandboxedProcessService0:0} caller=org.xbet.client1
+12-22 16:45:06.202 11488 11488 E libc    : SetHeapTaggingLevel: re-enabling tagging after it was disabled is not supported
+12-22 16:45:06.206 11488 11488 E ocessService0:: Unknown bits set in runtime_flags: 0x800000
+12-22 16:45:06.209 11488 11488 E ocessService0:: Not starting debugger since process cannot load the jdwp agent.
+12-22 16:45:06.219  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 99024, uidState = 10
+12-22 16:45:06.232 11488 11488 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-22 16:45:06.237 11414 11414 E libc    : Access denied finding property "vendor.displayfeature_hidl"
+12-22 16:45:06.237 11414 11414 E libc    : Access denied finding property "ro.vendor.df.effect.conflict"
+12-22 16:45:06.238 11414 11414 E libc    : Access denied finding property "ro.vendor.knock.type"
+12-22 16:45:06.248 11488 11488 I ForceDarkHelper: mForceDarkOrigin true
+12-22 16:45:06.250 11488 11488 I MiuiForceDarkConfig: MiuiForceDarkConfig setConfig density:2.750000, mainRule:0, secondaryRule:0, tertiaryRule:0
+12-22 16:45:06.251 11488 11488 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-22 16:45:06.252 11414 11511 E libc    : Access denied finding property "ro.vendor.api_level"
+12-22 16:45:06.252 11488 11488 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-22 16:45:06.254 11488 11488 I cr_WebViewApkApp: version= (815410703) minSdkVersion=29 processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 splits=<none>
+12-22 16:45:06.258 11414 11512 W cr_AwGoldfinchReader: Seed file does not exist or is not readable at: /data/user/0/com.google.android.gms/app_module_webview/goldfinch/seed
+12-22 16:45:06.260 11488 11488 I cr_ChildProcessService: Creating new ChildProcessService pid=11488
+12-22 16:45:06.263  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 99024, uidState = 12
+12-22 16:45:06.284  1576  1600 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{5ecfec0 u0 org.xbet.client1/org.xplatform.client1.LauncherAliasColor t28}
+12-22 16:45:06.285  1576  1600 W ActivityTaskManager: Activity pause timeout for ActivityRecord{5ecfec0 u0 org.xbet.client1/org.xplatform.client1.LauncherAliasColor t28}
+12-22 16:45:06.287  1576  1600 W ProcessStats: Tracking association SourceState{ca3fed6 org.xbet.client1/10260 Top #37131} whose proc state 1 is better than process ProcessState{8fce557 com.google.android.gms/10181 pkg=com.google.android.gms} proc state 2 (0 skipped)
+12-22 16:45:06.289 11414 11460 I Secret lib: Get client
+12-22 16:45:06.289 11414 11460 I Secret lib: ApplicationId: org.xbet.client1
+12-22 16:45:06.289 11414 11460 I Secret lib: Default client
+12-22 16:45:06.289 11414 11460 I Secret lib: Client is 0
+12-22 16:45:06.289 11414 11460 I Secret lib: Preparing config for: 'org.xbet.client1', '22'
+12-22 16:45:06.289 11414 11460 I Secret lib: Looking for config for main whence
+12-22 16:45:06.289 11414 11460 I Secret lib: Use config: 'defaultClient'
+12-22 16:45:06.292  2915  2915 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.safebrowsing.SafeBrowsingService.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-22 16:45:06.295  2915  2915 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.appset.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-22 16:45:06.303  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 10185, uidState = 5
+12-22 16:45:06.352  1201  1201 I keystore: del USRPKEY__androidx_security_master_key_ 10260
+12-22 16:45:06.354  1201  1201 I keystore: del USRSKEY__androidx_security_master_key_ 10260
+12-22 16:45:06.354  1201  1201 I keystore: del USRCERT__androidx_security_master_key_ 10260
+12-22 16:45:06.355  1201  1201 I keystore: del CACERT__androidx_security_master_key_ 10260
+12-22 16:45:06.367 11414 11414 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-22 16:45:06.368 11414 11414 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-22 16:45:06.368 11414 11414 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-22 16:45:06.368 11414 11414 I cr_CombinedPProvider: #flushPolicies()
+12-22 16:45:06.372 11414 11536 I CameraManagerGlobal: Connecting to camera service
+12-22 16:45:06.374 11414 11487 E rg.xbet.client: No package ID 6b found for ID 0x6b0b0013.
+12-22 16:45:06.375  1177 15566 V CameraService: addListenerHelper: Add listener 0xee776f60
+12-22 16:45:06.375  1177 15566 W ServiceManager: Permission failure: android.permission.CAMERA_OPEN_CLOSE_LISTENER from uid=10260 pid=11414
+12-22 16:45:06.381 11414 11536 W CameraManagerGlobal: [soar.cts] ignore the status update of camera: 2
+12-22 16:45:06.381 11414 11536 W CameraManagerGlobal: [soar.cts] ignore the status update of camera: 3
+12-22 16:45:06.381 11414 11536 W CameraManagerGlobal: [soar.cts] ignore the status update of camera: 4
+12-22 16:45:06.382 11414 11522 W CameraManagerGlobal: ignore the torch status update of camera: 2
+12-22 16:45:06.382 11414 11522 W CameraManagerGlobal: ignore the torch status update of camera: 3
+12-22 16:45:06.382 11414 11522 W CameraManagerGlobal: ignore the torch status update of camera: 4
+12-22 16:45:06.387  3874  5377 I SCTaskStackListener: onTaskStackChanged! inSplit = false
+12-22 16:45:06.388  3874  5377 D TheatreModeUtils: Turn off the 3D LUT Global Switch
+12-22 16:45:06.388  3874  5377 I DisplayEffectUtils: setCinemaVisionGlobalSwitch: 0
+12-22 16:45:06.388 11414 11487 I FA      : App measurement initialized, version: 196007
+12-22 16:45:06.388 11414 11487 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-22 16:45:06.388 11414 11487 I FA      : To enable faster debug mode event logging run:
+12-22 16:45:06.388 11414 11487 I FA      :   adb shell setprop debug.firebase.analytics.app org.xbet.client1
+12-22 16:45:06.388  3874  5377 E TheatreModeUtils: supportTheatreModeFeature = false, pkg: 
+12-22 16:45:06.389  3874  5377 I DisplayEffectUtils: isSupportVDS: false
+12-22 16:45:06.393  5827  6116 I DisplayFrameSetting: homeToAppEnd pkg=org.xbet.client1
+12-22 16:45:06.396  2915  2915 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-22 16:45:06.396  2915  2915 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-22 16:45:06.404 11414 11414 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-22 16:45:06.412 11414 11459 W xp50    : cannot use Android Keystore, it'll be disabled
+12-22 16:45:06.412 11414 11459 W xp50    : java.security.InvalidKeyException: Keystore cannot load the key with ID: _androidx_security_master_key_
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.r60.<init>(SourceFile:57)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.a03.c(SourceFile:10)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.v3r0.z(SourceFile:10)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.v3r0.c(SourceFile:99)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.dzn.a(SourceFile:87)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.pyv.F(SourceFile:33)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.fza0.invoke(SourceFile:729)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.l7o0.getValue(SourceFile:21)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.b3c0.b(SourceFile:3)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.is3.invokeSuspend(SourceFile:67)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.is3.invoke(SourceFile:35)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.dv2.invokeSuspend(SourceFile:43)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.hx5.resumeWith(SourceFile:8)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.ayk.run(SourceFile:120)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.ajr.run(SourceFile:1138)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.p1p0.run(SourceFile:3)
+12-22 16:45:06.412 11414 11459 W xp50    : 	at a.vpe.run(SourceFile:88)
+12-22 16:45:06.419 11414 11459 W xp50    : cannot use Android Keystore, it'll be disabled
+12-22 16:45:06.419 11414 11459 W xp50    : java.security.InvalidKeyException: Keystore cannot load the key with ID: _androidx_security_master_key_
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.r60.<init>(SourceFile:57)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.a03.c(SourceFile:10)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.v3r0.z(SourceFile:10)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.v3r0.c(SourceFile:99)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.dzn.a(SourceFile:136)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.pyv.F(SourceFile:33)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.fza0.invoke(SourceFile:729)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.l7o0.getValue(SourceFile:21)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.b3c0.b(SourceFile:3)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.is3.invokeSuspend(SourceFile:67)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.is3.invoke(SourceFile:35)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.dv2.invokeSuspend(SourceFile:43)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.hx5.resumeWith(SourceFile:8)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.ayk.run(SourceFile:120)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.ajr.run(SourceFile:1138)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.p1p0.run(SourceFile:3)
+12-22 16:45:06.419 11414 11459 W xp50    : 	at a.vpe.run(SourceFile:88)
+12-22 16:45:06.434 11414 11414 D View    : org.xbet.client1 initForcedUseForceDark: 1
+12-22 16:45:06.448 11414 11414 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:06.449 11414 11414 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+12-22 16:45:06.464  1576  1889 D SlaveWifiManager: getWifiSlaveConnectionInfo
+12-22 16:45:06.464  1576  1889 I chatty  : uid=1000(system) ConnectivitySer identical 50 lines
+12-22 16:45:06.464  1576  1889 D SlaveWifiManager: getWifiSlaveConnectionInfo
+12-22 16:45:06.479 11414 11414 I GamesProcess.Flag: autoSpinsLeft = 5
+12-22 16:45:06.510 11414 11414 I System.out: Create new service: fhs0
+12-22 16:45:06.514 11414 11414 I System.out: Create new service: ugs0
+12-22 16:45:06.536 11414 11414 W System.err: java.lang.IllegalArgumentException: No enum constant a.ulj.
+12-22 16:45:06.537 11414 11414 W System.err: 	at java.lang.Enum.valueOf(Enum.java:257)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.ulj.valueOf(SourceFile:3)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.efj.invoke(SourceFile:556)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.l7o0.getValue(SourceFile:21)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.zu3.<init>(SourceFile:73)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.x7i.c(SourceFile:1146)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.x7i.get(SourceFile:457)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.fqu0.b(SourceFile:53)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.mqu0.c(SourceFile:1)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.mqu0.a(SourceFile:8)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.hop0.o(SourceFile:82)
+12-22 16:45:06.537 11414 11414 W System.err: 	at a.kqu0.getValue(SourceFile:60)
+12-22 16:45:06.537 11414 11414 W System.err: 	at org.xplatform.client1.features.appactivity.ApplicationActivity.G(SourceFile:3)
+12-22 16:45:06.538 11414 11414 W System.err: 	at org.xplatform.client1.features.appactivity.ApplicationActivity.onCreate(SourceFile:271)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.Activity.performCreate(Activity.java:8142)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.Activity.performCreate(Activity.java:8114)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1308)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3553)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3752)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:85)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2191)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.os.Looper.loop(Looper.java:236)
+12-22 16:45:06.538 11414 11414 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8049)
+12-22 16:45:06.538 11414 11414 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+12-22 16:45:06.538 11414 11414 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:620)
+12-22 16:45:06.538 11414 11414 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1011)
+12-22 16:45:06.548 11414 11414 E libc    : Access denied finding property "ro.vendor.pref_scale_resolution"
+12-22 16:45:06.585  1201  1201 I keystore: del USRPKEY__androidx_security_master_key_ 10260
+12-22 16:45:06.586  1201  1201 I keystore: del USRSKEY__androidx_security_master_key_ 10260
+12-22 16:45:06.586  1201  1201 I keystore: del USRCERT__androidx_security_master_key_ 10260
+12-22 16:45:06.586  1201  1201 I keystore: del CACERT__androidx_security_master_key_ 10260
+12-22 16:45:06.593 11414 11550 E RootBeer: pkg0: b() [45] - com.topjohnwu.magisk ROOT management app detected!
+12-22 16:45:06.593 11414 11550 E QLog    : pkg0: b() [45] - com.topjohnwu.magisk ROOT management app detected!
+12-22 16:45:06.597 11414 11548 W xp50    : cannot use Android Keystore, it'll be disabled
+12-22 16:45:06.597 11414 11548 W xp50    : java.security.InvalidKeyException: Keystore cannot load the key with ID: _androidx_security_master_key_
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.r60.<init>(SourceFile:57)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.a03.c(SourceFile:10)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.v3r0.z(SourceFile:10)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.v3r0.c(SourceFile:99)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.dzn.a(SourceFile:87)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.pyv.F(SourceFile:33)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.lya0.invoke(SourceFile:410)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.l7o0.getValue(SourceFile:21)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.ohp.i(SourceFile:7)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.xs3.invoke(SourceFile:59)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.dv2.invokeSuspend(SourceFile:53)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.hx5.resumeWith(SourceFile:8)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.ayk.run(SourceFile:120)
+12-22 16:45:06.597 11414 11548 W xp50    : 	at a.vpe.run(SourceFile:118)
+12-22 16:45:06.599 11414 11414 D FirebaseSessions: App foregrounded on org.xbet.client1
+12-22 16:45:06.599 11414 11414 D FirebaseSessions: Session 56918c2f3b59448285ea80763dc36377 is expired
+12-22 16:45:06.600 11414 11548 W xp50    : cannot use Android Keystore, it'll be disabled
+12-22 16:45:06.600 11414 11548 W xp50    : java.security.InvalidKeyException: Keystore cannot load the key with ID: _androidx_security_master_key_
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.r60.<init>(SourceFile:57)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.a03.c(SourceFile:10)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.v3r0.z(SourceFile:10)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.v3r0.c(SourceFile:99)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.dzn.a(SourceFile:136)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.pyv.F(SourceFile:33)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.lya0.invoke(SourceFile:410)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.l7o0.getValue(SourceFile:21)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.ohp.i(SourceFile:7)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.xs3.invoke(SourceFile:59)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.dv2.invokeSuspend(SourceFile:53)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.hx5.resumeWith(SourceFile:8)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.ayk.run(SourceFile:120)
+12-22 16:45:06.600 11414 11548 W xp50    : 	at a.vpe.run(SourceFile:118)
+12-22 16:45:06.600 11414 11414 I a.xyq   : went foreground
+12-22 16:45:06.605 11414 11548 I System.out: XPlatformRouter [NewRoot(AppStartScreenFactoryImpl)] -> [Single(AppStartScreenFactoryImpl)]
+12-22 16:45:06.608 11414 11456 D FirebaseSessions: Session 56918c2f3b59448285ea80763dc36377 is expired
+12-22 16:45:06.608 11414 11456 D FirebaseSessions: Cold app start detected
+12-22 16:45:06.609 11414 11456 D FirebaseSessions: Process org.xbet.client1 is stale
+12-22 16:45:06.614 11414 11414 I SurfaceFactory: [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@2c657ad
+12-22 16:45:06.616   990  1017 I SurfaceFlinger: [SF client] NEW(0xb400007a7cbc0f00) for (11414:org.xbet.client1)
+12-22 16:45:06.618 11414 11448 D FirebaseSessions: Notified CRASHLYTICS of new session 985e9cea7b2e4230ada74aee4ecd7b06
+12-22 16:45:06.620  1576  3731 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:45:06.622 11414 11414 D ViewRootImpl[LauncherAliasColor]: hardware acceleration = true , fakeHwAccelerated = false, sRendererDisabled = false, forceHwAccelerated = false, sSystemRendererDisabled = false
+12-22 16:45:06.622 11414 11414 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+12-22 16:45:06.623   990  1017 I SurfaceFlinger: [SF client] NEW(0xb400007a7cbc15c0) for (1576:system_server)
+12-22 16:45:06.627  1576  1594 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:06.627 11414 11414 I InputTransport: Create ARC handle: 0xb400006f2bdbbee0
+12-22 16:45:06.628 11414 11414 V PhoneWindow: DecorView setVisiblity: visibility = 0, Parent = android.view.ViewRootImpl@a8178, this = DecorView@2bbe051[LauncherAliasColor]
+12-22 16:45:06.628   990  1633 E SurfaceFlinger: Permission Denial: SurfaceFlinger did not recognize request code: 1110
+12-22 16:45:06.628   990  1633 I surfaceflinger: oneway function results will be dropped but finished with status PERMISSION_DENIED and parcel size 0
+12-22 16:45:06.629  2359  2359 D RecentsImpl: mActivityStateObserver org.xplatform.client1.features.appactivity.ApplicationActivity
+12-22 16:45:06.629  2359  2359 W RecentsImpl: onResumed className=org.xplatform.client1.features.appactivity.ApplicationActivity   mIsInAnotherPro=false
+12-22 16:45:06.629 11414 11414 W Looper  : PerfMonitor looperActivity : package=org.xbet.client1/org.xplatform.client1.LauncherAliasColor time=259ms latency=587ms running=212ms  procState=12 ClientTransaction{ callbacks=[android.app.servertransaction.LaunchActivityItem] lifecycleRequest=android.app.servertransaction.ResumeActivityItem } historyMsgCount=2 (msgIndex=2 wall=562ms seq=2 running=357ms runnable=26ms io=82ms late=8ms h=android.app.ActivityThread$H w=110)
+12-22 16:45:06.630 11414 11456 D FirebaseSessions: Session Event Type: SESSION_START
+12-22 16:45:06.630 11414 11456 D FirebaseSessions: Successfully logged Session Start event.
+12-22 16:45:06.630 11414 11414 W Looper  : PerfMonitor looperActivity : package=org.xbet.client1/org.xplatform.client1.LauncherAliasColor time=1ms latency=847ms running=1ms  procState=12 ClientTransaction{ callbacks=[android.app.servertransaction.TopResumedActivityChangeItem] } historyMsgCount=3 (msgIndex=2 wall=562ms seq=2 running=357ms runnable=26ms io=82ms late=8ms h=android.app.ActivityThread$H w=110) (msgIndex=3 wall=259ms seq=3 running=212ms runnable=9ms io=13ms late=587ms h=android.app.ActivityThread$H w=159)
+12-22 16:45:06.630 11414 11487 I FA      : Tag Manager is not found and thus will not be used
+12-22 16:45:06.631 11414 11414 W Looper  : PerfMonitor looperActivity : package=org.xbet.client1/org.xplatform.client1.LauncherAliasColor time=0ms latency=846ms running=0ms  procState=12 ClientTransaction{ callbacks=[android.app.servertransaction.TopResumedActivityChangeItem] } historyMsgCount=4 (msgIndex=2 wall=562ms seq=2 running=357ms runnable=26ms io=82ms late=8ms h=android.app.ActivityThread$H w=110) (msgIndex=3 wall=259ms seq=3 running=212ms runnable=9ms io=13ms late=587ms h=android.app.ActivityThread$H w=159)
+12-22 16:45:06.636 11414 11414 D FirebaseSessions: App backgrounded on org.xbet.client1
+12-22 16:45:06.640 11414 11414 W Looper  : PerfMonitor looperActivity : package=org.xbet.client1/org.xplatform.client1.LauncherAliasColor time=9ms latency=846ms running=5ms  procState=12 ClientTransaction{ lifecycleRequest=android.app.servertransaction.PauseActivityItem } historyMsgCount=5 (msgIndex=2 wall=562ms seq=2 running=357ms runnable=26ms io=82ms late=8ms h=android.app.ActivityThread$H w=110) (msgIndex=3 wall=259ms seq=3 running=212ms runnable=9ms io=13ms late=587ms h=android.app.ActivityThread$H w=159)
+12-22 16:45:06.641 11414 11414 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+12-22 16:45:06.644  1576  4423 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:06.696  1576  1594 I Timeline: Timeline: App_transition_ready time:8123367
+12-22 16:45:06.697  1576  1594 I Timeline: Timeline: App_transition_ready time:8123368
+12-22 16:45:06.697  1576  1594 I Timeline: Timeline: App_transition_stopped time:8123368
+12-22 16:45:06.699  2048  2491 D MiuiPhoneStatusBarPolicy: updateManagedProfile: secondSpace = false
+12-22 16:45:06.705 11414 11414 W Looper  : PerfMonitor doFrame : time=63ms vsyncFrame=0 latency=614ms procState=12 historyMsgCount=9 (msgIndex=1 wall=562ms seq=2 running=357ms runnable=26ms io=82ms late=8ms h=android.app.ActivityThread$H w=110) (msgIndex=2 wall=259ms seq=3 running=212ms runnable=9ms io=13ms late=587ms h=android.app.ActivityThread$H w=159)
+12-22 16:45:06.710  1576  4423 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:06.712 11414 11414 V PhoneWindow: DecorView setVisiblity: visibility = 4, Parent = android.view.ViewRootImpl@a8178, this = DecorView@2bbe051[LauncherAliasColor]
+12-22 16:45:06.715 11414 11414 W Looper  : PerfMonitor looperActivity : package=org.xbet.client1/org.xplatform.client1.LauncherAliasColor time=8ms latency=419ms running=5ms  procState=12 ClientTransaction{ lifecycleRequest=android.app.servertransaction.StopActivityItem } historyMsgCount=15 (msgIndex=1 wall=562ms seq=2 running=357ms runnable=26ms io=82ms late=8ms h=android.app.ActivityThread$H w=110) (msgIndex=2 wall=259ms seq=3 running=212ms runnable=9ms io=13ms late=587ms h=android.app.ActivityThread$H w=159) (msgIndex=10 wall=63ms seq=11 running=43ms runnable=6ms io=5ms late=614ms h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver)
+12-22 16:45:06.717  1275  1275 I Accelerometer: batch: handle:0, flag:0,samplingPeriodNs:80000000 maxBatchReportLatencyNs:0
+12-22 16:45:06.718  1275  1275 I Accelerometer: enable: handle:0, en:1
+12-22 16:45:06.722  1275  1275 I Proximity: batch: handle:7, flag:0,samplingPeriodNs:200000000 maxBatchReportLatencyNs:0
+12-22 16:45:06.723  1275  1275 I Proximity: enable: handle:7, en:1 
+12-22 16:45:06.727  1576  3731 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:06.731  2915  2915 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:06.744   919   937 I mtkpower@impl: [mtkPowerHint] hint:21, hold:6000, ext:30, ext_hold:35000
+12-22 16:45:06.745   919   986 I libPowerHal: [perfLockAcq] idx:1 hdl:2304 hint:21 pid:919 duration:6000 => ret_hdl:2304
+12-22 16:45:06.745   919   986 I libPowerHal: [PE] scn:1 hdl:2304 hint:21 comm:mtkpower@1.0-se pid:919
+12-22 16:45:06.745   919   986 I libPowerHal: [perfLockRel] hdl:2303, idx:0
+12-22 16:45:06.745   919   986 I libPowerHal: [PD] scn:0 hdl:2303 hint:21 comm:mtkpower@1.0-se pid:919
+12-22 16:45:06.745   919   986 I libPowerHal: [perfLockAcq] idx:2 hdl:2305 hint:30 pid:919 duration:35000 => ret_hdl:2305
+12-22 16:45:06.745   919   986 I libPowerHal: [PE] scn:2 hdl:2305 hint:30 comm:mtkpower@1.0-se pid:919
+12-22 16:45:06.750  2915 11560 D AdvertisingIdClient: AdvertisingIdClient already created.
+12-22 16:45:06.750  2915 11560 D AdvertisingIdClient: AdvertisingIdClient is not bounded. Starting to bind it...
+12-22 16:45:06.752  2915 11560 D AdvertisingIdClient: AdvertisingIdClient is bounded
+12-22 16:45:06.753  2915 11560 I AdvertisingIdClient: shouldSendLog 6865408
+12-22 16:45:06.753  2915 11560 I AdvertisingIdClient: GetInfoInternal elapse 2ms
+12-22 16:45:06.767  2915  2915 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:06.776  2915  2915 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:06.778  2915  2915 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:06.879  1576  1594 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@5acd1f
+12-22 16:45:06.879  3118  5833 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.bindService:1766 w4.d.a:28 w4.b.run:23 android.os.Handler.handleCallback:938 android.os.Handler.dispatchMessage:99 
+12-22 16:45:07.121  2915  5851 I FontLog : (REDACTED) Received query %s, URI %s
+12-22 16:45:07.121  2915  5851 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-22 16:45:07.122  2915  5851 I FontLog : (REDACTED) Fetch %s end status %s
+12-22 16:45:07.124  2915  5851 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-22 16:45:07.130  2915  5851 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-22 16:45:07.142 11414 11414 I a.xyq   : went background
+12-22 16:45:07.178  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:07.178  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:08.180  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:08.180  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:08.684 11414 11487 I FA      : Application backgrounded at: timestamp_millis: 1797939906678
+12-22 16:45:08.887  1275  1304 E Light   : AmbienteLight: 827.000000
+12-22 16:45:09.182  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:09.182  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:09.397 11414 11571 D AdvertisingIdClient: Creating AdvertisingIdClient
+12-22 16:45:09.398 11414 11571 D AdvertisingIdClient: AdvertisingIdClient already created.
+12-22 16:45:09.398 11414 11571 D AdvertisingIdClient: AdvertisingIdClient is not bounded. Starting to bind it...
+12-22 16:45:09.398 11414 11461 E HMSSDK_HMSPackageManager: query hms action, resolveInfoList is null or empty.
+12-22 16:45:09.399 11414 11461 E HMSSDK_HMSPackageManager: query aglite action, resolveInfoList is null or empty
+12-22 16:45:09.400 11414 11461 E HMSSDK_HMSPackageManager: PackagePriorityInfo list is null
+12-22 16:45:09.400 11414 11461 E HMSSDK_HMSPackageManager: <initHmsPackageInfoForMultiService> Failed to find HMS apk
+12-22 16:45:09.400 11414 11568 I System.out: [okhttp]:check permission begin!
+12-22 16:45:09.401 11414 11571 D AdvertisingIdClient: AdvertisingIdClient is bounded
+12-22 16:45:09.402 11414 11574 I HMSSDK_HMSPackageManager: enter asyncOnceCheckMDMState
+12-22 16:45:09.402 11414 11461 I HMSSDK_HMSPackageManager: Enter getHMSPackageNameForMultiService
+12-22 16:45:09.403 11414 11574 W HMSSDK_HMSPackageManager: resolveInfoList is empty.
+12-22 16:45:09.404 11414 11571 I AdvertisingIdClient: shouldSendLog -1
+12-22 16:45:09.404 11414 11461 E HMSSDK_HMSPackageManager: query hms action, resolveInfoList is null or empty.
+12-22 16:45:09.404 11414 11571 I AdvertisingIdClient: GetInfoInternal elapse 6ms
+12-22 16:45:09.405 11414 11461 E HMSSDK_HMSPackageManager: query aglite action, resolveInfoList is null or empty
+12-22 16:45:09.405 11414 11568 I System.out: [okhttp]:not MMS!
+12-22 16:45:09.405 11414 11568 I System.out: [okhttp]:not Email!
+12-22 16:45:09.406 11414 11461 E HMSSDK_HMSPackageManager: PackagePriorityInfo list is null
+12-22 16:45:09.406 11414 11461 E HMSSDK_HMSPackageManager: <initHmsPackageInfoForMultiService> Failed to find HMS apk
+12-22 16:45:09.407 11414 11461 I HMSSDK_HMSPackageManager: return default packageName: com.huawei.hwid
+12-22 16:45:09.407 11414 11461 I HMSSDK_HuaweiMobileServicesUtil: hmsPackageName is com.huawei.hwid
+12-22 16:45:09.408 11414 11461 E HMSSDK_HMSPackageManager: query hms action, resolveInfoList is null or empty.
+12-22 16:45:09.409 11414 11461 E HMSSDK_HMSPackageManager: query aglite action, resolveInfoList is null or empty
+12-22 16:45:09.409 11414 11461 E HMSSDK_HMSPackageManager: PackagePriorityInfo list is null
+12-22 16:45:09.409 11414 11414 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED_FOR_CONNECTION, resolution=null, message=null, clientMethodKey=null}
+12-22 16:45:09.410 11414 11461 E HMSSDK_HMSPackageManager: <initHmsPackageInfoForMultiService> Failed to find HMS apk
+12-22 16:45:09.410 11414 11461 E HMSSDK_PackageManagerHelper: servicePackageName is empty.
+12-22 16:45:09.411 11414 11461 W HMSSDK_HuaweiMobileServicesUtil: HMS is not installed
+12-22 16:45:09.466 11414 11461 I Secret lib: Get native security for applicationId: org.xbet.client1
+12-22 16:45:09.466 11414 11461 I Secret lib: Get native security for applicationId: org.xbet.client1
+12-22 16:45:09.604 11414 11461 I System.out: Create new service: e9c0
+12-22 16:45:09.616 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3014): avc: denied { map } for path="/dev/__properties__/u:object_r:pcba_config_prop:s0" dev="tmpfs" ino=12420 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:pcba_config_prop:s0 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.632 11414 11461 I System.out: Create new service: r2r0
+12-22 16:45:09.632 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3015): avc: denied { read } for name="status" dev="selinuxfs" ino=19 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.652 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3016): avc: denied { relabelfrom } for name="default_activity.cache11567" dev="dm-6" ino=33334 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c4,c257,c512,c768 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.668 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3017): avc: denied { relabelfrom } for name="default_activity.cache11567" dev="dm-6" ino=33397 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c4,c257,c512,c768 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.688 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3018): avc: denied { relabelfrom } for name="default_activity.cache11567" dev="dm-6" ino=33303 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c4,c257,c512,c768 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.708 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3019): avc: denied { relabelfrom } for name="default_activity.cache11567" dev="dm-6" ino=33273 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c4,c257,c512,c768 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.728 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3020): avc: denied { read } for name="status" dev="selinuxfs" ino=19 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.744 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3021): avc: denied { relabelfrom } for name="default_activity.cache11567" dev="dm-6" ino=33604 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c4,c257,c512,c768 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.757  1275  1304 I Accelerometer: Acceleration: x:0.363000, y:-0.039000, z:9.897000]
+12-22 16:45:09.768 11414 11414 W pool-21-thread-: type=1400 audit(0.0:3022): avc: denied { read } for name="status" dev="selinuxfs" ino=19 scontext=u:r:untrusted_app:s0:c4,c257,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=org.xbet.client1
+12-22 16:45:09.814 11414 11568 I System.out: [socket]:check permission begin!
+12-22 16:45:09.829 11414 11584 I System.out: [socket]:check permission begin!
+12-22 16:45:10.068  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=true,enabled=false,mNetworkPriorityMode=255
+12-22 16:45:10.153 11414 11568 I System.out: [OkHttp] sendRequest>>
+12-22 16:45:10.153 11414 11568 I System.out: [OkHttp] sendRequest<<
+12-22 16:45:10.183  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:10.183  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:10.449 11414 11461 I System.out: ALARM1 from m4p // 1 retry // delay 3 sec
+12-22 16:45:10.500 11414 11571 I System.out: [okhttp]:check permission begin!
+12-22 16:45:10.500 11414 11571 I System.out: [okhttp]:not MMS!
+12-22 16:45:10.500 11414 11571 I System.out: [okhttp]:not Email!
+12-22 16:45:10.849 11414 11571 I System.out: [socket]:check permission begin!
+12-22 16:45:10.857 11414 11438 I rg.xbet.client: Waiting for a blocking GC ProfileSaver
+12-22 16:45:10.948 11414 11438 I rg.xbet.client: WaitForGcToComplete blocked ProfileSaver on ClassLinker for 91.321ms
+12-22 16:45:10.964 11414 11426 I rg.xbet.client: WaitForGcToComplete blocked RunEmptyCheckpoint on ProfileSaver for 15.845ms
+12-22 16:45:11.184  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:11.184  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:11.254 11414 11571 I System.out: [OkHttp] sendRequest<<
+12-22 16:45:11.614  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:45:11.728  1275  1275 I Accelerometer: enable: handle:0, en:0
+12-22 16:45:11.730  1275  1275 I Proximity: enable: handle:7, en:0 
+12-22 16:45:11.791  2048  2048 D KeyguardUpdateMonitor: received broadcast android.intent.action.TIME_TICK
+12-22 16:45:11.792  2048  2048 D KeyguardUpdateMonitor: handleTimeUpdate
+12-22 16:45:11.792  2048  2048 D KeyguardIndication:  switchIndication:Zaryadlanmoqda 59%
+12-22 16:45:11.835  2048  2048 D ControllerPanelWindowView: onApplyWindowInsets: 
+12-22 16:45:11.864  1576  3731 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:11.881  1576  3731 I InputDispatcher: setInputWindows displayId=0 ColorFade#0 Window{3c6a7c mode=0 rootTaskId=1 u0 NavigationBar0} Window{885a961 mode=0 rootTaskId=1 u0 NotificationShade} Window{ccbaf0c mode=0 rootTaskId=1 u0 StatusBar} Window{6d62af6 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.MiuiKeyguardPictorialWallpaper} Window{af17316 mode=0 rootTaskId=1 u0 com.miui.miwallpaper.wallpaperservice.ImageWallpaper} 
+12-22 16:45:12.138 11414 11594 D ProfileInstaller: Skipping profile installation for org.xbet.client1
+12-22 16:45:12.186  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:12.186  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:12.751   919   986 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:2304
+12-22 16:45:12.752   919   986 I libPowerHal: [perfLockRel] hdl:2304, idx:1
+12-22 16:45:12.752   919   986 I libPowerHal: [PD] scn:1 hdl:2304 hint:21 comm:mtkpower@1.0-se pid:919
+12-22 16:45:12.752   919   986 I libPowerHal: MTKPOWER_HINT_PROCESS_CREATE: cpu_ctrl set cpu freq: -1 -1 -1 -1
+12-22 16:45:12.752   919   986 I libPowerHal: [PD] MTKPOWER_HINT_PROCESS_CREATE update cmd:1000000, param:1
+12-22 16:45:12.752   919   986 I libPowerHal: [PD] MTKPOWER_HINT_PROCESS_CREATE update cmd:1410000 param:0
+12-22 16:45:12.752   919   986 I libPowerHal: [PD] MTKPOWER_HINT_PROCESS_CREATE update cmd:1408300 param:40
+12-22 16:45:12.752   919   986 I libPowerHal: [PD] MTKPOWER_HINT_PROCESS_CREATE update cmd:1000000 param:1
+12-22 16:45:13.188  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:13.188  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:14.192  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:14.192  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:14.432   654   654 W PerfettoTrace: type=1400 audit(0.0:3033): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.miui.msa.global
+12-22 16:45:14.437  2915  2915 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:14.721   434   434 I lowmemorykiller: critical pressure event triggered
+12-22 16:45:14.723   434   434 I lowmemorykiller: medium pressure event triggered
+12-22 16:45:14.723   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:14.740  1275  1275 I Accelerometer: batch: handle:0, flag:0,samplingPeriodNs:80000000 maxBatchReportLatencyNs:0
+12-22 16:45:14.743  1275  1275 I Accelerometer: enable: handle:0, en:1
+12-22 16:45:14.823   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:14.824   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:14.924   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:14.924   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:15.025   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:15.025   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:15.074  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=false,enabled=true,mNetworkPriorityMode=255
+12-22 16:45:15.126   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:15.126   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:15.195  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:15.195  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:15.226   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:15.227   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:15.327   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:15.328   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:15.428   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:15.428   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:15.529   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:15.529   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:15.554  1275  1304 E Light   : AmbienteLight: 823.000000
+12-22 16:45:15.629   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:15.630   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:15.730   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:15.731   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:16.197  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:16.197  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:16.708  2915  5427 I NearbyDiscovery: FastPair: isDestroyable: Scanner is alive. [CONTEXT service_id=265 ]
+12-22 16:45:16.709  2915  5427 I NearbyDiscovery: DiscoveryService: Skip stopSelf(), fast pair controller is not destroyable. [CONTEXT service_id=265 ]
+12-22 16:45:17.103  1275  1304 I Accelerometer: Acceleration: x:0.363000, y:-0.062000, z:9.926000]
+12-22 16:45:17.201  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:17.202  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:18.204  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:18.204  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:19.206  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:19.207  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:19.467  2915  2915 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-22 16:45:19.468  1576  1594 W ProcessStats: Tracking association SourceState{905d391 org.xbet.client1/10260 Top #37196} whose proc state 1 is better than process ProcessState{8fce557 com.google.android.gms/10181 pkg=com.google.android.gms} proc state 2 (76 skipped)
+12-22 16:45:19.745  1275  1275 I Accelerometer: enable: handle:0, en:0
+12-22 16:45:20.211  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:20.211  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:21.214  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:21.214  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:21.635  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:45:21.665  2915  2915 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.cloudmessaging.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:21.738  2915  2915 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.safebrowsing.SafeBrowsingService.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-22 16:45:21.779  2915  2915 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:21.782  2915  2915 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:21.784  2915  2915 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-22 16:45:22.216  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:22.217  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:22.220  1275  1304 E Light   : AmbienteLight: 834.000000
+12-22 16:45:23.219  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:23.220  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:24.223  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:24.223  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:24.421  2915  2915 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.appset.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsApiService }
+12-22 16:45:24.428  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:45:24.429  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:45:25.227  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:25.227  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:26.230  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:26.230  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:26.344  2915  2915 W ThreadPoolForeg: type=1400 audit(0.0:3034): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+12-22 16:45:27.234  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:27.234  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:27.996  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:45:28.192  1576  1597 D NetworkManagement: wlan0 <====> 1
+12-22 16:45:28.192  1576  1597 I MiuiNetworkPolicy: label wlan0, uid -1, active false, tsNanos 8144860215254
+12-22 16:45:28.193  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=true,enabled=false,mNetworkPriorityMode=255
+12-22 16:45:28.237  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:28.237  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:28.887  1275  1304 E Light   : AmbienteLight: 831.000000
+12-22 16:45:29.239  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:29.239  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:29.341  1576  1865 W ActivityManager: Unable to start service Intent { cmp=com.miui.powerkeeper/.perfshielder.PerfShielderStatisticsService } U=0: not found
+12-22 16:45:30.242  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:30.242  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:30.262  1576  1604 D AES     : AEEIOCTL_GET/SET_SF_STATE IOCTL,cmd= 1074294797, lParam=0. 
+12-22 16:45:30.262  1576  1604 D AES     : AEEIOCTL_RT_MON_Kick IOCTL,cmd= 2147774474, lParam=300. 
+12-22 16:45:31.244  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:31.245  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:31.654  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:45:32.247  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:32.248  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:33.219   995  1010 D ccci_mdinit: (1):monitor_time_update_thread round:272 ########
+12-22 16:45:33.250  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:33.250  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:34.252  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:34.253  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:35.255  1576  3731 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:35.256  1576  3731 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:35.554  1275  1304 E Light   : AmbienteLight: 833.000000
+12-22 16:45:36.258  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:36.258  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:36.754  1576  3731 W ProcessStats: Tracking association SourceState{905d391 org.xbet.client1/10260 Top #37220} whose proc state 1 is better than process ProcessState{8fce557 com.google.android.gms/10181 pkg=com.google.android.gms} proc state 2 (26 skipped)
+12-22 16:45:36.770  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:45:36.912  1576  3731 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@11772f6
+12-22 16:45:36.913  3118  5833 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.bindService:1766 w4.d.a:28 w4.b.run:23 android.os.Handler.handleCallback:938 android.os.Handler.dispatchMessage:99 
+12-22 16:45:36.771  3404  4220 I com.miui.daemo: oneway function results will be dropped but finished with status OK and parcel size 4
+12-22 16:45:37.260  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:37.261  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:38.263  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:38.264  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:38.848  5827  5827 I PowerKeeperBackgroundService: onStartCommand()
+12-22 16:45:38.848  5827  5827 I PowerKeeperService: onAlarm
+12-22 16:45:38.925  4609  4630 D ProcessObserverV10: onForegroundActivitiesChanged:pid = 11414,activity-uid=10260,foregroundActivities=false
+12-22 16:45:38.925  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 10260, uidState = 8
+12-22 16:45:38.927  4609  4630 D ProcessObserverV10: onForegroundActivitiesChanged:pid = 11414,activity-uid=10260,foregroundActivities=true
+12-22 16:45:38.929  4609  4630 D PkgUtil : getTopFromFocusedTask error: java.lang.NoSuchMethodException: android.app.IActivityTaskManager$Stub$Proxy.getFocusedRootTaskInfo []
+12-22 16:45:38.955 11414 11468 I TRuntime.CctTransportBackend: Making request to: https://firebaselogging-pa.googleapis.com/v1/firelog/legacy/batchlog
+12-22 16:45:38.956 11414 11468 I System.out: [okhttp]:check permission begin!
+12-22 16:45:38.956 11414 11468 I System.out: [okhttp]:not MMS!
+12-22 16:45:38.957 11414 11468 I System.out: [okhttp]:not Email!
+12-22 16:45:38.962  1576  1597 D NetworkManagement: wlan0 <====> 1
+12-22 16:45:38.962  1576  1597 I MiuiNetworkPolicy: label wlan0, uid 10260, active true, tsNanos 8155631722024
+12-22 16:45:38.962  1576  1875 D MiuiNetworkPolicy: updateLimit mLimitEnabled=false,enabled=true,mNetworkPriorityMode=255
+12-22 16:45:39.234  6594  6594 E adbd    : failed to connect to socket 'tcp:27042': Connection refused
+12-22 16:45:39.266  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:39.266  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:39.319 11414 11468 I System.out: [socket]:check permission begin!
+12-22 16:45:39.413  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 99024, uidState = 8
+12-22 16:45:39.796 11414 11468 I System.out: [OkHttp] sendRequest>>
+12-22 16:45:39.796 11414 11468 I System.out: [OkHttp] sendRequest<<
+12-22 16:45:40.269  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:40.269  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:40.431  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 10185, uidState = 19
+12-22 16:45:41.272  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:41.273  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:41.671  1279  1279 I thermal_repeater: [recvMdThermalInfo] ret=28, strLen=127,  0, 32767, -127, 0, 32767, 0
+12-22 16:45:41.774   919   986 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:2305
+12-22 16:45:41.775   919   986 I libPowerHal: [perfLockRel] hdl:2305, idx:2
+12-22 16:45:41.775   919   986 I libPowerHal: [PD] scn:2 hdl:2305 hint:30 comm:mtkpower@1.0-se pid:919
+12-22 16:45:41.775   919   986 I libPowerHal: [PD] MTKPOWER_HINT_EXT_LAUNCH update cmd:1000000, param:-1
+12-22 16:45:41.776   919   986 I libPowerHal: [PD] MTKPOWER_HINT_EXT_LAUNCH update cmd:2020000 param:1
+12-22 16:45:41.776   919   986 I libPowerHal: [PD] MTKPOWER_HINT_EXT_LAUNCH update cmd:1408300 param:0
+12-22 16:45:41.777   919   986 I libPowerHal: [PD] MTKPOWER_HINT_EXT_LAUNCH update cmd:1000000 param:-1
+12-22 16:45:42.186 11414 11468 I TRuntime.CctTransportBackend: Status Code: 200
+12-22 16:45:42.213  4609  4630 D ProcessObserverV10: onForegroundActivitiesChanged:pid = 11414,activity-uid=10260,foregroundActivities=false
+12-22 16:45:42.214  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 10260, uidState = 10
+12-22 16:45:42.214  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 99024, uidState = 10
+12-22 16:45:42.219  4609  4630 D ProcessObserverV10: onForegroundActivitiesChanged:pid = 11414,activity-uid=10260,foregroundActivities=true
+12-22 16:45:42.219  1576  1875 I MiuiNetworkPolicy: updateUidState uid = 10260, uidState = 12
+12-22 16:45:42.220  1275  1304 E Light   : AmbienteLight: 830.000000
+12-22 16:45:42.222  4609  4630 D PkgUtil : getTopFromFocusedTask error: java.lang.NoSuchMethodException: android.app.IActivityTaskManager$Stub$Proxy.getFocusedRootTaskInfo []
+12-22 16:45:42.275  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:42.276  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:43.280  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:43.281  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:44.286  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:44.286  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:44.440   654   654 W PerfettoTrace: type=1400 audit(0.0:3035): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=19623 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.miui.msa.global
+12-22 16:45:45.290  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:45.291  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:45.545   434   434 I lowmemorykiller: medium pressure event triggered
+12-22 16:45:45.546   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:45.646   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:45.646   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:45.747   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:45.747   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:45.803  7811  7831 W android.vendin: Reducing the number of considered missed Gc histogram windows from 331 to 100
+12-22 16:45:45.847   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:45.848   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:45.946   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:45.946   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:46.047   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:46.047   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:46.148   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:46.148   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:46.248   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:46.249   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:46.296  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:46.296  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:46.349   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:46.350   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:46.450   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:46.451   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:46.551   434   434 I lowmemorykiller: medium pressure event polling check
+12-22 16:45:46.552   434   434 I lowmemorykiller: Ignoring medium pressure event; system is not in reclaim
+12-22 16:45:47.300  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:47.301  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:48.305  1576  1594 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:48.306  1576  1594 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 16:45:48.887  1275  1304 E Light   : AmbienteLight: 818.000000
+12-22 16:45:49.310  1576  4423 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 16:45:49.310  1576  4423 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?

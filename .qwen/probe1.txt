@@ -1,0 +1,5 @@
+hosts: ['s2zg0bhwgyuuin.com', 'w.bw9iawxl.com', 'neto4cdn.com']
+token: eyJhbGciOiJFUzI1NiIsImtpZCI6Ij
+url: wss://s2zg0bhwgyuuin.com/games-frame/sockets/crash?ref=1&gr=1357&whence=22&fcountry=192&appGuid=games-web-host-b2c-mob&l
+CONNECTED
+ERR AttributeError 'NoneType' object has no attribute 'send'
