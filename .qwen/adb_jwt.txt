@@ -1,0 +1,7 @@
+/data/data/org.xbet.client1/cache/WebView/Default/HTTP Cache/Cache_Data/dec20c8020481a5f_0
+/data/data/org.xbet.client1/cache/WebView/Default/HTTP Cache/Cache_Data/7da7e42e04dcbadf_0
+/data/data/org.xbet.client1/cache/WebView/Default/HTTP Cache/Cache_Data/99da3087d9a751bb_0
+/data/data/org.xbet.client1/shared_prefs/appsflyer-data.xml
+/data/data/org.xbet.client1/files/AFRequestCache/OtherCache/1797941891363
+/data/data/org.xbet.client1/files/.update-background/full_image_small_b767eb7faaca133b4befccb8ef4b9bdf
+/data/data/org.xbet.client1/no_backup/PersistedInstallation.W0RFRkFVTFRd+MTozNjY2NzUxMTM5MTE6YW5kcm9pZDo2MWQ5MjAzNWJmNjczMjUwZDM5YTMy.json

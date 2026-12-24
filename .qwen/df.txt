@@ -1,0 +1,5 @@
+Filesystem      1K-blocks    Used Available Use% Mounted on
+/dev/block/dm-2   2985184 2976128         0 100% /
+Filesystem      1K-blocks    Used Available Use% Mounted on
+/dev/block/dm-2   2985184 2976128         0 100% /
+139

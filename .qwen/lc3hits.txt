@@ -1,0 +1,5 @@
+12-22 17:54:48.373  3558  3558 W Monkey  : args: [-p, org.xbet.client1, -c, android.intent.category.LAUNCHER, 1]
+12-22 17:54:48.374  3558  3558 W Monkey  :  arg: "org.xbet.client1"
+12-22 17:54:48.374  3558  3558 W Monkey  : data="org.xbet.client1"
+12-22 17:55:26.537  1571  2302 W ActivityTaskManager: aInfo is null for resolve intent: Intent { flg=0x10000000 cmp=org.xbet.client1/.MainActivity }
+12-22 17:55:26.538  1571  2302 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.xbet.client1/.MainActivity} from uid 2000

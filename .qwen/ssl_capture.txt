@@ -1,0 +1,2 @@
+INFO hooked: libssl.so!W,libssl.so!R
+INFO hooks installed, libz=yes ptrSize=8

@@ -1,0 +1,22 @@
+AUTH HITS (21):
+  https://s2zg0bhwgyuuin.com/Account/v1/Mb/Register/GetRegistrationFields -> 200
+  https://s2zg0bhwgyuuin.com/UserAuth/RefreshToken -> 200
+  https://s2zg0bhwgyuuin.com/authenticator/api/v2/registration/partner-permission-info -> 200
+  https://neto4cdn.com/mob/static/auth.popup.97605697.46310fb846c7.css -> 200
+  https://neto4cdn.com/mob/static/auth.popup.97605697.1d473188d931.js -> 200
+  https://neto4cdn.com/mob/static/auth-popup-sprite.a0db2b37b981.svg -> 200
+  https://s2zg0bhwgyuuin.com/games-frame/service-api/games-feed/authorization/MinMax/ByAccount -> 200
+  wss://s2zg0bhwgyuuin.com/games-frame/sockets/notification-service -> 101
+  wss://s2zg0bhwgyuuin.com/games-frame/sockets/crash -> 101
+  https://mc.yandex.ru/watch/93891318 -> 302
+  https://mc.yandex.ru/watch/93891318/1 -> 200
+  wss://s2zg0bhwgyuuin.com/games-frame/sockets/crash -> 101
+  wss://s2zg0bhwgyuuin.com/games-frame/sockets/notification-service -> 101
+  https://neto4cdn.com/mob/static/auth-popup-sprite.a0db2b37b981.svg -> 304
+  https://s2zg0bhwgyuuin.com/games-frame/service-api/games-feed/authorization/MinMax/ByAccount -> 200
+  wss://s2zg0bhwgyuuin.com/games-frame/sockets/notification-service -> 101
+  wss://s2zg0bhwgyuuin.com/games-frame/sockets/crash -> 101
+  https://neto4cdn.com/mob/static/auth-popup-sprite.a0db2b37b981.svg -> 304
+  https://s2zg0bhwgyuuin.com/games-frame/service-api/games-feed/authorization/MinMax/ByAccount -> 200
+  wss://s2zg0bhwgyuuin.com/games-frame/sockets/notification-service -> 101
+CANDIDATES (exp > now+1d, not tried):

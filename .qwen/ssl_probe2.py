@@ -1,0 +1,21 @@
+import frida, time, os
+BASE=r'D:\Crash Bot\crash_bot\.qwen'
+OUT=os.path.join(BASE,'ssl_probe2_out.txt')
+device=frida.get_usb_device()
+pid=device.spawn(['org.xbet.client1'])
+session=device.attach(pid)
+src=open(os.path.join(BASE,'ssl_probe2.js')).read()
+script=session.create_script(src)
+out=open(OUT,'w')
+def on_message(msg,data):
+    if msg.get('type')=='send': out.write(repr(msg['payload'])+'\n')
+    else: out.write('MSGERR: '+repr(msg)+'\n')
+    out.flush()
+script.on('message',on_message)
+script.load()
+device.resume(pid)
+print('spawned',pid)
+start=time.time()
+while time.time()-start<60: time.sleep(1)
+out.close()
+print('done')

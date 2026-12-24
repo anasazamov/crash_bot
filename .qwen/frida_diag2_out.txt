@@ -1,0 +1,16 @@
+pid: 11324
+{'t': 'mod', 'n': 'libcrypto.so'}
+{'t': 'mod', 'n': 'libart.so'}
+{'t': 'mod', 'n': 'libartpalette.so'}
+{'t': 'mod', 'n': 'libartbase.so'}
+{'t': 'mod', 'n': 'libartpalette-system.so'}
+{'t': 'mod', 'n': 'boot-core-libart.oat'}
+{'t': 'mod', 'n': 'boot-okhttp.oat'}
+{'t': 'mod', 'n': 'libart-compiler.so'}
+{'t': 'mod', 'n': 'libjavacrypto.so'}
+{'t': 'mod', 'n': 'libcrypto.so'}
+{'t': 'mod', 'n': 'libssl.so'}
+{'t': 'art', 'err': 'TypeError: not a function'}
+{'t': 'ssl', 'err': 'TypeError: not a function'}
+{'t': 'javacheck', 'err': "ReferenceError: 'Java' is not defined"}
+{'t': 'javacheck2', 'err': "ReferenceError: 'Java' is not defined"}

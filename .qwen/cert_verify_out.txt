@@ -1,0 +1,9 @@
+=== CA extensions ===
+  basicConstraints = <BasicConstraints(ca=True, path_length=None)> critical: True
+  keyUsage = <KeyUsage(digital_signature=True, content_commitment=False, key_encipherment=False, data_encipherment=False, key_agreement=False, key_cert_sign=True, crl_sign=True, encipher_only=False, decipher_only=False)> critical: True
+  subjectKeyIdentifier = <SubjectKeyIdentifier(digest=b'\xe6\xadP\x8a\x1dE\x9b\x8fH\xb7\xb55\xeaa\xd5\xed3ig\xf3')> critical: False
+  authorityKeyIdentifier = <AuthorityKeyIdentifier(key_identifier=b'\xe6\xadP\x8a\x1dE\x9b\x8fH\xb7\xb55\xeaa\xd5\xed3ig\xf3', authority_cert_issuer=None, authority_cert_serial_number=None)> critical: False
+=== Leaf verify against CA ===
+signature OK
+leaf SAN: ['s2zg0bhwgyuuin.com']
+CA self-sig OK, hash: sha256

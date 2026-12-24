@@ -1,0 +1,2 @@
+db bytes 1679360 wal bytes 333752
+unique JWTs in db/wal: 0

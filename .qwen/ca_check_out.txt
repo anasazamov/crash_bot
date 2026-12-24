@@ -1,0 +1,9 @@
+CA subject: <Name(CN=HTTP Toolkit CA,O=HTTP Toolkit CA,C=XX)>
+CA issuer: <Name(CN=HTTP Toolkit CA,O=HTTP Toolkit CA,C=XX)>
+CA valid: 2026-10-27 06:45:29+00:00 -> 2036-10-28 06:45:29+00:00
+key match: True
+CA basicConstraints: <BasicConstraints(ca=True, path_length=None)>
+subject_hash_old: 230121405
+phone cacerts match: '' ''
+phone cacerts count: 138
+httptoolkit-named certs: ''

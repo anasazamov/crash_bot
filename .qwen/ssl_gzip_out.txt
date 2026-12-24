@@ -1,0 +1,5 @@
+hooked SSL_write
+hooked SSL_read
+hook ready
+capturing from pid 11028 mode spawn for 100s...
+DONE. distinct JWT heads seen: 0

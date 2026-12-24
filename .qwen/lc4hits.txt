@@ -1,0 +1,4 @@
+12-22 17:55:57.099  1571  2478 W ActivityTaskManager: aInfo is null for resolve intent: Intent { flg=0x10000000 cmp=org.xbet.client1/org.xplatform.client1.LauncherAliasLegacy }
+12-22 17:55:57.099  1571  2478 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.xbet.client1/org.xplatform.client1.LauncherAliasLegacy} from uid 2000
+12-22 17:56:35.866  1571  2478 W ActivityTaskManager: aInfo is null for resolve intent: Intent { flg=0x10000000 cmp=org.xbet.client1/org.xplatform.client1.LauncherAliasLegacy }
+12-22 17:56:35.867  1571  2478 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.xbet.client1/org.xplatform.client1.LauncherAliasLegacy} from uid 2000

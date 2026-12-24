@@ -1,0 +1,20 @@
+/data/data/org.xbet.client1/databases/:
+total 2094
+drwxrwx--x  2 u0_a260 u0_a260    3488 2026-12-23 12:02 .
+drwx------ 11 u0_a260 u0_a260    3488 2026-12-23 12:02 ..
+-rw-rw----  1 u0_a260 u0_a260   57344 2026-12-23 12:03 com.google.android.datatransport.events
+-rw-------  1 u0_a260 u0_a260     512 2026-12-19 17:36 com.google.android.datatransport.events-journal
+-rw-rw----  1 u0_a260 u0_a260   16384 2026-12-23 13:02 google_app_measurement_local.db
+-rw-------  1 u0_a260 u0_a260     512 2026-12-19 17:36 google_app_measurement_local.db-journal
+-rw-------  1 u0_a260 u0_a260 1679360 2026-12-23 12:02 onexdatabase.name
+-rw-------  1 u0_a260 u0_a260    4616 2026-12-23 12:02 onexdatabase.name-journal
+-rw-------  1 u0_a260 u0_a260   32768 2026-12-23 12:02 onexdatabase.name-shm
+-rw-------  1 u0_a260 u0_a260  333752 2026-12-23 12:02 onexdatabase.name-wal
+-rw-------  1 u0_a260 u0_a260       0 2026-12-23 12:02 onexdatabase.name.lck
+
+/data/data/org.xbet.client1/files/datastore/:
+total 13
+drwx------  3 u0_a260 u0_a260 3488 2026-12-23 12:02 .
+drwxrwx--x 11 u0_a260 u0_a260 3488 2026-12-23 12:02 ..
+-rw-------  1 u0_a260 u0_a260 1268 2026-12-23 12:02 FirebaseHeartBeatW0RFRkFVTFRd+MTozNjY2NzUxMTM5MTE6YW5kcm9pZDo2MWQ5MjAzNWJmNjczMjUwZDM5YTMy.preferences_pb
+drwx------  2 u0_a260 u0_a260 3488 2026-12-23 12:02 firebaseSessions

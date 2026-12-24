@@ -1,0 +1,10 @@
+xbet pids: [11324]
+pid: 11324
+Java VM not available yet, retrying
+Java VM never became available
+ranges: 1092
+scan pass 1 candidates: 0
+ranges: 1073
+hook calls seen: 0
+unique JWTs: 0 | exp>now+1d: 0
+NO WORKING RT among candidates

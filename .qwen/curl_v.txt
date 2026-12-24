@@ -1,0 +1,17 @@
+*   Trying 127.0.0.1:8001...
+* CONNECT: no ALPN negotiated
+* Establishing HTTP proxy tunnel to s2zg0bhwgyuuin.com:443
+> CONNECT s2zg0bhwgyuuin.com:443 HTTP/1.1
+> Host: s2zg0bhwgyuuin.com:443
+> User-Agent: curl/8.23.0
+> Proxy-Connection: Keep-Alive
+> 
+< HTTP/1.1 200 Connection established
+< 
+* CONNECT phase completed for HTTP proxy
+* CONNECT tunnel established, response 200
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* schannel: added 1 certificate(s) from CA file 'C:\Users\UltraPC\AppData\Local\httptoolkit\Config\ca.pem'
+* schannel: the revocation status is unknown
+* closing connection #0

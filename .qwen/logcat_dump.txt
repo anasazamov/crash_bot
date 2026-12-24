@@ -1,0 +1,301 @@
+--------- beginning of main
+12-22 17:48:29.618  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.620  1266 19130 I Profiler: + profile():50 <4012, 1797943709620220> size:4004
+12-22 17:48:29.625  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.630  1266 19130 I Profiler: + profile():50 <4013, 1797943709630133> size:4005
+12-22 17:48:29.641  1266 19130 I Profiler: + profile():50 <4007, 1797943709641563> size:4004
+12-22 17:48:29.642  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45026, fence: 115, LINE: 9534
+12-22 17:48:29.643  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.681  1266 19130 I Profiler: + profile():50 <4008, 1797943709680961> size:4005
+12-22 17:48:29.682  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45027, fence: 115, LINE: 9534
+12-22 17:48:29.683  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.689  1266 19132 I chatty  : uid=1046(mediacodec) HwBinder:1266_4 identical 1 line
+12-22 17:48:29.695  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.699   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:29.700  1266 19130 I Profiler: + profile():50 <4014, 1797943709700724> size:4006
+12-22 17:48:29.701  1266 19130 I Profiler: + profile():50 <4015, 1797943709701584> size:4007
+12-22 17:48:29.703   904   904 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:29.977211,dur:1000.76,max:33.89,min:32.65  
+12-22 17:48:29.712  1266 19130 I Profiler: + profile():50 <4009, 1797943709712918> size:4006
+12-22 17:48:29.714  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45028, fence: 115, LINE: 9534
+12-22 17:48:29.715  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.743  1266 19130 I Profiler: + profile():50 <4010, 1797943709743759> size:4007
+12-22 17:48:29.745  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45029, fence: 115, LINE: 9534
+12-22 17:48:29.746  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.748  1293  1362 D AAL     : 12-22 05:48:29.447 BL= 696,ESS= 256, 12-22 05:48:29.513 BL= 697,ESS= 256, 12-22 05:48:29.680 BL= 698,ESS= 256, 12-22 05:48:29.730 BL= 697,ESS= 256, 12-22 05:48:29.748 BL= 696,ESS= 256, 
+12-22 17:48:29.750  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.752  1266 19130 I Profiler: + profile():50 <4016, 1797943709752737> size:4008
+12-22 17:48:29.760  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.763  1266 19130 I Profiler: + profile():50 <4017, 1797943709763850> size:4009
+12-22 17:48:29.774  1266 19130 I Profiler: + profile():50 <4011, 1797943709774421> size:4008
+12-22 17:48:29.775  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45030, fence: 115, LINE: 9534
+12-22 17:48:29.776  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.814  1266 19130 I Profiler: + profile():50 <4012, 1797943709814120> size:4009
+12-22 17:48:29.815  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45031, fence: 115, LINE: 9534
+12-22 17:48:29.816  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.819  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.823  1266 19130 I Profiler: + profile():50 <4018, 1797943709823241> size:4010
+12-22 17:48:29.829  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.833  1266 19130 I Profiler: + profile():50 <4019, 1797943709833115> size:4011
+12-22 17:48:29.844  1266 19130 I Profiler: + profile():50 <4013, 1797943709844362> size:4010
+12-22 17:48:29.845  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45032, fence: 115, LINE: 9534
+12-22 17:48:29.846  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.875  1266 19130 I Profiler: + profile():50 <4014, 1797943709875719> size:4011
+12-22 17:48:29.877  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45033, fence: 115, LINE: 9534
+12-22 17:48:29.878  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.882  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.885  1266 19130 I Profiler: + profile():50 <4020, 1797943709885908> size:4012
+12-22 17:48:29.891  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.897  1266 19130 I Profiler: + profile():50 <4021, 1797943709897255> size:4013
+12-22 17:48:29.905   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:29.908  1266 19130 I Profiler: + profile():50 <4015, 1797943709908052> size:4012
+12-22 17:48:29.909  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45034, fence: 115, LINE: 9534
+12-22 17:48:29.910  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.949  1266 19130 I Profiler: + profile():50 <4016, 1797943709948860> size:4013
+12-22 17:48:29.950  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45035, fence: 115, LINE: 9534
+12-22 17:48:29.951  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.955  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.958  1266 19130 I Profiler: + profile():50 <4022, 1797943709958358> size:4014
+12-22 17:48:29.961  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:29.967  1266 19130 I Profiler: + profile():50 <4023, 1797943709967806> size:4015
+12-22 17:48:29.980  1266 19130 I Profiler: + profile():50 <4017, 1797943709979945> size:4014
+12-22 17:48:29.980  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45036, fence: 115, LINE: 9534
+12-22 17:48:29.982  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.009  1266 19130 I Profiler: + profile():50 <4018, 1797943710009245> size:4015
+12-22 17:48:30.010  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45037, fence: 115, LINE: 9534
+12-22 17:48:30.012  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.016  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.018  1266 19130 I Profiler: + profile():50 <4024, 1797943710018636> size:4016
+12-22 17:48:30.021  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.028  1266 19130 I Profiler: + profile():50 <4025, 1797943710028858> size:4017
+12-22 17:48:30.044  1576  3742 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 17:48:30.045  1576  3742 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 17:48:30.049  1266 19130 I Profiler: + profile():50 <4019, 1797943710049661> size:4016
+12-22 17:48:30.050  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45038, fence: 115, LINE: 9534
+12-22 17:48:30.051  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.079  1266 19130 I Profiler: + profile():50 <4020, 1797943710079530> size:4017
+12-22 17:48:30.080  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45039, fence: 115, LINE: 9534
+12-22 17:48:30.082  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.085  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.088  1266 19130 I Profiler: + profile():50 <4026, 1797943710088262> size:4018
+12-22 17:48:30.093  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.098  1266 19130 I Profiler: + profile():50 <4027, 1797943710098441> size:4019
+12-22 17:48:30.108  1266 19130 I Profiler: + profile():50 <4021, 1797943710108666> size:4018
+12-22 17:48:30.109  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45040, fence: 115, LINE: 9534
+12-22 17:48:30.110   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:30.111  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.149  1266 19130 I Profiler: + profile():50 <4022, 1797943710149906> size:4019
+12-22 17:48:30.151  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45041, fence: 115, LINE: 9534
+12-22 17:48:30.152  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.156  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.159  1266 19130 I Profiler: + profile():50 <4028, 1797943710159744> size:4020
+12-22 17:48:30.162  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.170  1266 19130 I Profiler: + profile():50 <4029, 1797943710170416> size:4021
+12-22 17:48:30.181  1266 19130 I Profiler: + profile():50 <4023, 1797943710180994> size:4020
+12-22 17:48:30.182  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45042, fence: 115, LINE: 9534
+12-22 17:48:30.183  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.212  1266 19130 I Profiler: + profile():50 <4024, 1797943710212758> size:4021
+12-22 17:48:30.214  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45043, fence: 115, LINE: 9534
+12-22 17:48:30.215  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.218  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.221  1266 19130 I Profiler: + profile():50 <4030, 1797943710221758> size:4022
+12-22 17:48:30.227  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.232  1266 19130 I Profiler: + profile():50 <4031, 1797943710232821> size:4023
+12-22 17:48:30.244  1266 19130 I Profiler: + profile():50 <4025, 1797943710244354> size:4022
+12-22 17:48:30.245  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45044, fence: 115, LINE: 9534
+12-22 17:48:30.246  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.273  1266 19130 I Profiler: + profile():50 <4026, 1797943710273864> size:4023
+12-22 17:48:30.274  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45045, fence: 115, LINE: 9534
+12-22 17:48:30.276  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.279  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.282  1266 19130 I Profiler: + profile():50 <4032, 1797943710282853> size:4024
+12-22 17:48:30.288  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.293  1266 19130 I Profiler: + profile():50 <4033, 1797943710293660> size:4025
+12-22 17:48:30.314   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:30.315  1266 19130 I Profiler: + profile():50 <4027, 1797943710315446> size:4024
+12-22 17:48:30.316  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45046, fence: 115, LINE: 9534
+12-22 17:48:30.317  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.345  1266 19130 I Profiler: + profile():50 <4028, 1797943710345466> size:4025
+12-22 17:48:30.346  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45047, fence: 115, LINE: 9534
+12-22 17:48:30.347  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.351  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.355  1266 19130 I Profiler: + profile():50 <4034, 1797943710354948> size:4026
+12-22 17:48:30.357  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.377  1266 19130 I Profiler: + profile():50 <4029, 1797943710377779> size:4026
+12-22 17:48:30.378  1266 19130 I Profiler: + profile():50 <4035, 1797943710378626> size:4027
+12-22 17:48:30.378  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45048, fence: 115, LINE: 9534
+12-22 17:48:30.380  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.409  1266 19130 I Profiler: + profile():50 <4030, 1797943710409769> size:4027
+12-22 17:48:30.411  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45049, fence: 115, LINE: 9534
+12-22 17:48:30.411  1576  1877 E WifiVendorHal: getWifiLinkLayerStats_1_3_Internal(l.976) failed {.code = ERROR_NOT_SUPPORTED, .description = }
+12-22 17:48:30.412  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.416  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.419  1266 19130 I Profiler: + profile():50 <4036, 1797943710419638> size:4028
+12-22 17:48:30.423  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.429  1266 19130 I Profiler: + profile():50 <4037, 1797943710429389> size:4029
+12-22 17:48:30.440  1266 19130 I Profiler: + profile():50 <4031, 1797943710440351> size:4028
+12-22 17:48:30.441  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45050, fence: 115, LINE: 9534
+12-22 17:48:30.442  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.445  1293  1971 D AALLightSensor: oldLux=707 [SA:726 LA:726] newLux=707 (oriLux: 727)
+12-22 17:48:30.480  1266 19130 I Profiler: + profile():50 <4032, 1797943710480816> size:4029
+12-22 17:48:30.482  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45051, fence: 115, LINE: 9534
+12-22 17:48:30.483  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.488  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.499  1266 19130 I Profiler: + profile():50 <4038, 1797943710499269> size:4030
+12-22 17:48:30.505  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.510  1266 19130 I Profiler: + profile():50 <4033, 1797943710510023> size:4030
+12-22 17:48:30.510  1266 19130 I Profiler: + profile():50 <4039, 1797943710510785> size:4031
+12-22 17:48:30.511  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45052, fence: 115, LINE: 9534
+12-22 17:48:30.512  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.519   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:30.535  1576  1604 D AES     : AEEIOCTL_GET/SET_SF_STATE IOCTL,cmd= 1074294797, lParam=0. 
+12-22 17:48:30.535  1576  1604 D AES     : AEEIOCTL_RT_MON_Kick IOCTL,cmd= 2147774474, lParam=300. 
+12-22 17:48:30.541  1266 19130 I Profiler: + profile():50 <4034, 1797943710541501> size:4031
+12-22 17:48:30.542  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45053, fence: 115, LINE: 9534
+12-22 17:48:30.544  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.548  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.550  1266 19130 I Profiler: + profile():50 <4040, 1797943710550333> size:4032
+12-22 17:48:30.556  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.559  1266 19130 I Profiler: + profile():50 <4041, 1797943710559770> size:4033
+12-22 17:48:30.565   990  1633 I BufferQueueProducer: [org.xbet.client1/org.xplatform.client1.LauncherAliasColor#0](this:0xb400007a9d666c58,id:431,api:1,p:18952,c:990) queueBuffer: fps=29.98 dur=1000.77 max=35.78 min=30.59
+12-22 17:48:30.581  1266 19130 I Profiler: + profile():50 <4035, 1797943710581650> size:4032
+12-22 17:48:30.582  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45054, fence: 115, LINE: 9534
+12-22 17:48:30.583  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.612  1266 19130 I Profiler: + profile():50 <4036, 1797943710612610> size:4033
+12-22 17:48:30.613  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45055, fence: 115, LINE: 9534
+12-22 17:48:30.615  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.618  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.622  1266 19130 I Profiler: + profile():50 <4042, 1797943710622537> size:4034
+12-22 17:48:30.627  1293  1362 D AAL     : 12-22 05:48:30.626 BL= 695,ESS= 256, 
+12-22 17:48:30.627  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.631  1266 19130 I Profiler: + profile():50 <4043, 1797943710631858> size:4035
+12-22 17:48:30.643  1266 19130 I Profiler: + profile():50 <4037, 1797943710643913> size:4034
+12-22 17:48:30.645  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45056, fence: 115, LINE: 9534
+12-22 17:48:30.646  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.674  1266 19130 I Profiler: + profile():50 <4038, 1797943710674643> size:4035
+12-22 17:48:30.675  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45057, fence: 115, LINE: 9534
+12-22 17:48:30.676  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.680  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.683  1266 19130 I Profiler: + profile():50 <4044, 1797943710683702> size:4036
+12-22 17:48:30.689  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.693  1266 19130 I Profiler: + profile():50 <4045, 1797943710693437> size:4037
+12-22 17:48:30.704   904   904 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:29.976877,dur:1000.77,max:33.74,min:32.63  
+12-22 17:48:30.714  1266 19130 I Profiler: + profile():50 <4039, 1797943710714766> size:4036
+12-22 17:48:30.715  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45058, fence: 115, LINE: 9534
+12-22 17:48:30.716  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.723   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:30.746  1266 19130 I Profiler: + profile():50 <4040, 1797943710746859> size:4037
+12-22 17:48:30.748  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45059, fence: 115, LINE: 9534
+12-22 17:48:30.749  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.752  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.756  1266 19130 I Profiler: + profile():50 <4046, 1797943710756097> size:4038
+12-22 17:48:30.758  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.766  1266 19130 I Profiler: + profile():50 <4047, 1797943710766142> size:4039
+12-22 17:48:30.776  1266 19130 I Profiler: + profile():50 <4041, 1797943710776754> size:4038
+12-22 17:48:30.778  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45060, fence: 115, LINE: 9534
+12-22 17:48:30.779  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.808  1266 19130 I Profiler: + profile():50 <4042, 1797943710808637> size:4039
+12-22 17:48:30.809  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45061, fence: 115, LINE: 9534
+12-22 17:48:30.811  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.814  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.818  1266 19130 I Profiler: + profile():50 <4048, 1797943710818675> size:4040
+12-22 17:48:30.824  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.829  1266 19130 I Profiler: + profile():50 <4049, 1797943710829583> size:4041
+12-22 17:48:30.850  1266 19130 I Profiler: + profile():50 <4043, 1797943710850213> size:4040
+12-22 17:48:30.851  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45062, fence: 115, LINE: 9534
+12-22 17:48:30.852  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.880  1266 19130 I Profiler: + profile():50 <4044, 1797943710880351> size:4041
+12-22 17:48:30.881  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45063, fence: 115, LINE: 9534
+12-22 17:48:30.882  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.886  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.889  1266 19130 I Profiler: + profile():50 <4050, 1797943710889552> size:4042
+12-22 17:48:30.892  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.899  1266 19130 I Profiler: + profile():50 <4051, 1797943710899320> size:4043
+12-22 17:48:30.910  1266 19130 I Profiler: + profile():50 <4045, 1797943710910034> size:4042
+12-22 17:48:30.911  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45064, fence: 115, LINE: 9534
+12-22 17:48:30.912  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.925   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:30.941  1266 19130 I Profiler: + profile():50 <4046, 1797943710941873> size:4043
+12-22 17:48:30.943  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45065, fence: 115, LINE: 9534
+12-22 17:48:30.944  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.948  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.950  1266 19130 I Profiler: + profile():50 <4052, 1797943710950474> size:4044
+12-22 17:48:30.956  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:30.960  1266 19130 I Profiler: + profile():50 <4053, 1797943710960629> size:4045
+12-22 17:48:30.982  1266 19130 I Profiler: + profile():50 <4047, 1797943710982023> size:4044
+12-22 17:48:30.983  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45066, fence: 115, LINE: 9534
+12-22 17:48:30.984  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.014  1266 19130 I Profiler: + profile():50 <4048, 1797943711014841> size:4045
+12-22 17:48:31.016  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45067, fence: 115, LINE: 9534
+12-22 17:48:31.017  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.022  1266 19132 I chatty  : uid=1046(mediacodec) HwBinder:1266_4 identical 1 line
+12-22 17:48:31.027  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.033  1266 19130 I Profiler: + profile():50 <4054, 1797943711033897> size:4046
+12-22 17:48:31.034  1266 19130 I Profiler: + profile():50 <4055, 1797943711034891> size:4047
+12-22 17:48:31.045  1266 19130 I Profiler: + profile():50 <4049, 1797943711045748> size:4046
+12-22 17:48:31.046  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45068, fence: 115, LINE: 9534
+12-22 17:48:31.047  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.049  1576  3742 W Parcel  : **** enforceInterface() expected 'android.app.IActivityManager' but read 'android.media.IAudioService'
+12-22 17:48:31.050  1576  3742 E Parcel  : Expecting header 0x53595354 but found 0x0. Mixing copies of libbinder?
+12-22 17:48:31.078  1266 19130 I Profiler: + profile():50 <4050, 1797943711078163> size:4047
+12-22 17:48:31.079  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45069, fence: 115, LINE: 9534
+12-22 17:48:31.080  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.084  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.086  1266 19130 I Profiler: + profile():50 <4056, 1797943711086612> size:4048
+12-22 17:48:31.092  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.096  1266 19130 I Profiler: + profile():50 <4057, 1797943711096656> size:4049
+12-22 17:48:31.117  1266 19130 I Profiler: + profile():50 <4051, 1797943711117083> size:4048
+12-22 17:48:31.118  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45070, fence: 115, LINE: 9534
+12-22 17:48:31.119  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.129   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:31.148  1266 19130 I Profiler: + profile():50 <4052, 1797943711148110> size:4049
+12-22 17:48:31.149  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45071, fence: 115, LINE: 9534
+12-22 17:48:31.150  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.155  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.158  1266 19130 I Profiler: + profile():50 <4058, 1797943711158078> size:4050
+12-22 17:48:31.162  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.168  1266 19130 I Profiler: + profile():50 <4059, 1797943711168757> size:4051
+12-22 17:48:31.180  1266 19130 I Profiler: + profile():50 <4053, 1797943711180435> size:4050
+12-22 17:48:31.181  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45072, fence: 115, LINE: 9534
+12-22 17:48:31.182  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.210  1266 19130 I Profiler: + profile():50 <4054, 1797943711210233> size:4051
+12-22 17:48:31.212  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45073, fence: 115, LINE: 9534
+12-22 17:48:31.213  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.216  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.219  1266 19130 I Profiler: + profile():50 <4060, 1797943711219285> size:4052
+12-22 17:48:31.225  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.229  1266 19130 I Profiler: + profile():50 <4061, 1797943711229281> size:4053
+12-22 17:48:31.251  1266 19130 I Profiler: + profile():50 <4055, 1797943711251691> size:4052
+12-22 17:48:31.252  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45074, fence: 115, LINE: 9534
+12-22 17:48:31.254  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.282  1266 19130 I Profiler: + profile():50 <4056, 1797943711282651> size:4053
+12-22 17:48:31.283  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45075, fence: 115, LINE: 9534
+12-22 17:48:31.285  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.288  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.291  1266 19130 I Profiler: + profile():50 <4062, 1797943711291654> size:4054
+12-22 17:48:31.294  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.298  1293  1362 D AAL     : 12-22 05:48:31.060 BL= 696,ESS= 256, 12-22 05:48:31.081 BL= 697,ESS= 256, 12-22 05:48:31.248 BL= 698,ESS= 256, 12-22 05:48:31.281 BL= 699,ESS= 256, 12-22 05:48:31.298 BL= 700,ESS= 256, 
+12-22 17:48:31.301  1266 19130 I Profiler: + profile():50 <4063, 1797943711301512> size:4055
+12-22 17:48:31.313  1266 19130 I Profiler: + profile():50 <4057, 1797943711313521> size:4054
+12-22 17:48:31.314  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45076, fence: 115, LINE: 9534
+12-22 17:48:31.315  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.333   435   435 E SELinux : avc:  denied  { find } for pid=9787 uid=10212 name=tethering scontext=u:r:permissioncontroller_app:s0:c212,c256,c512,c768 tcontext=u:object_r:tethering_service:s0 tclass=service_manager permissive=0
+12-22 17:48:31.343  1266 19130 I Profiler: + profile():50 <4058, 1797943711343829> size:4055
+12-22 17:48:31.345  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45077, fence: 115, LINE: 9534
+12-22 17:48:31.346  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.350  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.353  1266 19130 I Profiler: + profile():50 <4064, 1797943711353014> size:4056
+12-22 17:48:31.359  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.363  1266 19130 I Profiler: + profile():50 <4065, 1797943711363434> size:4057
+12-22 17:48:31.384  1266 19130 I Profiler: + profile():50 <4059, 1797943711384147> size:4056
+12-22 17:48:31.385  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45078, fence: 115, LINE: 9534
+12-22 17:48:31.386  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.415  1266 19130 I Profiler: + profile():50 <4060, 1797943711415901> size:4057
+12-22 17:48:31.417  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45079, fence: 115, LINE: 9534
+12-22 17:48:31.418  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.422  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.425  1266 19130 I Profiler: + profile():50 <4066, 1797943711425519> size:4058
+12-22 17:48:31.427  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst
+12-22 17:48:31.435  1266 19130 I Profiler: + profile():50 <4067, 1797943711435580> size:4059
+12-22 17:48:31.447  1266 19130 I Profiler: + profile():50 <4061, 1797943711447646> size:4058
+12-22 17:48:31.448  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] ConvertFrame create job: 45080, fence: 115, LINE: 9534
+12-22 17:48:31.449  1266 19132 E MtkOmxVdecExV4L2: [0xeacea5c0] PrepareAvaliableColorConvertBuffer, no free buffer can't queue to CCDst

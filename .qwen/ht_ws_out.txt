@@ -1,0 +1,6 @@
+ERR ErrorEvent {
+  type: 'error',
+  defaultPrevented: false,
+  cancelable: false,
+  timeStamp: 50.3328
+}

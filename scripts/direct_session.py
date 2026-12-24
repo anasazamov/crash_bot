@@ -12,7 +12,9 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import logging
 import sys
+import time
 from datetime import datetime, timezone
 from decimal import Decimal
 from pathlib import Path
@@ -36,6 +38,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--rounds", type=int, default=20, help="Stop after N rounds.")
     parser.add_argument("--host", default=None, help="Force a specific WS host.")
     parser.add_argument("--timeout", type=int, default=1200, help="Overall seconds.")
+    parser.add_argument(
+        "--hours",
+        type=float,
+        default=None,
+        help="Continuous mode: run until this many hours elapsed (overrides --rounds cap).",
+    )
     return parser.parse_args()
 
 
@@ -73,6 +81,40 @@ async def run_session(args: argparse.Namespace) -> int:
     rounds: list[dict] = []
     current: dict | None = None  # pending bet for the live round
     started_at = datetime.now(timezone.utc)
+    ts = started_at.strftime("%Y%m%d_%H%M%S")
+
+    # Continuous mode: run until the wall-clock deadline, ignore round cap/halt.
+    continuous = args.hours is not None and args.hours > 0
+    deadline = (
+        time.monotonic() + args.hours * 3600.0 if continuous else None
+    )
+
+    # ---- logging: artifacts\session_<ts>.log ----
+    log_path = PROJECT_ROOT / "artifacts" / f"session_{ts}.log"
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    logger = logging.getLogger("direct_session")
+    logger.setLevel(logging.INFO)
+    handler = logging.FileHandler(log_path, encoding="utf-8")
+    handler.setFormatter(logging.Formatter("%(asctime)s %(message)s"))
+    logger.addHandler(handler)
+
+    # ---- real balance tracking ----
+    real_balance: Decimal | None = None
+    starting_balance: Decimal | None = None
+
+    def on_balance(message: dict) -> None:
+        nonlocal real_balance, starting_balance
+        arg = (message.get("arguments") or [{}])[0]
+        if not isinstance(arg, dict) or "v" not in arg:
+            return
+        value = Decimal(str(arg["v"]))
+        if starting_balance is None:
+            starting_balance = value
+        real_balance = value
+        pnl = real_balance - starting_balance
+        logger.info(
+            "balance=%s pnl=%s rounds_played=%d", real_balance, pnl, engine.rounds_played
+        )
 
     def on_start(message: dict) -> None:
         nonlocal current
@@ -80,7 +122,7 @@ async def run_session(args: argparse.Namespace) -> int:
         stage = int(arg.get("l", -1))
         if current is not None or stage < 0:
             return
-        if engine.should_stop_session() or engine.rounds_played >= args.rounds:
+        if not continuous and (engine.should_stop_session() or engine.rounds_played >= args.rounds):
             return
         stake = engine.next_stake()
         if stake <= Decimal("0"):
@@ -124,19 +166,53 @@ async def run_session(args: argparse.Namespace) -> int:
                 "bankroll": float(engine.session.current_bankroll),
             }
         )
-        print(
+        line = (
             f"round {engine.rounds_played}: f={crash} stake={stake} "
-            f"x={cashout_mult} {'WIN' if won else 'LOSS'} bankroll={engine.session.current_bankroll}",
-            flush=True,
+            f"x={cashout_mult} {'WIN' if won else 'LOSS'} bankroll={engine.session.current_bankroll}"
         )
+        if real_balance is not None and starting_balance is not None:
+            line += f" real_balance={real_balance} pnl={real_balance - starting_balance}"
+        print(line, flush=True)
+        logger.info("%s", line)
         current = None
 
     client.register("OnStart", on_start)
     client.register("OnCashouts", on_cashouts)
     client.register("OnCrash", on_crash)
+    client.register("Balance", on_balance)
 
     async def driver() -> None:
-        await client.connect(args.host)
+        """Connect, and in continuous mode reconnect on any drop until deadline."""
+        backoff = 5.0
+        while True:
+            if deadline is not None and time.monotonic() >= deadline:
+                return
+            try:
+                await client.connect(args.host)
+            except Exception as exc:  # noqa: BLE001 - network blip / all hosts down
+                logger.warning("connection failed: %s; retrying in %.0fs", exc, backoff)
+                print(f"WARNING: connection failed: {exc}; retrying in {backoff:.0f}s", flush=True)
+                await asyncio.sleep(backoff)
+                backoff = min(backoff * 2.0, 60.0)
+                continue
+            # connect() returned: clean close or non-continuous single shot.
+            if not continuous:
+                return
+            logger.info("connection closed; reconnecting")
+            print("Connection closed; reconnecting...", flush=True)
+            backoff = 5.0
+
+    async def balance_refresher() -> None:
+        """Re-send Account every ~10 min; the server answers with a Balance push."""
+        while True:
+            await asyncio.sleep(600)
+            if account_id is None or client.ws is None:
+                continue
+            try:
+                await client.account(account_id)
+                logger.info("periodic Account call sent (balance refresh)")
+            except Exception as exc:  # noqa: BLE001
+                logger.warning("periodic Account call failed: %s", exc)
 
     client.load_tokens()
     account_id = account_id_from_token(client.refresh_token or "")
@@ -169,24 +245,38 @@ async def run_session(args: argparse.Namespace) -> int:
 
         client.connect = connect_with_account  # type: ignore[method-assign]
 
+    refresher = asyncio.create_task(balance_refresher())
     try:
-        await asyncio.wait_for(driver(), timeout=args.timeout)
+        if continuous:
+            remaining = max(deadline - time.monotonic(), 1.0)
+            await asyncio.wait_for(driver(), timeout=remaining)
+        else:
+            await asyncio.wait_for(driver(), timeout=args.timeout)
     except (asyncio.TimeoutError, KeyboardInterrupt):
         print("Session interrupted/timeout; writing partial rounds.")
-    except RuntimeError as exc:
-        print(f"Connection error: {exc}")
+        logger.info("session interrupted/timeout")
+    finally:
+        refresher.cancel()
 
-    ts = started_at.strftime("%Y%m%d_%H%M%S")
     out_path = PROJECT_ROOT / "artifacts" / f"direct_rounds_{ts}.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(rounds, indent=2), encoding="utf-8")
 
     session = engine.session
     delta = session.current_bankroll - session.starting_bankroll
+    real_line = ""
+    if real_balance is not None and starting_balance is not None:
+        real_line = (
+            f"real_balance={real_balance} starting_balance={starting_balance} "
+            f"real_pnl={real_balance - starting_balance}"
+        )
+        logger.info("final %s", real_line)
     print("--- summary ---")
     print(f"rounds_played={engine.rounds_played} n={session.n} n0={session.n0} n2={session.n2}")
     print(f"p2={engine.p2():.4f} bankroll_delta={delta} final_bankroll={session.current_bankroll}")
-    print(f"halted={engine.halted} rounds_file={out_path}")
+    if real_line:
+        print(real_line)
+    print(f"halted={engine.halted} rounds_file={out_path} log_file={log_path}")
     return 0
 
 

@@ -11,3 +11,8 @@ crash_bot_monitoring.py
 .qwen/proxy_cert.pem
 .qwen/proxy_key.pem
 relay/node_modules/
+.qwen/frida-server
+.qwen/frida-server-fresh
+.qwen/fs
+.qwen/frida-server.xz
+.qwen/fs.xz

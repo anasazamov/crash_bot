@@ -1,0 +1,7 @@
+xbet procs: [(11324, '1xBet')]
+=== pid 11324 1xBet
+  java: False
+  scanned MB: 2181 jwts: 0
+total unique JWTs: 0
+exp>now+1d: 0
+NONE

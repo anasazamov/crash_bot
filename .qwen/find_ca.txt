@@ -1,0 +1,7 @@
+/data/data/org.xbet.client1/files/start_background/full_video_small_6e623371bb60f3eca2df9a73c69936c2
+/data/data/org.xbet.client1/files/start_background/full_image_small_43872c9917cd6e0989088dc802ca65d7
+/data/data/org.xbet.client1/files/.update-background/full_image_small_b767eb7faaca133b4befccb8ef4b9bdf
+/data/data/org.xbet.client1/app_webview/Default/Local Storage
+/data/data/org.xbet.client1/app_webview/Default/Shared Dictionary/cache
+['pageref', 'startedDateTime', 'time', 'request', 'response', 'cache', 'timings']
+{}

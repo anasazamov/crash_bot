@@ -1,0 +1,19 @@
+target PIDs [15260]
+PID 15260 scanned MB 3908 hits 29 uniq 10 withDots 3 skippedRanges 0
+  len 323 dots 2 eyJraWQiOiIxalhhZUEiLCJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ
+  len 266 dots 1 eyJmaWQiOiJlTVZOWUdLU1MxYVF1QmdTWFRYOVQ4IiwicHJvamVjdE5
+  len 197 dots 2 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjIzNzg1ND
+  len 161 dots 2 eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
+  len 160 dots 1 eyJpZCI6IjIzNzg1NDU3NTM0MSIsInVzZXJuYW1lIjoidXNlcmFuc2V
+  len 140 dots 1 eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF
+  len 60 dots 0 eyJmZWF0dXJlcyI6e30sInZlciI6ImRlZmF1bHQudjEuMTYzNzE0OTU
+  len 22 dots 1 eyJsonSettingItem.java
+  len 20 dots 0 eyJsonRequestOptions
+  len 17 dots 0 eyJsonSettingItem
+exp 1798288629 RT len 323 eyJraWQiOiIxalhhZUEiLCJhbGciOiJFUzI1
+exp None AT/old len 197 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
+exp 1977485874 RT len 161 eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM
+=== RT candidates 2
+exp 1977485874 Success False AT 
+exp 1798288629 Success False AT 
+NO MEMORY RT CANDIDATE WORKED

@@ -1,0 +1,12 @@
+XML total len 6856
+num string entries 38
+NAME[:40]= 'ASqsE7A3EFBzb9TRGOMvHDVh/AhCUxVtb6KqfSKA' NAMElen 56 VALlen 116 VAL[:30]= 'AU7tcYLfScsM2+3SZgrl0MlxQzbFzY'
+NAME[:40]= 'ASqsE7Br0HIYg7v+BlupJpylGGGlkD4mZHqRqaG4' NAMElen 76 VALlen 60 VAL[:30]= 'AU7tcYIS5iDs9+XKGusn6ZoDLT1Wd+'
+NAME[:40]= '__androidx_security_crypto_encrypted_pre' NAMElen 55 VALlen 282 VAL[:30]= '08b0a7b0d5021284010a780a307479'
+NAME[:40]= 'ASqsE7B7VT2Bg0XkRB1H7xsrMzWJyI4tOcEmJkH6' NAMElen 44 VALlen 92 VAL[:30]= 'AU7tcYL4T8QFOvEVJ4fl4oV/sSe6yX'
+NAME[:40]= 'ASqsE7ClaPqFaa0i64CuYsrjI13Q2LpFn7SsAVAc' NAMElen 112 VALlen 64 VAL[:30]= 'AU7tcYJ4HiT4mjqzUPoUNkfagx0OoT'
+NAME[:40]= 'ASqsE7DXPYefy/+nQ5JXpd8a3ui+1Jfgccm9+wgz' NAMElen 68 VALlen 72 VAL[:30]= 'AU7tcYJlGajSK3TSKJ3/FtDbMUU75M'
+NAME[:40]= '__androidx_security_crypto_encrypted_pre' NAMElen 57 VALlen 216 VAL[:30]= '0882e3b5f70412640a580a30747970'
+NAME[:40]= 'ASqsE7B7GKNsaU9KIhHTRRhG27fIvXdgAmqFPyr6' NAMElen 60 VALlen 60 VAL[:30]= 'AU7tcYLeuW9UzGTKYzJ8hggKXeNFVr'
+...
+tag types Counter({'string': 38, 'map': 1})
