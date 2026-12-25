@@ -173,6 +173,7 @@ class DirectCrashClient:
 
         if not self.refresh_token:
             raise RuntimeError("No refresh token available to POST /UserAuth/RefreshToken")
+        print(f"[auth] Refreshing token via {host}...", flush=True)
         body = json.dumps(
             {"RefreshToken": self.refresh_token, "Language": "uz_UZ"}
         ).encode("utf-8")
@@ -182,6 +183,9 @@ class DirectCrashClient:
         with urllib.request.urlopen(request, timeout=15) as response:
             data = json.loads(response.read().decode("utf-8"))
         if not data.get("Success"):
+            err = data.get("Error", "unknown")
+            code = data.get("ErrorCode", "?")
+            print(f"[auth] RefreshToken FAILED: {err} (code={code})", flush=True)
             raise RuntimeError(f"RefreshToken call failed: {data}")
         value = data["Value"]
         self.access_token = value["Token"]
@@ -189,6 +193,7 @@ class DirectCrashClient:
         if value.get("RefreshToken"):
             self.refresh_token = value["RefreshToken"]
         self.persist()
+        print("[auth] Token refreshed and persisted OK", flush=True)
 
     def ensure_token(self, host: str) -> None:
         if not self._token_is_fresh():
@@ -203,7 +208,9 @@ class DirectCrashClient:
 
     def _dispatch(self, message: dict) -> None:
         target = message.get("target")
-        for callback in self._handlers.get(target, ()) + self._handlers.get("*", ()):
+        # Combine handlers for specific target and wildcard "*"
+        handlers = list(self._handlers.get(target, [])) + list(self._handlers.get("*", []))
+        for callback in handlers:
             callback(message)
 
     # ---------------- connection ----------------
@@ -211,16 +218,22 @@ class DirectCrashClient:
     def ws_url(self, host: str) -> str:
         return f"wss://{host}{WS_PATH}?{WS_QUERY}&access_token={self.access_token}"
 
-    async def _handshake(self) -> None:
+    async def _handshake(self, timeout: float = 30.0) -> None:
+        print("[ws] Sending handshake...", flush=True)
         await self.ws.send(HANDSHAKE.decode("utf-8"))
         # Server answers the handshake with an empty JSON object frame.
+        deadline = time.time() + timeout
         while True:
-            raw = await self.ws.recv()
+            remaining = deadline - time.time()
+            if remaining <= 0:
+                raise asyncio.TimeoutError("SignalR handshake timed out")
+            raw = await asyncio.wait_for(self.ws.recv(), timeout=remaining)
             frames = parse_frames(raw if isinstance(raw, bytes) else raw.encode("utf-8"))
             if frames and frames[0] == {}:
+                print("[ws] Handshake complete", flush=True)
                 return
 
-    async def connect(self, host: str | None = None) -> None:
+    async def connect(self, host: str | None = None, connect_timeout: float = 30.0) -> None:
         """Connect with the host fallback chain; reconnect on close.
 
         Blocks until the connection drops, then tries the next host. Raises
@@ -231,25 +244,44 @@ class DirectCrashClient:
         hosts = [host] if host else list(HOST_FALLBACK_CHAIN)
         last_error: Exception | None = None
         for candidate in hosts:
+            print(f"[ws] Trying host: {candidate}", flush=True)
             try:
+                print(f"[ws] Ensuring token fresh for {candidate}...", flush=True)
                 self.ensure_token(candidate)
-                async with websockets.connect(
-                    self.ws_url(candidate), max_size=2**22
-                ) as ws:
+                print(f"[ws] Token OK. Connecting WS to {candidate}...", flush=True)
+                ws = await asyncio.wait_for(
+                    websockets.connect(self.ws_url(candidate), max_size=2**22),
+                    timeout=connect_timeout
+                )
+                try:
                     self.ws = ws
                     self.connected_host = candidate
+                    print(f"[ws] Connected to {candidate}", flush=True)
                     await self._handshake()
                     await self._recv_loop()
+                finally:
+                    await ws.close()
                 return  # clean close: done
             except Exception as exc:  # noqa: BLE001 - try next host
+                print(f"[ws] Host {candidate} failed: {exc}", flush=True)
                 last_error = exc
                 self.ws = None
         raise RuntimeError(f"All hosts failed: {last_error}") from last_error
 
     async def _recv_loop(self) -> None:
+        msg_count = 0
         async for raw in self.ws:
             data = raw if isinstance(raw, bytes) else raw.encode("utf-8")
             for message in parse_frames(data):
+                msg_count += 1
+                target = message.get("target", "(no target)")
+                # Debug: show first 10 messages full content, then only key events
+                if msg_count <= 10:
+                    # Truncate for readability
+                    summary = str(message)[:200]
+                    print(f"[ws] msg#{msg_count}: {summary}", flush=True)
+                elif target in ("OnStart", "OnCrash", "OnCashouts", "Balance"):
+                    print(f"[ws] msg#{msg_count} target={target}", flush=True)
                 self._dispatch(message)
 
     # ---------------- invocations ----------------
@@ -261,7 +293,10 @@ class DirectCrashClient:
             raise RuntimeError("Not connected")
         frame = build_invocation(target, arguments, self._inv_id)
         self._inv_id += 1
-        await self.ws.send(json.dumps(frame, separators=(",", ":")))
+        # SignalR JSON protocol: each frame must end with 0x1E separator
+        payload = json.dumps(frame, separators=(",", ":")) + "\x1e"
+        print(f"[ws] SEND: {target} inv={self._inv_id-1}", flush=True)
+        await self.ws.send(payload)
 
     async def account(self, account_id: int) -> None:
         await self.call("Account", [{"activity": 30, "account": account_id}])

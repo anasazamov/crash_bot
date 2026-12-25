@@ -214,31 +214,45 @@ async def run_session(args: argparse.Namespace) -> int:
             except Exception as exc:  # noqa: BLE001
                 logger.warning("periodic Account call failed: %s", exc)
 
+    print("[direct_session] Loading tokens...", flush=True)
     client.load_tokens()
+    print(f"[direct_session] RT loaded: {bool(client.refresh_token)}, AT loaded: {bool(client.access_token)}", flush=True)
     account_id = account_id_from_token(client.refresh_token or "")
     if account_id is None:
-        print("WARNING: could not derive account id from token; skipping Account call.")
+        print("WARNING: could not derive account id from token; skipping Account call.", flush=True)
     else:
+        print(f"[direct_session] Account ID: {account_id}", flush=True)
         # Account must be sent right after handshake; wrap connect to do it.
         import websockets
 
-        async def connect_with_account(host: str | None = None) -> None:
+        async def connect_with_account(host: str | None = None, connect_timeout: float = 30.0) -> None:
             client.load_tokens()
             hosts = [host] if host else list(HOST_FALLBACK_CHAIN)
             last_error: Exception | None = None
             for candidate in hosts:
+                print(f"[session] Trying host: {candidate}", flush=True)
                 try:
+                    print(f"[session] Ensuring token for {candidate}...", flush=True)
                     client.ensure_token(candidate)
-                    async with websockets.connect(
-                        client.ws_url(candidate), max_size=2**22
-                    ) as ws:
+                    print(f"[session] Connecting WS to {candidate}...", flush=True)
+                    ws = await asyncio.wait_for(
+                        websockets.connect(client.ws_url(candidate), max_size=2**22),
+                        timeout=connect_timeout
+                    )
+                    try:
                         client.ws = ws
                         client.connected_host = candidate
+                        print(f"[session] Connected to {candidate}", flush=True)
                         await client._handshake()
+                        print(f"[session] Sending Account({account_id})...", flush=True)
                         await client.account(account_id)
+                        print("[session] Account sent, entering recv loop", flush=True)
                         await client._recv_loop()
+                    finally:
+                        await ws.close()
                     return
                 except Exception as exc:  # noqa: BLE001
+                    print(f"[session] Host {candidate} failed: {exc}", flush=True)
                     last_error = exc
                     client.ws = None
             raise RuntimeError(f"All hosts failed: {last_error}") from last_error
@@ -281,7 +295,9 @@ async def run_session(args: argparse.Namespace) -> int:
 
 
 def main() -> None:
+    print("[direct_session] Starting...", flush=True)
     args = parse_args()
+    print(f"[direct_session] args: rounds={args.rounds}, host={args.host}, timeout={args.timeout}s", flush=True)
     raise SystemExit(asyncio.run(run_session(args)))
 
 
