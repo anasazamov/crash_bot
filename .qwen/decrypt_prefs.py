@@ -1,7 +1,23 @@
-import base64, xml.etree.ElementTree as ET, json, urllib.request, os
+import base64, xml.etree.ElementTree as ET, json, urllib.request, os, subprocess, sys
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+# M2 fix: always pull fresh from device via root shell instead of using stale cache
 XML=os.path.expandvars(r'%TEMP%\secure_prefs.xml')
 BASE=r'D:\Crash Bot\crash_bot\.qwen'
+DEVICE_PATH='/data/data/org.xbet.client1/shared_prefs/org.xbet.client1SECURE_SHARED_PREFERENCES.xml'
+
+print('[decrypt_prefs] Pulling fresh prefs from device (root)...', flush=True)
+result = subprocess.run(
+    ['adb', 'shell', 'su', '-c', f'cat {DEVICE_PATH}'],
+    capture_output=True, text=True, timeout=30
+)
+if result.returncode != 0 or not result.stdout.strip():
+    print(f'FATAL: adb shell su failed: rc={result.returncode} stderr={result.stderr}', file=sys.stderr)
+    raise SystemExit(1)
+# Write to temp file for XML parsing
+with open(XML, 'w', encoding='utf-8') as f:
+    f.write(result.stdout)
+print(f'[decrypt_prefs] Got {len(result.stdout)} bytes from device', flush=True)
 def parse_fields(b):
     out={}; i=0
     while i<len(b):
